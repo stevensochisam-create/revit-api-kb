@@ -1,20 +1,20 @@
 ---
 type: IFCFamilyInstanceExtrusionExportResults
 namespace: Autodesk.Revit.DB.IFC
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # IFCFamilyInstanceExtrusionExportResults
 
-`Autodesk.Revit.DB.IFC.IFCFamilyInstanceExtrusionExportResults` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.IFC.IFCFamilyInstanceExtrusionExportResults` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetCutPairOpenings | 2012 | `public IList < IFCExtrusionData > GetCutPairOpenings ()` |
-| Method | GetExtrusionHandle | 2012 | `public IFCAnyHandle GetExtrusionHandle ()` |
-| Property | ExtraOffset | 2012 | `public XYZ ExtraOffset { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | MaterialId | 2012 | `public ElementId MaterialId { get ; }` |
+| Method | GetCutPairOpenings | — | `public IList < IFCExtrusionData > GetCutPairOpenings ()` |
+| Method | GetExtrusionHandle | — | `public IFCAnyHandle GetExtrusionHandle ()` |
+| Property | ExtraOffset | — | `public XYZ ExtraOffset { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | MaterialId | — | `public ElementId MaterialId { get ; }` |

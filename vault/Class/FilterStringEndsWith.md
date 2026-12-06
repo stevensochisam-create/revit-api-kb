@@ -1,15 +1,15 @@
 ---
 type: FilterStringEndsWith
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # FilterStringEndsWith
 
-`Autodesk.Revit.DB.FilterStringEndsWith` · Revit 2024 · 1 members
+`Autodesk.Revit.DB.FilterStringEndsWith` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | FilterStringEndsWith | 2011 | `public FilterStringEndsWith ()` |
+| Constructor | FilterStringEndsWith | — | `public FilterStringEndsWith ()` |

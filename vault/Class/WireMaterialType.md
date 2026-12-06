@@ -1,14 +1,14 @@
 ---
 type: WireMaterialType
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
-members: 9
+version: 2026
+members: 8
 tags: [revit-api, class]
 ---
 
 # WireMaterialType
 
-`Autodesk.Revit.DB.Electrical.WireMaterialType` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.Electrical.WireMaterialType` · Revit 2026 · 8 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -19,5 +19,4 @@ tags: [revit-api, class]
 | Property | GroundConductorSizes | — | `public GroundConductorSizeSet GroundConductorSizes { get ; }` |
 | Property | IsInUse | — | `public bool IsInUse { get ; }` |
 | Property | Name | — | `public override string Name { set ; }` |
-| Property | Parameter | — | `` |
 | Property | TemperatureRatings | — | `public TemperatureRatingTypeSet TemperatureRatings { get ; }` |

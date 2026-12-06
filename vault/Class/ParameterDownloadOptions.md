@@ -1,24 +1,25 @@
 ---
 type: ParameterDownloadOptions
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 10
+version: 2026
+members: 11
 tags: [revit-api, class]
 ---
 
 # ParameterDownloadOptions
 
-`Autodesk.Revit.DB.ParameterDownloadOptions` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.ParameterDownloadOptions` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ParameterDownloadOptions | — | `` |
-| Constructor | ParameterDownloadOptions | 2024 | `public ParameterDownloadOptions ()` |
+| Constructor | ParameterDownloadOptions | — | `public ParameterDownloadOptions ()` |
+| Constructor | ParameterDownloadOptions(ISet<ElementId>, Boolean, Boolean, ForgeTypeId) | — | `public ParameterDownloadOptions ( ISet < ElementId > categories , bool isInstance , bool visible , ForgeTypeId groupTypeId )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetCategories | 2024 | `public ISet < ElementId > GetCategories ()` |
-| Method | GetGroupTypeId | 2024 | `public ForgeTypeId GetGroupTypeId ()` |
-| Method | SetCategories | 2024 | `public void SetCategories ( ISet < ElementId > categories )` |
-| Method | SetGroupTypeId | 2024 | `public void SetGroupTypeId ( ForgeTypeId groupTypeId )` |
-| Property | IsInstance | 2024 | `public bool IsInstance { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Visible | 2024 | `public bool Visible { get ; set ; }` |
+| Method | GetCategories | — | `public ISet < ElementId > GetCategories ()` |
+| Method | GetGroupTypeId | — | `public ForgeTypeId GetGroupTypeId ()` |
+| Method | SetCategories | — | `public void SetCategories ( ISet < ElementId > categories )` |
+| Method | SetGroupTypeId | — | `public void SetGroupTypeId ( ForgeTypeId groupTypeId )` |
+| Property | IsInstance | — | `public bool IsInstance { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Visible | — | `public bool Visible { get ; set ; }` |

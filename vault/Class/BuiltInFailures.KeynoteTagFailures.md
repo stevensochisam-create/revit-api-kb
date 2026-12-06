@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.KeynoteTagFailures
 namespace: 
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.KeynoteTagFailures
 
-`.BuiltInFailures.KeynoteTagFailures` · Revit 2024 · 2 members
+`.BuiltInFailures.KeynoteTagFailures` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

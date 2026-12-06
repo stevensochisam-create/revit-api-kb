@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.BeamFailures
 namespace: 
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.BeamFailures
 
-`.BuiltInFailures.BeamFailures` · Revit 2024 · 1 members
+`.BuiltInFailures.BeamFailures` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

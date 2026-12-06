@@ -1,19 +1,19 @@
 ---
 type: ExternallyTaggedNonBReps
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # ExternallyTaggedNonBReps
 
-`Autodesk.Revit.DB.ExternallyTaggedNonBReps` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.ExternallyTaggedNonBReps` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | ExternallyTaggedNonBReps | 2024 | `public ExternallyTaggedNonBReps ()` |
-| Method | Add | 2024 | `public void Add ( ExternallyTaggedNonBRep geometry )` |
-| Method | CanAddExternallyTaggedNonBRep | 2024 | `public bool CanAddExternallyTaggedNonBRep ( ExternallyTaggedNonBRep geometry )` |
+| Constructor | ExternallyTaggedNonBReps | — | `public ExternallyTaggedNonBReps ()` |
+| Method | Add | — | `public void Add ( ExternallyTaggedNonBRep geometry )` |
+| Method | CanAddExternallyTaggedNonBRep | — | `public bool CanAddExternallyTaggedNonBRep ( ExternallyTaggedNonBRep geometry )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

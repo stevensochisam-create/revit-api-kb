@@ -1,17 +1,17 @@
 ---
 type: RenderNode
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # RenderNode
 
-`Autodesk.Revit.DB.RenderNode` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.RenderNode` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | NodeName | 2014 | `public string NodeName { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | NodeName | — | `public string NodeName { get ; }` |

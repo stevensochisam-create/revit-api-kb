@@ -1,16 +1,16 @@
 ---
 type: FilterNumericValueRule
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # FilterNumericValueRule
 
-`Autodesk.Revit.DB.FilterNumericValueRule` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.FilterNumericValueRule` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetEvaluator | 2011 | `public FilterNumericRuleEvaluator GetEvaluator ()` |
-| Method | SetEvaluator | 2011 | `public void SetEvaluator ( FilterNumericRuleEvaluator evaluator )` |
+| Method | GetEvaluator | — | `public FilterNumericRuleEvaluator GetEvaluator ()` |
+| Method | SetEvaluator | — | `public void SetEvaluator ( FilterNumericRuleEvaluator evaluator )` |

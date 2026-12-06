@@ -1,17 +1,18 @@
 ---
 type: IntegerParameterValue
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # IntegerParameterValue
 
-`Autodesk.Revit.DB.IntegerParameterValue` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.IntegerParameterValue` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | IntegerParameterValue | — | `` |
-| Constructor | IntegerParameterValue | 2016 Subscription Update | `public IntegerParameterValue ()` |
-| Property | Value | 2016 Subscription Update | `public int Value { get ; set ; }` |
+| Constructor | IntegerParameterValue | — | `public IntegerParameterValue ()` |
+| Constructor | IntegerParameterValue(Int32) | — | `public IntegerParameterValue ( int value )` |
+| Property | Value | — | `public int Value { get ; set ; }` |

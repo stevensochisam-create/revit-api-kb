@@ -1,14 +1,14 @@
 ---
 type: VoltageType
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
-members: 6
+version: 2026
+members: 5
 tags: [revit-api, class]
 ---
 
 # VoltageType
 
-`Autodesk.Revit.DB.Electrical.VoltageType` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.Electrical.VoltageType` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -17,4 +17,3 @@ tags: [revit-api, class]
 | Property | IsInUse | — | `public bool IsInUse { get ; }` |
 | Property | MaxValue | — | `public double MaxValue { get ; }` |
 | Property | MinValue | — | `public double MinValue { get ; }` |
-| Property | Parameter | — | `` |

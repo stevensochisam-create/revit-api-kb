@@ -1,20 +1,20 @@
 ---
 type: SystemsAnalysisOptions
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # SystemsAnalysisOptions
 
-`Autodesk.Revit.DB.Analysis.SystemsAnalysisOptions` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.Analysis.SystemsAnalysisOptions` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | SystemsAnalysisOptions | 2020.1 | `public SystemsAnalysisOptions ()` |
+| Constructor | SystemsAnalysisOptions | — | `public SystemsAnalysisOptions ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | OutputFolder | 2020.1 | `public string OutputFolder { get ; set ; }` |
-| Property | WeatherFile | 2020.1 | `public string WeatherFile { get ; set ; }` |
-| Property | WorkflowFile | 2020.1 | `public string WorkflowFile { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | OutputFolder | — | `public string OutputFolder { get ; set ; }` |
+| Property | WeatherFile | — | `public string WeatherFile { get ; set ; }` |
+| Property | WorkflowFile | — | `public string WorkflowFile { get ; set ; }` |

@@ -1,19 +1,19 @@
 ---
 type: OptionalFunctionalityUtils
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 18
+version: 2026
+members: 19
 tags: [revit-api, class]
 ---
 
 # OptionalFunctionalityUtils
 
-`Autodesk.Revit.DB.OptionalFunctionalityUtils` · Revit 2024 · 18 members
+`Autodesk.Revit.DB.OptionalFunctionalityUtils` · Revit 2026 · 19 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Is3DMImportLinkAvailable | 2022 | `public static bool Is3DMImportLinkAvailable ()` |
-| Method | IsAXMImportLinkAvailable | 2022.1 | `public static bool IsAXMImportLinkAvailable ()` |
+| Method | Is3DMImportLinkAvailable | — | `public static bool Is3DMImportLinkAvailable ()` |
+| Method | IsAXMImportLinkAvailable | — | `public static bool IsAXMImportLinkAvailable ()` |
 | Method | IsDGNExportAvailable | — | `public static bool IsDGNExportAvailable ()` |
 | Method | IsDGNImportLinkAvailable | — | `public static bool IsDGNImportLinkAvailable ()` |
 | Method | IsDWFExportAvailable | — | `public static bool IsDWFExportAvailable ()` |
@@ -22,11 +22,12 @@ tags: [revit-api, class]
 | Method | IsDXFExportAvailable | — | `public static bool IsDXFExportAvailable ()` |
 | Method | IsFBXExportAvailable | — | `public static bool IsFBXExportAvailable ()` |
 | Method | IsGraphicsAvailable | — | `public static bool IsGraphicsAvailable ()` |
-| Method | IsIFCAvailable | 2014 | `public static bool IsIFCAvailable ()` |
-| Method | IsNavisworksExporterAvailable | 2014 | `public static bool IsNavisworksExporterAvailable ()` |
-| Method | IsOBJImportLinkAvailable | 2022.1 | `public static bool IsOBJImportLinkAvailable ()` |
-| Method | IsPDFImportAvailable | 2020 | `[ ObsoleteAttribute ("This method is deprecated in Revit 2024 because it will always return true. It will be removed in a future version of Revit")] public static bool IsPDFImportAvailable ()` |
-| Method | IsSATImportLinkAvailable | 2014 | `public static bool IsSATImportLinkAvailable ()` |
-| Method | IsSKPImportLinkAvailable | 2014 | `public static bool IsSKPImportLinkAvailable ()` |
-| Method | IsSTLImportLinkAvailable | 2022.1 | `public static bool IsSTLImportLinkAvailable ()` |
-| Method | IsShapeImporterAvailable | 2016 | `public static bool IsShapeImporterAvailable ()` |
+| Method | IsIFCAvailable | — | `public static bool IsIFCAvailable ()` |
+| Method | IsMaterialLibraryAvailable | — | `public static bool IsMaterialLibraryAvailable ()` |
+| Method | IsNavisworksExporterAvailable | — | `public static bool IsNavisworksExporterAvailable ()` |
+| Method | IsOBJImportLinkAvailable | — | `public static bool IsOBJImportLinkAvailable ()` |
+| Method | IsSATImportLinkAvailable | — | `public static bool IsSATImportLinkAvailable ()` |
+| Method | IsSKPImportLinkAvailable | — | `public static bool IsSKPImportLinkAvailable ()` |
+| Method | IsSTEPImportLinkAvailable | — | `public static bool IsSTEPImportLinkAvailable ()` |
+| Method | IsSTLImportLinkAvailable | — | `public static bool IsSTLImportLinkAvailable ()` |
+| Method | IsShapeImporterAvailable | — | `public static bool IsShapeImporterAvailable ()` |

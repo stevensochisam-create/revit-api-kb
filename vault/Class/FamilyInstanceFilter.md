@@ -1,17 +1,16 @@
 ---
 type: FamilyInstanceFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # FamilyInstanceFilter
 
-`Autodesk.Revit.DB.FamilyInstanceFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.FamilyInstanceFilter` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | FamilyInstanceFilter | 2011 | `public FamilyInstanceFilter ( Document document , ElementId familySymbolId )` |
-| Method | PassesFilter | — | `` |
-| Property | FamilySymbolId | 2011 | `public ElementId FamilySymbolId { get ; }` |
+| Constructor | FamilyInstanceFilter | — | `public FamilyInstanceFilter ( Document document , ElementId familySymbolId )` |
+| Property | FamilySymbolId | — | `public ElementId FamilySymbolId { get ; }` |

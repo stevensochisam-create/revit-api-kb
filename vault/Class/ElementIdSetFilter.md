@@ -1,17 +1,16 @@
 ---
 type: ElementIdSetFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # ElementIdSetFilter
 
-`Autodesk.Revit.DB.ElementIdSetFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementIdSetFilter` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | ElementIdSetFilter | 2021 | `public ElementIdSetFilter ( ICollection < ElementId > idsToInclude )` |
-| Method | GetIdsToInclude | 2021 | `public ICollection < ElementId > GetIdsToInclude ()` |
-| Method | PassesFilter | — | `` |
+| Constructor | ElementIdSetFilter | — | `public ElementIdSetFilter ( ICollection < ElementId > idsToInclude )` |
+| Method | GetIdsToInclude | — | `public ICollection < ElementId > GetIdsToInclude ()` |

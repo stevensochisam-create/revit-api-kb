@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.EditingFailures
 namespace: 
-version: 2024
+version: 2026
 members: 73
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.EditingFailures
 
-`.BuiltInFailures.EditingFailures` · Revit 2024 · 73 members
+`.BuiltInFailures.EditingFailures` · Revit 2026 · 73 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

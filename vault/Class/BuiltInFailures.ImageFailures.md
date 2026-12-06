@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.ImageFailures
 namespace: 
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.ImageFailures
 
-`.BuiltInFailures.ImageFailures` · Revit 2024 · 3 members
+`.BuiltInFailures.ImageFailures` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

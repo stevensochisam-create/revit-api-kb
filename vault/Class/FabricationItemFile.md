@@ -1,21 +1,21 @@
 ---
 type: FabricationItemFile
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # FabricationItemFile
 
-`Autodesk.Revit.DB.FabricationItemFile` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.FabricationItemFile` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetImage | 2019 | `public virtual Bitmap GetImage ()` |
-| Method | IsLoaded | 2019 | `public bool IsLoaded ()` |
-| Method | IsValid | 2019 | `public bool IsValid ()` |
-| Property | Identifier | 2019 | `public string Identifier { get ; }` |
-| Property | IsUsed | 2019 | `public bool IsUsed { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetImage | — | `public virtual Bitmap GetImage ()` |
+| Method | IsLoaded | — | `public bool IsLoaded ()` |
+| Method | IsValid | — | `public bool IsValid ()` |
+| Property | Identifier | — | `public string Identifier { get ; }` |
+| Property | IsUsed | — | `public bool IsUsed { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.MassFailures
 namespace: 
-version: 2024
+version: 2026
 members: 29
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.MassFailures
 
-`.BuiltInFailures.MassFailures` · Revit 2024 · 29 members
+`.BuiltInFailures.MassFailures` · Revit 2026 · 29 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

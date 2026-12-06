@@ -1,14 +1,14 @@
 ---
 type: SymbolicCurveArray
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # SymbolicCurveArray
 
-`Autodesk.Revit.DB.SymbolicCurveArray` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.SymbolicCurveArray` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

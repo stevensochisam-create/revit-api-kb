@@ -1,24 +1,26 @@
 ---
 type: AlphanumericRevisionSettings
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 10
+version: 2026
+members: 12
 tags: [revit-api, class]
 ---
 
 # AlphanumericRevisionSettings
 
-`Autodesk.Revit.DB.AlphanumericRevisionSettings` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.AlphanumericRevisionSettings` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | AlphanumericRevisionSettings | — | `` |
-| Constructor | AlphanumericRevisionSettings | 2016 | `public AlphanumericRevisionSettings ()` |
+| Constructor | AlphanumericRevisionSettings | — | `public AlphanumericRevisionSettings ()` |
+| Constructor | AlphanumericRevisionSettings(AlphanumericRevisionSettings) | — | `public AlphanumericRevisionSettings ( AlphanumericRevisionSettings other )` |
+| Constructor | AlphanumericRevisionSettings(IList<String>, String, String) | — | `public AlphanumericRevisionSettings ( IList < string > sequence , string prefix , string suffix )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetSequence | 2016 | `public IList < string > GetSequence ()` |
-| Method | IsEqual | 2016 | `public bool IsEqual ( AlphanumericRevisionSettings other )` |
-| Method | IsValid | 2016 | `public bool IsValid ()` |
-| Method | SetSequence | 2016 | `public void SetSequence ( IList < string > sequence )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Prefix | 2016 | `public string Prefix { get ; set ; }` |
-| Property | Suffix | 2016 | `public string Suffix { get ; set ; }` |
+| Method | GetSequence | — | `public IList < string > GetSequence ()` |
+| Method | IsEqual | — | `public bool IsEqual ( AlphanumericRevisionSettings other )` |
+| Method | IsValid | — | `public bool IsValid ()` |
+| Method | SetSequence | — | `public void SetSequence ( IList < string > sequence )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Prefix | — | `public string Prefix { get ; set ; }` |
+| Property | Suffix | — | `public string Suffix { get ; set ; }` |

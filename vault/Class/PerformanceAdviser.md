@@ -1,31 +1,45 @@
 ---
 type: PerformanceAdviser
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 17
+version: 2026
+members: 31
 tags: [revit-api, class]
 ---
 
 # PerformanceAdviser
 
-`Autodesk.Revit.DB.PerformanceAdviser` · Revit 2024 · 17 members
+`Autodesk.Revit.DB.PerformanceAdviser` · Revit 2026 · 31 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | AddRule | 2012 | `public void AddRule ( PerformanceAdviserRuleId id , IPerformanceAdviserRule rule )` |
-| Method | DeleteRule | 2012 | `public void DeleteRule ( PerformanceAdviserRuleId id )` |
+| Method | AddRule | — | `public void AddRule ( PerformanceAdviserRuleId id , IPerformanceAdviserRule rule )` |
+| Method | DeleteRule | — | `public void DeleteRule ( PerformanceAdviserRuleId id )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | ExecuteAllRules | 2012 | `public IList < FailureMessage > ExecuteAllRules ( Document document )` |
+| Method | ExecuteAllRules | — | `public IList < FailureMessage > ExecuteAllRules ( Document document )` |
 | Method | ExecuteRules | — | `` |
-| Method | GetAllRuleIds | 2012 | `public IList < PerformanceAdviserRuleId > GetAllRuleIds ()` |
+| Method | ExecuteRules(Document, IList<Int32>) | — | `public IList < FailureMessage > ExecuteRules ( Document document , IList < int > rules )` |
+| Method | ExecuteRules(Document, IList<PerformanceAdviserRuleId>) | — | `public IList < FailureMessage > ExecuteRules ( Document document , IList < PerformanceAdviserRuleId > rules )` |
+| Method | GetAllRuleIds | — | `public IList < PerformanceAdviserRuleId > GetAllRuleIds ()` |
 | Method | GetElementFilterFromRule | — | `` |
-| Method | GetNumberOfRules | 2012 | `public int GetNumberOfRules ()` |
-| Method | GetPerformanceAdviser | 2012 | `public static PerformanceAdviser GetPerformanceAdviser ()` |
+| Method | GetElementFilterFromRule(Int32, Document) | — | `public ElementFilter GetElementFilterFromRule ( int index , Document document )` |
+| Method | GetElementFilterFromRule(PerformanceAdviserRuleId, Document) | — | `public ElementFilter GetElementFilterFromRule ( PerformanceAdviserRuleId id , Document document )` |
+| Method | GetNumberOfRules | — | `public int GetNumberOfRules ()` |
+| Method | GetPerformanceAdviser | — | `public static PerformanceAdviser GetPerformanceAdviser ()` |
 | Method | GetRuleDescription | — | `` |
-| Method | GetRuleId | 2012 | `public PerformanceAdviserRuleId GetRuleId ( int index )` |
+| Method | GetRuleDescription(Int32) | — | `public string GetRuleDescription ( int index )` |
+| Method | GetRuleDescription(PerformanceAdviserRuleId) | — | `public string GetRuleDescription ( PerformanceAdviserRuleId id )` |
+| Method | GetRuleId | — | `public PerformanceAdviserRuleId GetRuleId ( int index )` |
 | Method | GetRuleName | — | `` |
+| Method | GetRuleName(Int32) | — | `public string GetRuleName ( int index )` |
+| Method | GetRuleName(PerformanceAdviserRuleId) | — | `public string GetRuleName ( PerformanceAdviserRuleId id )` |
 | Method | IsRuleEnabled | — | `` |
-| Method | PostWarning | 2012 | `public void PostWarning ( FailureMessage message )` |
+| Method | IsRuleEnabled(Int32) | — | `public bool IsRuleEnabled ( int index )` |
+| Method | IsRuleEnabled(PerformanceAdviserRuleId) | — | `public bool IsRuleEnabled ( PerformanceAdviserRuleId id )` |
+| Method | PostWarning | — | `public void PostWarning ( FailureMessage message )` |
 | Method | SetRuleEnabled | — | `` |
+| Method | SetRuleEnabled(Int32, Boolean) | — | `public void SetRuleEnabled ( int index , bool enabled )` |
+| Method | SetRuleEnabled(PerformanceAdviserRuleId, Boolean) | — | `public void SetRuleEnabled ( PerformanceAdviserRuleId id , bool enabled )` |
 | Method | WillRuleCheckElements | — | `` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | WillRuleCheckElements(Int32) | — | `public bool WillRuleCheckElements ( int index )` |
+| Method | WillRuleCheckElements(PerformanceAdviserRuleId) | — | `public bool WillRuleCheckElements ( PerformanceAdviserRuleId id )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

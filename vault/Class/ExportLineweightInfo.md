@@ -1,19 +1,21 @@
 ---
 type: ExportLineweightInfo
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 5
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # ExportLineweightInfo
 
-`Autodesk.Revit.DB.ExportLineweightInfo` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.ExportLineweightInfo` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ExportLineweightInfo | — | `` |
-| Constructor | ExportLineweightInfo | 2014 | `public ExportLineweightInfo ()` |
+| Constructor | ExportLineweightInfo | — | `public ExportLineweightInfo ()` |
+| Constructor | ExportLineweightInfo(ExportLineweightInfo) | — | `public ExportLineweightInfo ( ExportLineweightInfo other )` |
+| Constructor | ExportLineweightInfo(String) | — | `public ExportLineweightInfo ( string destinationLineweightName )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | DestinationLineweightName | 2014 | `public string DestinationLineweightName { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Property | DestinationLineweightName | — | `public string DestinationLineweightName { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

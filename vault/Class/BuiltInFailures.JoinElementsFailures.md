@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.JoinElementsFailures
 namespace: 
-version: 2024
+version: 2026
 members: 24
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.JoinElementsFailures
 
-`.BuiltInFailures.JoinElementsFailures` · Revit 2024 · 24 members
+`.BuiltInFailures.JoinElementsFailures` · Revit 2026 · 24 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

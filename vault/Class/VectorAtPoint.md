@@ -1,16 +1,17 @@
 ---
 type: VectorAtPoint
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 2
+version: 2026
+members: 3
 tags: [revit-api, class]
 ---
 
 # VectorAtPoint
 
-`Autodesk.Revit.DB.Analysis.VectorAtPoint` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.Analysis.VectorAtPoint` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | VectorAtPoint | — | `` |
-| Method | SetFlags | — | `` |
+| Constructor | VectorAtPoint(IList<XYZ>) | — | `public VectorAtPoint ( IList < XYZ > vectors )` |
+| Constructor | VectorAtPoint(VectorAtPoint) | — | `public VectorAtPoint ( VectorAtPoint otherObject )` |

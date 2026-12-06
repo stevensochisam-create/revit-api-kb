@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.LinkFailures
 namespace: 
-version: 2024
-members: 16
+version: 2026
+members: 17
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.LinkFailures
 
-`.BuiltInFailures.LinkFailures` · Revit 2024 · 16 members
+`.BuiltInFailures.LinkFailures` · Revit 2026 · 17 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ tags: [revit-api, class]
 | Property | CannotOpenLinkedFileServerNotFound | — | `public static FailureDefinitionId CannotOpenLinkedFileServerNotFound { get ; }` |
 | Property | CannotPublishSharedCoordinatesToMirroredNonRevitLinks | — | `public static FailureDefinitionId CannotPublishSharedCoordinatesToMirroredNonRevitLinks { get ; }` |
 | Property | CannotReloadFile | — | `public static FailureDefinitionId CannotReloadFile { get ; }` |
+| Property | CannotReloadNonRvtFileNotFound | — | `public static FailureDefinitionId CannotReloadNonRvtFileNotFound { get ; }` |
 | Property | CannotUnlinkFile | — | `public static FailureDefinitionId CannotUnlinkFile { get ; }` |
 | Property | DataDictionaryDifferentInLink | — | `public static FailureDefinitionId DataDictionaryDifferentInLink { get ; }` |
 | Property | DeleteLinkSymbolPrompt | — | `public static FailureDefinitionId DeleteLinkSymbolPrompt { get ; }` |

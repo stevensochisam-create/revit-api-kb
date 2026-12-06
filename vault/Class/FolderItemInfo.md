@@ -1,18 +1,19 @@
 ---
 type: FolderItemInfo
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 4
+version: 2026
+members: 5
 tags: [revit-api, class]
 ---
 
 # FolderItemInfo
 
-`Autodesk.Revit.DB.FolderItemInfo` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.FolderItemInfo` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | ElementId | 2015 | `public ElementId ElementId { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Name | 2015 | `public string Name { get ; }` |
+| Method | GetGroupingParameterIdPath | — | `public IList < ElementId > GetGroupingParameterIdPath ()` |
+| Property | ElementId | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a later version of Revit. We suggest you use the 'getGroupingParameterIdPath' method instead.")] public ElementId ElementId { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Name | — | `public string Name { get ; }` |

@@ -1,14 +1,14 @@
 ---
 type: DoubleArrayIterator
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # DoubleArrayIterator
 
-`Autodesk.Revit.DB.DoubleArrayIterator` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.DoubleArrayIterator` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

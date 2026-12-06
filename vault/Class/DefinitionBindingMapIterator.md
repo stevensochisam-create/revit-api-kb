@@ -1,14 +1,14 @@
 ---
 type: DefinitionBindingMapIterator
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # DefinitionBindingMapIterator
 
-`Autodesk.Revit.DB.DefinitionBindingMapIterator` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.DefinitionBindingMapIterator` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

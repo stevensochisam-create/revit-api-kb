@@ -1,25 +1,27 @@
 ---
 type: ScheduleSortGroupField
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 11
+version: 2026
+members: 13
 tags: [revit-api, class]
 ---
 
 # ScheduleSortGroupField
 
-`Autodesk.Revit.DB.ScheduleSortGroupField` · Revit 2024 · 11 members
+`Autodesk.Revit.DB.ScheduleSortGroupField` · Revit 2026 · 13 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ScheduleSortGroupField | — | `` |
-| Constructor | ScheduleSortGroupField | 2013 | `public ScheduleSortGroupField ()` |
+| Constructor | ScheduleSortGroupField | — | `public ScheduleSortGroupField ()` |
+| Constructor | ScheduleSortGroupField(ScheduleFieldId) | — | `public ScheduleSortGroupField ( ScheduleFieldId fieldId )` |
+| Constructor | ScheduleSortGroupField(ScheduleFieldId, ScheduleSortOrder) | — | `public ScheduleSortGroupField ( ScheduleFieldId fieldId , ScheduleSortOrder sortOrder )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | FieldId | 2013 | `public ScheduleFieldId FieldId { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | ShowBlankLine | 2013 | `public bool ShowBlankLine { get ; set ; }` |
-| Property | ShowFooter | 2013 | `public bool ShowFooter { get ; set ; }` |
-| Property | ShowFooterCount | 2013 | `public bool ShowFooterCount { get ; set ; }` |
-| Property | ShowFooterTitle | 2013 | `public bool ShowFooterTitle { get ; set ; }` |
-| Property | ShowHeader | 2013 | `public bool ShowHeader { get ; set ; }` |
-| Property | SortOrder | 2013 | `public ScheduleSortOrder SortOrder { get ; set ; }` |
+| Property | FieldId | — | `public ScheduleFieldId FieldId { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | ShowBlankLine | — | `public bool ShowBlankLine { get ; set ; }` |
+| Property | ShowFooter | — | `public bool ShowFooter { get ; set ; }` |
+| Property | ShowFooterCount | — | `public bool ShowFooterCount { get ; set ; }` |
+| Property | ShowFooterTitle | — | `public bool ShowFooterTitle { get ; set ; }` |
+| Property | ShowHeader | — | `public bool ShowHeader { get ; set ; }` |
+| Property | SortOrder | — | `public ScheduleSortOrder SortOrder { get ; set ; }` |

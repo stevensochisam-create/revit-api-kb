@@ -1,16 +1,16 @@
 ---
 type: RebarShapeConstraintFixedSegmentDir
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # RebarShapeConstraintFixedSegmentDir
 
-`Autodesk.Revit.DB.Structure.RebarShapeConstraintFixedSegmentDir` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.Structure.RebarShapeConstraintFixedSegmentDir` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | RebarShapeConstraintFixedSegmentDir | 2012 | `public RebarShapeConstraintFixedSegmentDir ( UV dir )` |
-| Property | Direction | 2012 | `public UV Direction { get ; set ; }` |
+| Constructor | RebarShapeConstraintFixedSegmentDir | — | `public RebarShapeConstraintFixedSegmentDir ( UV dir )` |
+| Property | Direction | — | `public UV Direction { get ; set ; }` |

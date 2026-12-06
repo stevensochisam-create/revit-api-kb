@@ -1,32 +1,31 @@
 ---
 type: DimensionType
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 18
+version: 2026
+members: 17
 tags: [revit-api, class]
 ---
 
 # DimensionType
 
-`Autodesk.Revit.DB.DimensionType` · Revit 2024 · 18 members
+`Autodesk.Revit.DB.DimensionType` · Revit 2026 · 17 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | CanHaveEqualityFormula | — | `public bool CanHaveEqualityFormula ()` |
 | Method | CanHaveOrdinateDimensionSetting | — | `public bool CanHaveOrdinateDimensionSetting ()` |
 | Method | GetAlternateUnitsFormatOptions | — | `public FormatOptions GetAlternateUnitsFormatOptions ()` |
-| Method | GetEqualityFormula | 2017 Subscription Update | `public IList < DimensionEqualityLabelFormatting > GetEqualityFormula ()` |
-| Method | GetOrdinateDimensionSetting | 2017 Subscription Update | `public OrdinateDimensionSetting GetOrdinateDimensionSetting ()` |
+| Method | GetEqualityFormula | — | `public IList < DimensionEqualityLabelFormatting > GetEqualityFormula ()` |
+| Method | GetOrdinateDimensionSetting | — | `public OrdinateDimensionSetting GetOrdinateDimensionSetting ()` |
 | Method | GetSpecTypeId | — | `public ForgeTypeId GetSpecTypeId ()` |
-| Method | GetUnitsFormatOptions | 2017 Subscription Update | `public FormatOptions GetUnitsFormatOptions ()` |
+| Method | GetUnitsFormatOptions | — | `public FormatOptions GetUnitsFormatOptions ()` |
 | Method | SetAlternateUnitsFormatOptions | — | `public void SetAlternateUnitsFormatOptions ( FormatOptions formatOptions )` |
-| Method | SetEqualityFormula | 2017 Subscription Update | `public void SetEqualityFormula ( IList < DimensionEqualityLabelFormatting > formattingArr )` |
-| Method | SetOrdinateDimensionSetting | 2017 Subscription Update | `public void SetOrdinateDimensionSetting ( OrdinateDimensionSetting ordinateDimSetting )` |
-| Method | SetUnitsFormatOptions | 2017 Subscription Update | `public void SetUnitsFormatOptions ( FormatOptions formatOptions )` |
+| Method | SetEqualityFormula | — | `public void SetEqualityFormula ( IList < DimensionEqualityLabelFormatting > formattingArr )` |
+| Method | SetOrdinateDimensionSetting | — | `public void SetOrdinateDimensionSetting ( OrdinateDimensionSetting ordinateDimSetting )` |
+| Method | SetUnitsFormatOptions | — | `public void SetUnitsFormatOptions ( FormatOptions formatOptions )` |
 | Property | AlternateUnits | — | `public AlternateUnits AlternateUnits { get ; set ; }` |
 | Property | AlternateUnitsPrefix | — | `public string AlternateUnitsPrefix { get ; set ; }` |
 | Property | AlternateUnitsSuffix | — | `public string AlternateUnitsSuffix { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | Prefix | 2022 | `public string Prefix { get ; set ; }` |
+| Property | Prefix | — | `public string Prefix { get ; set ; }` |
 | Property | StyleType | — | `public DimensionStyleType StyleType { get ; }` |
-| Property | Suffix | 2022 | `public string Suffix { get ; set ; }` |
+| Property | Suffix | — | `public string Suffix { get ; set ; }` |

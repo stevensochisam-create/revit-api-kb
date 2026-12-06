@@ -1,16 +1,15 @@
 ---
 type: CeilingType
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 2
+version: 2026
+members: 1
 tags: [revit-api, class]
 ---
 
 # CeilingType
 
-`Autodesk.Revit.DB.CeilingType` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.CeilingType` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | Parameter | — | `` |
-| Property | ThermalProperties | 2013 | `public ThermalProperties ThermalProperties { get ; }` |
+| Property | ThermalProperties | — | `public ThermalProperties ThermalProperties { get ; }` |

@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.SteelElementFailures
 namespace: 
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.SteelElementFailures
 
-`.BuiltInFailures.SteelElementFailures` · Revit 2024 · 5 members
+`.BuiltInFailures.SteelElementFailures` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

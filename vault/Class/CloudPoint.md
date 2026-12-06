@@ -1,14 +1,14 @@
 ---
 type: CloudPoint
 namespace: Autodesk.Revit.DB.PointClouds
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # CloudPoint
 
-`Autodesk.Revit.DB.PointClouds.CloudPoint` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.PointClouds.CloudPoint` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

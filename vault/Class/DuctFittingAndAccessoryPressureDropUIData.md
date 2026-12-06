@@ -1,18 +1,18 @@
 ---
 type: DuctFittingAndAccessoryPressureDropUIData
 namespace: Autodesk.Revit.UI.Mechanical
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # DuctFittingAndAccessoryPressureDropUIData
 
-`Autodesk.Revit.UI.Mechanical.DuctFittingAndAccessoryPressureDropUIData` · Revit 2024 · 4 members
+`Autodesk.Revit.UI.Mechanical.DuctFittingAndAccessoryPressureDropUIData` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetUIDataItems | 2014 | `public IList < DuctFittingAndAccessoryPressureDropUIDataItem > GetUIDataItems ()` |
-| Method | GetUnits | 2014 | `public Units GetUnits ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetUIDataItems | — | `public IList < DuctFittingAndAccessoryPressureDropUIDataItem > GetUIDataItems ()` |
+| Method | GetUnits | — | `public Units GetUnits ()` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

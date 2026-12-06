@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.CreationFailures
 namespace: 
-version: 2024
-members: 60
+version: 2026
+members: 64
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.CreationFailures
 
-`.BuiltInFailures.CreationFailures` · Revit 2024 · 60 members
+`.BuiltInFailures.CreationFailures` · Revit 2026 · 64 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -61,6 +61,8 @@ tags: [revit-api, class]
 | Property | CannotDrawRoofWall | — | `public static FailureDefinitionId CannotDrawRoofWall { get ; }` |
 | Property | CannotDrawSingularSlantedWall | — | `public static FailureDefinitionId CannotDrawSingularSlantedWall { get ; }` |
 | Property | CannotDrawSingularSlantedWallError | — | `public static FailureDefinitionId CannotDrawSingularSlantedWallError { get ; }` |
+| Property | CannotDrawToposolid | — | `public static FailureDefinitionId CannotDrawToposolid { get ; }` |
+| Property | CannotDrawToposolidError | — | `public static FailureDefinitionId CannotDrawToposolidError { get ; }` |
 | Property | CannotDrawWalls | — | `public static FailureDefinitionId CannotDrawWalls { get ; }` |
 | Property | CannotDrawWallsError | — | `public static FailureDefinitionId CannotDrawWallsError { get ; }` |
 | Property | CannotMakeRoofFromVerticalFace | — | `public static FailureDefinitionId CannotMakeRoofFromVerticalFace { get ; }` |
@@ -69,6 +71,8 @@ tags: [revit-api, class]
 | Property | CannotMakeSurfaceError | — | `public static FailureDefinitionId CannotMakeSurfaceError { get ; }` |
 | Property | CannotMakeSurfaceWarn | — | `public static FailureDefinitionId CannotMakeSurfaceWarn { get ; }` |
 | Property | CannotMakeToposolid | — | `public static FailureDefinitionId CannotMakeToposolid { get ; }` |
+| Property | CannotMakeToposolidFromVerticalFace | — | `public static FailureDefinitionId CannotMakeToposolidFromVerticalFace { get ; }` |
+| Property | CannotMakeToposolidFromVerticalFaceError | — | `public static FailureDefinitionId CannotMakeToposolidFromVerticalFaceError { get ; }` |
 | Property | CannotMakeWall | — | `public static FailureDefinitionId CannotMakeWall { get ; }` |
 | Property | CannotUpdateWall | — | `public static FailureDefinitionId CannotUpdateWall { get ; }` |
 | Property | SwitchFromLegendBeforeCreateSimilar | — | `public static FailureDefinitionId SwitchFromLegendBeforeCreateSimilar { get ; }` |

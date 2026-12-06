@@ -1,17 +1,18 @@
 ---
 type: CurveElementFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # CurveElementFilter
 
-`Autodesk.Revit.DB.CurveElementFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.CurveElementFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | CurveElementFilter | — | `` |
-| Method | PassesFilter | — | `` |
-| Property | CurveElementType | 2011 | `public CurveElementType CurveElementType { get ; }` |
+| Constructor | CurveElementFilter(CurveElementType) | — | `public CurveElementFilter ( CurveElementType curveElementType )` |
+| Constructor | CurveElementFilter(CurveElementType, Boolean) | — | `public CurveElementFilter ( CurveElementType curveElementType , bool inverted )` |
+| Property | CurveElementType | — | `public CurveElementType CurveElementType { get ; }` |

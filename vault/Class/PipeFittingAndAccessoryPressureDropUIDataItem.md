@@ -1,19 +1,19 @@
 ---
 type: PipeFittingAndAccessoryPressureDropUIDataItem
 namespace: Autodesk.Revit.UI.Plumbing
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # PipeFittingAndAccessoryPressureDropUIDataItem
 
-`Autodesk.Revit.UI.Plumbing.PipeFittingAndAccessoryPressureDropUIDataItem` · Revit 2024 · 5 members
+`Autodesk.Revit.UI.Plumbing.PipeFittingAndAccessoryPressureDropUIDataItem` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetEntity | 2014 | `public Entity GetEntity ()` |
-| Method | GetPipeFittingAndAccessoryData | 2014 | `public PipeFittingAndAccessoryData GetPipeFittingAndAccessoryData ()` |
-| Method | SetEntity | 2014 | `public void SetEntity ( Entity entity )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetEntity | — | `public Entity GetEntity ()` |
+| Method | GetPipeFittingAndAccessoryData | — | `public PipeFittingAndAccessoryData GetPipeFittingAndAccessoryData ()` |
+| Method | SetEntity | — | `public void SetEntity ( Entity entity )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

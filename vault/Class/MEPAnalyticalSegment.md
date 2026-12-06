@@ -1,26 +1,37 @@
 ---
 type: MEPAnalyticalSegment
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 12
+version: 2026
+members: 23
 tags: [revit-api, class]
 ---
 
 # MEPAnalyticalSegment
 
-`Autodesk.Revit.DB.Analysis.MEPAnalyticalSegment` · Revit 2024 · 12 members
+`Autodesk.Revit.DB.Analysis.MEPAnalyticalSegment` · Revit 2026 · 23 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | Area | 2024 | `public double Area { get ; }` |
-| Property | DemandFlow | 2024 | `public double DemandFlow { get ; }` |
-| Property | DomainType | 2024 | `public ConnectorDomainType DomainType { get ; }` |
-| Property | EndNode | 2024 | `public int EndNode { get ; }` |
-| Property | Id | 2024 | `public int Id { get ; }` |
-| Property | InnerDiameter | 2024 | `public double InnerDiameter { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | RevitElementId | 2024 | `public ElementId RevitElementId { get ; }` |
-| Property | Roughness | 2024 | `public double Roughness { get ; }` |
-| Property | SegmentType | 2024 | `public MEPAnalyticalSegmentType SegmentType { get ; }` |
-| Property | StartNode | 2024 | `public int StartNode { get ; }` |
+| Method | GetFlowCharacteristics | — | `public string GetFlowCharacteristics ( Document doc )` |
+| Method | GetFlowConvergenceCharacteristic | — | `public FlowConvergenceCharacteristic GetFlowConvergenceCharacteristic ( Document doc , out FlowPositionCharacteristic outPosition )` |
+| Method | GetFlowTransitionCharacteristic | — | `public FlowTransitionCharacteristic GetFlowTransitionCharacteristic ( Document doc )` |
+| Method | GetLossCoefficientOverride | — | `public double GetLossCoefficientOverride ()` |
+| Method | GetNetworkSegmentId | — | `public MEPNetworkSegmentId GetNetworkSegmentId ()` |
+| Method | GetPressureDropOverride | — | `public double GetPressureDropOverride ()` |
+| Method | IsSegmentOverridable | — | `public bool IsSegmentOverridable ()` |
+| Method | SetLossCoefficientOverride | — | `public void SetLossCoefficientOverride ( MEPAnalyticalModelData analyticalModel , double lossCoefficient )` |
+| Method | SetOverrideType | — | `public void SetOverrideType ( MEPAnalyticalModelData analyticalModel , SegmentOverrideType overrideType )` |
+| Method | SetPressureDropOverride | — | `public void SetPressureDropOverride ( MEPAnalyticalModelData analyticalModel , double pressureDrop )` |
+| Property | Area | — | `public double Area { get ; }` |
+| Property | DemandFlow | — | `public double DemandFlow { get ; }` |
+| Property | DomainType | — | `public ConnectorDomainType DomainType { get ; }` |
+| Property | EndNode | — | `public int EndNode { get ; }` |
+| Property | Id | — | `public int Id { get ; }` |
+| Property | InnerDiameter | — | `public double InnerDiameter { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | OverrideType | — | `public SegmentOverrideType OverrideType { get ; }` |
+| Property | RevitElementId | — | `public ElementId RevitElementId { get ; }` |
+| Property | Roughness | — | `public double Roughness { get ; }` |
+| Property | SegmentType | — | `public MEPAnalyticalSegmentType SegmentType { get ; }` |
+| Property | StartNode | — | `public int StartNode { get ; }` |

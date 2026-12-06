@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.InaccurateFailures
 namespace: 
-version: 2024
+version: 2026
 members: 13
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.InaccurateFailures
 
-`.BuiltInFailures.InaccurateFailures` · Revit 2024 · 13 members
+`.BuiltInFailures.InaccurateFailures` · Revit 2026 · 13 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

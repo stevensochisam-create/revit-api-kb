@@ -1,20 +1,20 @@
 ---
 type: AreaBasedLoadType
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # AreaBasedLoadType
 
-`Autodesk.Revit.DB.Electrical.AreaBasedLoadType` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.Electrical.AreaBasedLoadType` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Create | 2023 | `public static AreaBasedLoadType Create ( Document document , string name )` |
-| Property | ApparentPowerDensity | 2023 | `public double ApparentPowerDensity { get ; set ; }` |
-| Property | LoadClassification | 2023 | `public ElementId LoadClassification { get ; set ; }` |
-| Property | LoadDensity | 2023 | `public double LoadDensity { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | PowerFactor | 2023 | `public double PowerFactor { get ; set ; }` |
+| Method | Create | — | `public static AreaBasedLoadType Create ( Document document , string name )` |
+| Property | ApparentPowerDensity | — | `public double ApparentPowerDensity { get ; set ; }` |
+| Property | LoadClassification | — | `public ElementId LoadClassification { get ; set ; }` |
+| Property | LoadDensity | — | `public double LoadDensity { get ; set ; }` |
+| Property | PowerFactor | — | `public double PowerFactor { get ; set ; }` |
+| Property | PowerFactorState | — | `public PowerFactorStateType PowerFactorState { get ; set ; }` |

@@ -1,14 +1,14 @@
 ---
 type: PrintParameters
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 21
 tags: [revit-api, class]
 ---
 
 # PrintParameters
 
-`Autodesk.Revit.DB.PrintParameters` · Revit 2024 · 21 members
+`Autodesk.Revit.DB.PrintParameters` · Revit 2026 · 21 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ tags: [revit-api, class]
 | Property | HideScopeBoxes | — | `public bool HideScopeBoxes { get ; set ; }` |
 | Property | HideUnreferencedViewTags | — | `public bool HideUnreferencedViewTags { get ; set ; }` |
 | Property | MarginType | — | `public MarginType MarginType { get ; set ; }` |
-| Property | MaskCoincidentLines | 2015 | `public bool MaskCoincidentLines { get ; set ; }` |
+| Property | MaskCoincidentLines | — | `public bool MaskCoincidentLines { get ; set ; }` |
 | Property | OriginOffsetX | — | `public double OriginOffsetX { get ; set ; }` |
 | Property | OriginOffsetY | — | `public double OriginOffsetY { get ; set ; }` |
 | Property | PageOrientation | — | `public PageOrientationType PageOrientation { get ; set ; }` |

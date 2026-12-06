@@ -1,25 +1,20 @@
 ---
 type: UIMacroManager
 namespace: Autodesk.Revit.UI.Macros
-version: 2024
-members: 11
+version: 2026
+members: 6
 tags: [revit-api, class]
 ---
 
 # UIMacroManager
 
-`Autodesk.Revit.UI.Macros.UIMacroManager` · Revit 2024 · 11 members
+`Autodesk.Revit.UI.Macros.UIMacroManager` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | AddModule | 2014 | `public MacroModule AddModule ( ModuleSettings moduleSettings , MacroEnvironment environment )` |
+| Method | AddModule | — | `public MacroModule AddModule ( ModuleSettings moduleSettings , MacroEnvironment environment , IModuleMaker maker )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | EditMacro | 2014 | `public void EditMacro ( Macro macro )` |
-| Method | EditModule | 2014 | `public void EditModule ( MacroModule module )` |
-| Method | GetMacroManager | — | `` |
-| Method | GetUIDocumentMacroSecurityOptions | 2014 | `public static UIDocumentMacroOptions GetUIDocumentMacroSecurityOptions ( UIApplication application )` |
-| Method | RemoveModule | 2014 | `public void RemoveModule ( MacroModule module )` |
-| Method | SetUIDocumentMacroSecurityOptions | 2014 | `public static void SetUIDocumentMacroSecurityOptions ( UIApplication application , UIDocumentMacroOptions macroOptions )` |
-| Method | StepInto | 2014 | `public void StepInto ( Macro macro )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | MacroManager | 2014 | `public MacroManager MacroManager { get ; }` |
+| Method | GetMacroManager | — | `public static UIMacroManager GetMacroManager ( UIApplication application )` |
+| Method | RemoveModule | — | `public void RemoveModule ( MacroModule module )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | MacroManager | — | `public MacroManager MacroManager { get ; }` |

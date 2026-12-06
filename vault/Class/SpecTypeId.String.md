@@ -1,14 +1,14 @@
 ---
 type: SpecTypeId.String
 namespace: 
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # SpecTypeId.String
 
-`.SpecTypeId.String` · Revit 2024 · 3 members
+`.SpecTypeId.String` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

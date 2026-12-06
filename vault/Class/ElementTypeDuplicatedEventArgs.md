@@ -1,17 +1,17 @@
 ---
 type: ElementTypeDuplicatedEventArgs
 namespace: Autodesk.Revit.DB.Events
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # ElementTypeDuplicatedEventArgs
 
-`Autodesk.Revit.DB.Events.ElementTypeDuplicatedEventArgs` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Events.ElementTypeDuplicatedEventArgs` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | NewElementTypeId | 2015 | `public ElementId NewElementTypeId { get ; }` |
-| Property | NewName | 2015 | `public string NewName { get ; }` |
-| Property | OriginalElementTypeId | 2015 | `public ElementId OriginalElementTypeId { get ; }` |
+| Property | NewElementTypeId | — | `public ElementId NewElementTypeId { get ; }` |
+| Property | NewName | — | `public string NewName { get ; }` |
+| Property | OriginalElementTypeId | — | `public ElementId OriginalElementTypeId { get ; }` |

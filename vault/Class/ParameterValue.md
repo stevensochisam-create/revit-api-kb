@@ -1,19 +1,19 @@
 ---
 type: ParameterValue
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # ParameterValue
 
-`Autodesk.Revit.DB.ParameterValue` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.ParameterValue` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Copy | 2016 Subscription Update | `public ParameterValue Copy ()` |
+| Method | Copy | — | `public ParameterValue Copy ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | IsEqual | 2016 Subscription Update | `public bool IsEqual ( ParameterValue other )` |
-| Method | IsSameType | 2016 Subscription Update | `public bool IsSameType ( ParameterValue other )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | IsEqual | — | `public bool IsEqual ( ParameterValue other )` |
+| Method | IsSameType | — | `public bool IsSameType ( ParameterValue other )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

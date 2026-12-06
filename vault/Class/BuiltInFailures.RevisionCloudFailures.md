@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.RevisionCloudFailures
 namespace: 
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.RevisionCloudFailures
 
-`.BuiltInFailures.RevisionCloudFailures` · Revit 2024 · 5 members
+`.BuiltInFailures.RevisionCloudFailures` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

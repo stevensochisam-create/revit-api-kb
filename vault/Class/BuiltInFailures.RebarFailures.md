@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.RebarFailures
 namespace: 
-version: 2024
-members: 63
+version: 2026
+members: 74
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.RebarFailures
 
-`.BuiltInFailures.RebarFailures` · Revit 2024 · 63 members
+`.BuiltInFailures.RebarFailures` · Revit 2026 · 74 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -25,7 +25,10 @@ tags: [revit-api, class]
 | Property | CantMakeFillets | — | `public static FailureDefinitionId CantMakeFillets { get ; }` |
 | Property | ChangeUnitsFormatWarn | — | `public static FailureDefinitionId ChangeUnitsFormatWarn { get ; }` |
 | Property | ClearPresentationForAllBarsInRebarSet | — | `public static FailureDefinitionId ClearPresentationForAllBarsInRebarSet { get ; }` |
+| Property | ConstraintForHandleIsDisabled | — | `public static FailureDefinitionId ConstraintForHandleIsDisabled { get ; }` |
 | Property | CoverTooLong | — | `public static FailureDefinitionId CoverTooLong { get ; }` |
+| Property | CrankDoesntFitSegment | — | `public static FailureDefinitionId CrankDoesntFitSegment { get ; }` |
+| Property | CrankTypeWasDeleted | — | `public static FailureDefinitionId CrankTypeWasDeleted { get ; }` |
 | Property | DelayedConstraintForHandle | — | `public static FailureDefinitionId DelayedConstraintForHandle { get ; }` |
 | Property | HideAllBarsInRebarSet | — | `public static FailureDefinitionId HideAllBarsInRebarSet { get ; }` |
 | Property | HostTopologyChange | — | `public static FailureDefinitionId HostTopologyChange { get ; }` |
@@ -35,7 +38,7 @@ tags: [revit-api, class]
 | Property | InvalidRebarHostNonConcrete | — | `public static FailureDefinitionId InvalidRebarHostNonConcrete { get ; }` |
 | Property | InvalidRebarHostNonStructural | — | `public static FailureDefinitionId InvalidRebarHostNonStructural { get ; }` |
 | Property | InvalidRebarHostWrongCategory | — | `public static FailureDefinitionId InvalidRebarHostWrongCategory { get ; }` |
-| Property | Inverted3dShape | — | `public static FailureDefinitionId Inverted3dShape { get ; }` |
+| Property | Inverted3dShape | — | `[ ObsoleteAttribute ("This value is deprecated in Revit 2026 and may be removed in a later version of Revit.")] public static FailureDefinitionId Inverted3dShape { get ; }` |
 | Property | MaxHookExtensionMultiplierWarn | — | `public static FailureDefinitionId MaxHookExtensionMultiplierWarn { get ; }` |
 | Property | MissingCurrentConstraintForHandle | — | `public static FailureDefinitionId MissingCurrentConstraintForHandle { get ; }` |
 | Property | NoRebarSelected | — | `public static FailureDefinitionId NoRebarSelected { get ; }` |
@@ -50,8 +53,13 @@ tags: [revit-api, class]
 | Property | RebarBendRadiusTooBigWarn | — | `public static FailureDefinitionId RebarBendRadiusTooBigWarn { get ; }` |
 | Property | RebarConstraintWarning | — | `public static FailureDefinitionId RebarConstraintWarning { get ; }` |
 | Property | RebarContainerOutSideOfHostWarning | — | `public static FailureDefinitionId RebarContainerOutSideOfHostWarning { get ; }` |
+| Property | RebarCrankCannotBeAddedToShape | — | `public static FailureDefinitionId RebarCrankCannotBeAddedToShape { get ; }` |
+| Property | RebarCrankOverEndTreatment | — | `public static FailureDefinitionId RebarCrankOverEndTreatment { get ; }` |
+| Property | RebarCrankOverHook | — | `public static FailureDefinitionId RebarCrankOverHook { get ; }` |
 | Property | RebarDimensionalConstraintLost | — | `public static FailureDefinitionId RebarDimensionalConstraintLost { get ; }` |
+| Property | RebarEndTreatmentOverCrank | — | `public static FailureDefinitionId RebarEndTreatmentOverCrank { get ; }` |
 | Property | RebarEndTreatmentOverHook | — | `public static FailureDefinitionId RebarEndTreatmentOverHook { get ; }` |
+| Property | RebarHookOverCrank | — | `public static FailureDefinitionId RebarHookOverCrank { get ; }` |
 | Property | RebarHookOverEndTreatment | — | `public static FailureDefinitionId RebarHookOverEndTreatment { get ; }` |
 | Property | RebarHooksDontMatchShape | — | `public static FailureDefinitionId RebarHooksDontMatchShape { get ; }` |
 | Property | RebarIllegalBarType | — | `public static FailureDefinitionId RebarIllegalBarType { get ; }` |
@@ -62,13 +70,16 @@ tags: [revit-api, class]
 | Property | RebarShapeFailure | — | `public static FailureDefinitionId RebarShapeFailure { get ; }` |
 | Property | RebarShapeFailureCustomError | — | `public static FailureDefinitionId RebarShapeFailureCustomError { get ; }` |
 | Property | RebarShapeFailureCustomWarning | — | `public static FailureDefinitionId RebarShapeFailureCustomWarning { get ; }` |
+| Property | RebarShapeFailureDueToStaggerOffset | — | `public static FailureDefinitionId RebarShapeFailureDueToStaggerOffset { get ; }` |
 | Property | RebarSpacingTooSmall | — | `public static FailureDefinitionId RebarSpacingTooSmall { get ; }` |
 | Property | RebarTooShortImperial | — | `public static FailureDefinitionId RebarTooShortImperial { get ; }` |
 | Property | RebarTooShortMetric | — | `public static FailureDefinitionId RebarTooShortMetric { get ; }` |
+| Property | RemoveSpliceBetweenBars | — | `public static FailureDefinitionId RemoveSpliceBetweenBars { get ; }` |
 | Property | SketchDimensionsRemoved | — | `public static FailureDefinitionId SketchDimensionsRemoved { get ; }` |
 | Property | SketchDimsBWFRemoved | — | `public static FailureDefinitionId SketchDimsBWFRemoved { get ; }` |
 | Property | SketchFreeFormSet | — | `public static FailureDefinitionId SketchFreeFormSet { get ; }` |
 | Property | SketchNonPlanarFreeForm | — | `public static FailureDefinitionId SketchNonPlanarFreeForm { get ; }` |
+| Property | SpliceTypeWasDeleted | — | `public static FailureDefinitionId SpliceTypeWasDeleted { get ; }` |
 | Property | StandardHookBendDiameterTooLarge | — | `public static FailureDefinitionId StandardHookBendDiameterTooLarge { get ; }` |
 | Property | StandardHookBendDiameterTooSmall | — | `public static FailureDefinitionId StandardHookBendDiameterTooSmall { get ; }` |
 | Property | TooLargeNumberOfBars | — | `public static FailureDefinitionId TooLargeNumberOfBars { get ; }` |

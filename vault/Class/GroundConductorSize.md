@@ -1,14 +1,14 @@
 ---
 type: GroundConductorSize
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # GroundConductorSize
 
-`Autodesk.Revit.DB.Electrical.GroundConductorSize` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Electrical.GroundConductorSize` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

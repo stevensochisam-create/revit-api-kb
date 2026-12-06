@@ -1,20 +1,19 @@
 ---
 type: BuiltInFailures.MEPCalculationFailures
 namespace: 
-version: 2024
-members: 45
+version: 2026
+members: 43
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.MEPCalculationFailures
 
-`.BuiltInFailures.MEPCalculationFailures` · Revit 2024 · 45 members
+`.BuiltInFailures.MEPCalculationFailures` · Revit 2026 · 43 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Property | AtLeastOneEquipmentOnDuty | — | `public static FailureDefinitionId AtLeastOneEquipmentOnDuty { get ; }` |
 | Property | ClassificationNotSetInFamily | — | `public static FailureDefinitionId ClassificationNotSetInFamily { get ; }` |
-| Property | DemandFlowAndPressureLossNotSetInLossFamily | — | `public static FailureDefinitionId DemandFlowAndPressureLossNotSetInLossFamily { get ; }` |
 | Property | DemandFlowNotSetInLossFamily | — | `public static FailureDefinitionId DemandFlowNotSetInLossFamily { get ; }` |
 | Property | DuctFittingAndAccessoryPressureDropCalculatorNotAvailable | — | `public static FailureDefinitionId DuctFittingAndAccessoryPressureDropCalculatorNotAvailable { get ; }` |
 | Property | DuctPressureDropCalculatorNotAvailable | — | `public static FailureDefinitionId DuctPressureDropCalculatorNotAvailable { get ; }` |
@@ -53,7 +52,6 @@ tags: [revit-api, class]
 | Property | PipeFittingAndAccessoryPressureDropCalculatorNotAvailable | — | `public static FailureDefinitionId PipeFittingAndAccessoryPressureDropCalculatorNotAvailable { get ; }` |
 | Property | PipePressureDropCalculatorNotAvailable | — | `public static FailureDefinitionId PipePressureDropCalculatorNotAvailable { get ; }` |
 | Property | PlumbingFlowCalculatorNotAvailable | — | `public static FailureDefinitionId PlumbingFlowCalculatorNotAvailable { get ; }` |
-| Property | PressureLossNotSetInLossFamily | — | `public static FailureDefinitionId PressureLossNotSetInLossFamily { get ; }` |
 | Property | PumpPressureNotComputed | — | `public static FailureDefinitionId PumpPressureNotComputed { get ; }` |
 | Property | SeparationNotAtJunction | — | `public static FailureDefinitionId SeparationNotAtJunction { get ; }` |
 | Property | SeparationWithOddJunction | — | `public static FailureDefinitionId SeparationWithOddJunction { get ; }` |

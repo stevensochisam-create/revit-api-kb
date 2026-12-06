@@ -1,20 +1,19 @@
 ---
 type: SpotDimension
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 6
+version: 2026
+members: 5
 tags: [revit-api, class]
 ---
 
 # SpotDimension
 
-`Autodesk.Revit.DB.SpotDimension` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.SpotDimension` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | CanFlip | 2021.2 | `public bool CanFlip ()` |
-| Method | Flip | 2021.2 | `public void Flip ()` |
-| Property | LeaderHasShoulder | 2021.1 | `public bool LeaderHasShoulder { get ; set ; }` |
-| Property | LeaderShoulderPosition | 2021.1 | `public XYZ LeaderShoulderPosition { get ; set ; }` |
-| Property | Parameter | — | `` |
+| Method | CanFlip | — | `public bool CanFlip ()` |
+| Method | Flip | — | `public void Flip ()` |
+| Property | LeaderHasShoulder | — | `public bool LeaderHasShoulder { get ; set ; }` |
+| Property | LeaderShoulderPosition | — | `public XYZ LeaderShoulderPosition { get ; set ; }` |
 | Property | SpotDimensionType | — | `public SpotDimensionType SpotDimensionType { get ; set ; }` |

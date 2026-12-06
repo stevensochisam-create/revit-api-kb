@@ -1,26 +1,28 @@
 ---
 type: ExternalResourceReference
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 12
+version: 2026
+members: 14
 tags: [revit-api, class]
 ---
 
 # ExternalResourceReference
 
-`Autodesk.Revit.DB.ExternalResourceReference` · Revit 2024 · 12 members
+`Autodesk.Revit.DB.ExternalResourceReference` · Revit 2026 · 14 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ExternalResourceReference | — | `` |
-| Method | CreateLocalResource | 2015 | `public static ExternalResourceReference CreateLocalResource ( Document doc , ExternalResourceType resourceType , ModelPath path , PathType pathType )` |
+| Constructor | ExternalResourceReference(ExternalResourceReference) | — | `public ExternalResourceReference ( ExternalResourceReference other )` |
+| Constructor | ExternalResourceReference(Guid, IDictionary<String, String>, String, String) | — | `public ExternalResourceReference ( Guid serverId , IDictionary < string , string > referenceInformation , string version , string inSessionPath )` |
+| Method | CreateLocalResource | — | `public static ExternalResourceReference CreateLocalResource ( Document doc , ExternalResourceType resourceType , ModelPath path , PathType pathType )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetReferenceInformation | 2015 | `public IDictionary < string , string > GetReferenceInformation ()` |
-| Method | GetResourceShortDisplayName | 2015 | `public string GetResourceShortDisplayName ()` |
-| Method | GetResourceVersionStatus | 2015 | `public ResourceVersionStatus GetResourceVersionStatus ()` |
-| Method | HasValidDisplayPath | 2015 | `public bool HasValidDisplayPath ()` |
-| Method | IsValidReference | 2015 | `public bool IsValidReference ( ExternalResourceType resourceType )` |
-| Property | InSessionPath | 2015 | `public string InSessionPath { get ; internal set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | ServerId | 2015 | `public Guid ServerId { get ; }` |
-| Property | Version | 2015 | `public string Version { get ; internal set ; }` |
+| Method | GetReferenceInformation | — | `public IDictionary < string , string > GetReferenceInformation ()` |
+| Method | GetResourceShortDisplayName | — | `public string GetResourceShortDisplayName ()` |
+| Method | GetResourceVersionStatus | — | `public ResourceVersionStatus GetResourceVersionStatus ()` |
+| Method | HasValidDisplayPath | — | `public bool HasValidDisplayPath ()` |
+| Method | IsValidReference | — | `public bool IsValidReference ( ExternalResourceType resourceType )` |
+| Property | InSessionPath | — | `public string InSessionPath { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | ServerId | — | `public Guid ServerId { get ; }` |
+| Property | Version | — | `public string Version { get ; }` |

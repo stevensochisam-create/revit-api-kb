@@ -1,17 +1,18 @@
 ---
 type: StringParameterValue
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # StringParameterValue
 
-`Autodesk.Revit.DB.StringParameterValue` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.StringParameterValue` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | StringParameterValue | — | `` |
-| Constructor | StringParameterValue | 2016 Subscription Update | `public StringParameterValue ()` |
-| Property | Value | 2016 Subscription Update | `public string Value { get ; set ; }` |
+| Constructor | StringParameterValue | — | `public StringParameterValue ()` |
+| Constructor | StringParameterValue(String) | — | `public StringParameterValue ( string value )` |
+| Property | Value | — | `public string Value { get ; set ; }` |

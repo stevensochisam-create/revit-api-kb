@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.ConnectorFailures
 namespace: 
-version: 2024
+version: 2026
 members: 41
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.ConnectorFailures
 
-`.BuiltInFailures.ConnectorFailures` · Revit 2024 · 41 members
+`.BuiltInFailures.ConnectorFailures` · Revit 2026 · 41 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

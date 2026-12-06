@@ -1,28 +1,29 @@
 ---
 type: ColorWithTransparency
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 14
+version: 2026
+members: 15
 tags: [revit-api, class]
 ---
 
 # ColorWithTransparency
 
-`Autodesk.Revit.DB.ColorWithTransparency` · Revit 2024 · 14 members
+`Autodesk.Revit.DB.ColorWithTransparency` · Revit 2026 · 15 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ColorWithTransparency | — | `` |
-| Constructor | ColorWithTransparency | 2017 | `public ColorWithTransparency ()` |
+| Constructor | ColorWithTransparency | — | `public ColorWithTransparency ()` |
+| Constructor | ColorWithTransparency(UInt32, UInt32, UInt32, UInt32) | — | `public ColorWithTransparency ( uint red , uint green , uint blue , uint transparency )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetBlue | 2017 | `public uint GetBlue ()` |
-| Method | GetColor | 2017 | `public Color GetColor ()` |
-| Method | GetGreen | 2017 | `public uint GetGreen ()` |
-| Method | GetRed | 2017 | `public uint GetRed ()` |
-| Method | GetTransparency | 2017 | `public uint GetTransparency ()` |
-| Method | SetBlue | 2017 | `public void SetBlue ( uint blue )` |
-| Method | SetColor | 2017 | `public void SetColor ( Color color )` |
-| Method | SetGreen | 2017 | `public void SetGreen ( uint green )` |
-| Method | SetRed | 2017 | `public void SetRed ( uint red )` |
-| Method | SetTransparency | 2017 | `public void SetTransparency ( uint transparency )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetBlue | — | `public uint GetBlue ()` |
+| Method | GetColor | — | `public Color GetColor ()` |
+| Method | GetGreen | — | `public uint GetGreen ()` |
+| Method | GetRed | — | `public uint GetRed ()` |
+| Method | GetTransparency | — | `public uint GetTransparency ()` |
+| Method | SetBlue | — | `public void SetBlue ( uint blue )` |
+| Method | SetColor | — | `public void SetColor ( Color color )` |
+| Method | SetGreen | — | `public void SetGreen ( uint green )` |
+| Method | SetRed | — | `public void SetRed ( uint red )` |
+| Method | SetTransparency | — | `public void SetTransparency ( uint transparency )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

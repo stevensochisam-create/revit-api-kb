@@ -1,21 +1,22 @@
 ---
 type: ConnectionInputPointInfo
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 7
+version: 2026
+members: 8
 tags: [revit-api, class]
 ---
 
 # ConnectionInputPointInfo
 
-`Autodesk.Revit.DB.Structure.ConnectionInputPointInfo` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.Structure.ConnectionInputPointInfo` · Revit 2026 · 8 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ConnectionInputPointInfo | — | `` |
-| Constructor | ConnectionInputPointInfo | 2021 | `public ConnectionInputPointInfo ()` |
+| Constructor | ConnectionInputPointInfo | — | `public ConnectionInputPointInfo ()` |
+| Constructor | ConnectionInputPointInfo(String, Int32, String) | — | `public ConnectionInputPointInfo ( string ptSelectionText , int inputMemberIndex , string restrictionType )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | InputMemberIndex | 2021 | `public int InputMemberIndex { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | PointSelectionText | 2021 | `public string PointSelectionText { get ; set ; }` |
-| Property | RestrictionType | 2021 | `public string RestrictionType { get ; set ; }` |
+| Property | InputMemberIndex | — | `public int InputMemberIndex { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | PointSelectionText | — | `public string PointSelectionText { get ; set ; }` |
+| Property | RestrictionType | — | `public string RestrictionType { get ; set ; }` |

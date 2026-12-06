@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.SiteImportFailures
 namespace: 
-version: 2024
+version: 2026
 members: 12
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.SiteImportFailures
 
-`.BuiltInFailures.SiteImportFailures` · Revit 2024 · 12 members
+`.BuiltInFailures.SiteImportFailures` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

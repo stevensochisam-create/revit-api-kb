@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.PartMakerMethodForWallFailures
 namespace: 
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.PartMakerMethodForWallFailures
 
-`.BuiltInFailures.PartMakerMethodForWallFailures` · Revit 2024 · 3 members
+`.BuiltInFailures.PartMakerMethodForWallFailures` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

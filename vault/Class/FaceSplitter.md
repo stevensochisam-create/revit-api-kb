@@ -1,17 +1,16 @@
 ---
 type: FaceSplitter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # FaceSplitter
 
-`Autodesk.Revit.DB.FaceSplitter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.FaceSplitter` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetBoundaries | 2020 | `public IList < CurveLoop > GetBoundaries ()` |
-| Property | Parameter | — | `` |
-| Property | SplitElementId | 2012 | `public ElementId SplitElementId { get ; }` |
+| Method | GetBoundaries | — | `public IList < CurveLoop > GetBoundaries ()` |
+| Property | SplitElementId | — | `public ElementId SplitElementId { get ; }` |

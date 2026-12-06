@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.CurtainWallFailures
 namespace: 
-version: 2024
+version: 2026
 members: 38
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.CurtainWallFailures
 
-`.BuiltInFailures.CurtainWallFailures` · Revit 2024 · 38 members
+`.BuiltInFailures.CurtainWallFailures` · Revit 2026 · 38 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

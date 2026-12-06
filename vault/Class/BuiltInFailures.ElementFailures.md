@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.ElementFailures
 namespace: 
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.ElementFailures
 
-`.BuiltInFailures.ElementFailures` · Revit 2024 · 3 members
+`.BuiltInFailures.ElementFailures` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

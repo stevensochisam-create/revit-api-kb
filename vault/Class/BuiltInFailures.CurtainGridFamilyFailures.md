@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.CurtainGridFamilyFailures
 namespace: 
-version: 2024
+version: 2026
 members: 20
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.CurtainGridFamilyFailures
 
-`.BuiltInFailures.CurtainGridFamilyFailures` · Revit 2024 · 20 members
+`.BuiltInFailures.CurtainGridFamilyFailures` · Revit 2026 · 20 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ tags: [revit-api, class]
 | Property | CurtainPanelsParamDefinedTypeDefinedCirculary | — | `public static FailureDefinitionId CurtainPanelsParamDefinedTypeDefinedCirculary { get ; }` |
 | Property | CurtainSystemCouldnotReacquireFaces | — | `public static FailureDefinitionId CurtainSystemCouldnotReacquireFaces { get ; }` |
 | Property | InvalidCurtainPanelInModel | — | `public static FailureDefinitionId InvalidCurtainPanelInModel { get ; }` |
-| Property | MullionProfileContainsMoreThanOneOrOpenLoop | — | `public static FailureDefinitionId MullionProfileContainsMoreThanOneOrOpenLoop { get ; }` |
+| Property | MullionProfileContainsOpenLoop | — | `public static FailureDefinitionId MullionProfileContainsOpenLoop { get ; }` |
 | Property | NonSystemPanelFamiliesCannotBeUsed | — | `public static FailureDefinitionId NonSystemPanelFamiliesCannotBeUsed { get ; }` |
 | Property | PanelsSlightlyMalformedCorruption | — | `public static FailureDefinitionId PanelsSlightlyMalformedCorruption { get ; }` |
 | Property | PanelsSlightlyMalformedWarning | — | `public static FailureDefinitionId PanelsSlightlyMalformedWarning { get ; }` |

@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.WallJoinRoofFailures
 namespace: 
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.WallJoinRoofFailures
 
-`.BuiltInFailures.WallJoinRoofFailures` · Revit 2024 · 5 members
+`.BuiltInFailures.WallJoinRoofFailures` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

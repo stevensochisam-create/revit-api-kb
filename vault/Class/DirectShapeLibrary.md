@@ -1,24 +1,26 @@
 ---
 type: DirectShapeLibrary
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 10
+version: 2026
+members: 12
 tags: [revit-api, class]
 ---
 
 # DirectShapeLibrary
 
-`Autodesk.Revit.DB.DirectShapeLibrary` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.DirectShapeLibrary` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | AddDefinition | — | `` |
-| Method | AddDefinitionType | 2015 | `public void AddDefinitionType ( string id , ElementId typeId )` |
-| Method | Contains | 2015 | `public bool Contains ( string id )` |
-| Method | ContainsType | 2015 | `public bool ContainsType ( string name )` |
+| Method | AddDefinition(String, GeometryObject) | — | `public void AddDefinition ( string id , GeometryObject GNode )` |
+| Method | AddDefinition(String, IList<GeometryObject>) | — | `public void AddDefinition ( string id , IList < GeometryObject > GNodes )` |
+| Method | AddDefinitionType | — | `public void AddDefinitionType ( string id , ElementId typeId )` |
+| Method | Contains | — | `public bool Contains ( string id )` |
+| Method | ContainsType | — | `public bool ContainsType ( string name )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | FindDefinition | 2015 | `public IList < GeometryObject > FindDefinition ( string id )` |
-| Method | FindDefinitionType | 2015 | `public ElementId FindDefinitionType ( string id )` |
-| Method | GetDirectShapeLibrary | 2015 | `public static DirectShapeLibrary GetDirectShapeLibrary ( Document ADoc )` |
-| Method | Reset | 2015 | `public void Reset ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | FindDefinition | — | `public IList < GeometryObject > FindDefinition ( string id )` |
+| Method | FindDefinitionType | — | `public ElementId FindDefinitionType ( string id )` |
+| Method | GetDirectShapeLibrary | — | `public static DirectShapeLibrary GetDirectShapeLibrary ( Document ADoc )` |
+| Method | Reset | — | `public void Reset ()` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

@@ -1,15 +1,15 @@
 ---
 type: IRevisionsOnSheetUIServer
 namespace: Autodesk.Revit.UI
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # IRevisionsOnSheetUIServer
 
-`Autodesk.Revit.UI.IRevisionsOnSheetUIServer` · Revit 2024 · 1 members
+`Autodesk.Revit.UI.IRevisionsOnSheetUIServer` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | ShowDialog | 2024 | `bool ShowDialog ( RevisionsOnSheetUIServiceData data )` |
+| Method | ShowDialog | — | `bool ShowDialog ( RevisionsOnSheetUIServiceData data )` |

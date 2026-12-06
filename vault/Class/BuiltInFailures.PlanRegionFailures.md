@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.PlanRegionFailures
 namespace: 
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.PlanRegionFailures
 
-`.BuiltInFailures.PlanRegionFailures` · Revit 2024 · 5 members
+`.BuiltInFailures.PlanRegionFailures` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

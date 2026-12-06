@@ -1,32 +1,33 @@
 ---
 type: MEPNetworkSegmentData
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 18
+version: 2026
+members: 19
 tags: [revit-api, class]
 ---
 
 # MEPNetworkSegmentData
 
-`Autodesk.Revit.DB.Analysis.MEPNetworkSegmentData` · Revit 2024 · 18 members
+`Autodesk.Revit.DB.Analysis.MEPNetworkSegmentData` · Revit 2026 · 19 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | MEPNetworkSegmentData | — | `` |
-| Constructor | MEPNetworkSegmentData | 2024 | `public MEPNetworkSegmentData ()` |
+| Constructor | MEPNetworkSegmentData | — | `public MEPNetworkSegmentData ()` |
+| Constructor | MEPNetworkSegmentData(MEPNetworkSegmentData) | — | `public MEPNetworkSegmentData ( MEPNetworkSegmentData other )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetDownstreamSegments | 2024 | `public IList < MEPNetworkSegmentId > GetDownstreamSegments ()` |
-| Method | GetUpstreamSegments | 2024 | `public IList < MEPNetworkSegmentId > GetUpstreamSegments ()` |
-| Method | IsValid | 2024 | `public bool IsValid ()` |
-| Property | Coefficient | 2024 | `public double Coefficient { get ; }` |
-| Property | Flow | 2024 | `public double Flow { get ; }` |
-| Property | FlowState | 2024 | `public PipeFlowState FlowState { get ; }` |
-| Property | FrictionFactor | 2024 | `public double FrictionFactor { get ; }` |
-| Property | IsCriticalPath | 2024 | `public bool IsCriticalPath { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | PressureDrop | 2024 | `public double PressureDrop { get ; }` |
-| Property | RelativeRoughness | 2024 | `public double RelativeRoughness { get ; }` |
-| Property | ReynoldsNumber | 2024 | `public double ReynoldsNumber { get ; }` |
-| Property | SectionNumber | 2024 | `public int SectionNumber { get ; }` |
-| Property | Velocity | 2024 | `public double Velocity { get ; }` |
-| Property | VelocityPressure | 2024 | `public double VelocityPressure { get ; }` |
+| Method | GetDownstreamSegments | — | `public IList < MEPNetworkSegmentId > GetDownstreamSegments ()` |
+| Method | GetUpstreamSegments | — | `public IList < MEPNetworkSegmentId > GetUpstreamSegments ()` |
+| Method | IsValid | — | `public bool IsValid ()` |
+| Property | Coefficient | — | `public double Coefficient { get ; }` |
+| Property | Flow | — | `public double Flow { get ; }` |
+| Property | FlowState | — | `public PipeFlowState FlowState { get ; }` |
+| Property | FrictionFactor | — | `public double FrictionFactor { get ; }` |
+| Property | IsCriticalPath | — | `public bool IsCriticalPath { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | PressureDrop | — | `public double PressureDrop { get ; }` |
+| Property | RelativeRoughness | — | `public double RelativeRoughness { get ; }` |
+| Property | ReynoldsNumber | — | `public double ReynoldsNumber { get ; }` |
+| Property | SectionNumber | — | `public int SectionNumber { get ; }` |
+| Property | Velocity | — | `public double Velocity { get ; }` |
+| Property | VelocityPressure | — | `public double VelocityPressure { get ; }` |

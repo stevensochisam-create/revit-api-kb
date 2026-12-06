@@ -1,30 +1,31 @@
 ---
 type: OBJExportOptions
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 16
+version: 2026
+members: 17
 tags: [revit-api, class]
 ---
 
 # OBJExportOptions
 
-`Autodesk.Revit.DB.OBJExportOptions` · Revit 2024 · 16 members
+`Autodesk.Revit.DB.OBJExportOptions` · Revit 2026 · 17 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | OBJExportOptions | — | `` |
-| Constructor | OBJExportOptions | 2023 | `public OBJExportOptions ()` |
-| Method | IsGridAspectRatioSet | 2023 | `public bool IsGridAspectRatioSet ()` |
-| Method | IsMaxEdgeLengthSet | 2023 | `public bool IsMaxEdgeLengthSet ()` |
-| Method | IsNormalToleranceSet | 2023 | `public bool IsNormalToleranceSet ()` |
-| Method | IsSurfaceToleranceSet | 2023 | `public bool IsSurfaceToleranceSet ()` |
-| Method | IsValidForGridAspectRatio | 2023 | `public static bool IsValidForGridAspectRatio ( double value )` |
-| Method | IsValidForMaxEdgeLength | 2023 | `public static bool IsValidForMaxEdgeLength ( double value )` |
-| Method | IsValidForNormalTolerance | 2023 | `public static bool IsValidForNormalTolerance ( double value )` |
-| Method | IsValidForSurfaceTolerance | 2023 | `public static bool IsValidForSurfaceTolerance ( double value )` |
-| Method | SetTessellationSettings | 2023 | `public void SetTessellationSettings ( ExportResolution resolutionType )` |
-| Property | GridAspectRatio | 2023 | `public double GridAspectRatio { get ; set ; }` |
-| Property | MaxEdgeLength | 2023 | `public double MaxEdgeLength { get ; set ; }` |
-| Property | NormalTolerance | 2023 | `public double NormalTolerance { get ; set ; }` |
-| Property | SurfaceTolerance | 2023 | `public double SurfaceTolerance { get ; set ; }` |
-| Property | TargetUnit | 2023 | `public ExportUnit TargetUnit { get ; set ; }` |
+| Constructor | OBJExportOptions | — | `public OBJExportOptions ()` |
+| Constructor | OBJExportOptions(ExportResolution) | — | `public OBJExportOptions ( ExportResolution resolutionType )` |
+| Method | IsGridAspectRatioSet | — | `public bool IsGridAspectRatioSet ()` |
+| Method | IsMaxEdgeLengthSet | — | `public bool IsMaxEdgeLengthSet ()` |
+| Method | IsNormalToleranceSet | — | `public bool IsNormalToleranceSet ()` |
+| Method | IsSurfaceToleranceSet | — | `public bool IsSurfaceToleranceSet ()` |
+| Method | IsValidForGridAspectRatio | — | `public static bool IsValidForGridAspectRatio ( double value )` |
+| Method | IsValidForMaxEdgeLength | — | `public static bool IsValidForMaxEdgeLength ( double value )` |
+| Method | IsValidForNormalTolerance | — | `public static bool IsValidForNormalTolerance ( double value )` |
+| Method | IsValidForSurfaceTolerance | — | `public static bool IsValidForSurfaceTolerance ( double value )` |
+| Method | SetTessellationSettings | — | `public void SetTessellationSettings ( ExportResolution resolutionType )` |
+| Property | GridAspectRatio | — | `public double GridAspectRatio { get ; set ; }` |
+| Property | MaxEdgeLength | — | `public double MaxEdgeLength { get ; set ; }` |
+| Property | NormalTolerance | — | `public double NormalTolerance { get ; set ; }` |
+| Property | SurfaceTolerance | — | `public double SurfaceTolerance { get ; set ; }` |
+| Property | TargetUnit | — | `public ExportUnit TargetUnit { get ; set ; }` |

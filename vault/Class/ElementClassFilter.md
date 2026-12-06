@@ -1,17 +1,18 @@
 ---
 type: ElementClassFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # ElementClassFilter
 
-`Autodesk.Revit.DB.ElementClassFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementClassFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ElementClassFilter | — | `` |
-| Method | GetElementClass | 2011 | `public Type GetElementClass ()` |
-| Method | PassesFilter | — | `` |
+| Constructor | ElementClassFilter(Type) | — | `public ElementClassFilter ( Type type )` |
+| Constructor | ElementClassFilter(Type, Boolean) | — | `public ElementClassFilter ( Type type , bool inverted )` |
+| Method | GetElementClass | — | `public Type GetElementClass ()` |

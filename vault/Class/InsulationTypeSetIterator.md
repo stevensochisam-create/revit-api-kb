@@ -1,14 +1,14 @@
 ---
 type: InsulationTypeSetIterator
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # InsulationTypeSetIterator
 
-`Autodesk.Revit.DB.Electrical.InsulationTypeSetIterator` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.Electrical.InsulationTypeSetIterator` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

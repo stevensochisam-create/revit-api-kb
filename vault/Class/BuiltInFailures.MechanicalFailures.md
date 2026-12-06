@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.MechanicalFailures
 namespace: 
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.MechanicalFailures
 
-`.BuiltInFailures.MechanicalFailures` · Revit 2024 · 7 members
+`.BuiltInFailures.MechanicalFailures` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

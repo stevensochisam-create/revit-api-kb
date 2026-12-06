@@ -1,26 +1,27 @@
 ---
 type: AnalysisDisplayVectorSettings
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 12
+version: 2026
+members: 13
 tags: [revit-api, class]
 ---
 
 # AnalysisDisplayVectorSettings
 
-`Autodesk.Revit.DB.Analysis.AnalysisDisplayVectorSettings` · Revit 2024 · 12 members
+`Autodesk.Revit.DB.Analysis.AnalysisDisplayVectorSettings` · Revit 2026 · 13 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | AnalysisDisplayVectorSettings | — | `` |
-| Constructor | AnalysisDisplayVectorSettings | 2012 | `public AnalysisDisplayVectorSettings ()` |
+| Constructor | AnalysisDisplayVectorSettings | — | `public AnalysisDisplayVectorSettings ()` |
+| Constructor | AnalysisDisplayVectorSettings(AnalysisDisplayVectorSettings) | — | `public AnalysisDisplayVectorSettings ( AnalysisDisplayVectorSettings other )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | IsEqual | 2012 | `public bool IsEqual ( AnalysisDisplayVectorSettings other )` |
-| Property | ArrowLineWeight | 2012 | `public int ArrowLineWeight { get ; set ; }` |
-| Property | ArrowheadScale | 2012 | `public AnalysisDisplayStyleVectorArrowheadScale ArrowheadScale { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Rounding | 2012 | `public double Rounding { get ; set ; }` |
-| Property | TextTypeId | 2012 | `public ElementId TextTypeId { get ; set ; }` |
-| Property | VectorOrientation | 2012 | `public AnalysisDisplayStyleVectorOrientation VectorOrientation { get ; set ; }` |
-| Property | VectorPosition | 2012 | `public AnalysisDisplayStyleVectorPosition VectorPosition { get ; set ; }` |
-| Property | VectorTextType | 2012 | `public AnalysisDisplayStyleVectorTextType VectorTextType { get ; set ; }` |
+| Method | IsEqual | — | `public bool IsEqual ( AnalysisDisplayVectorSettings other )` |
+| Property | ArrowLineWeight | — | `public int ArrowLineWeight { get ; set ; }` |
+| Property | ArrowheadScale | — | `public AnalysisDisplayStyleVectorArrowheadScale ArrowheadScale { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Rounding | — | `public double Rounding { get ; set ; }` |
+| Property | TextTypeId | — | `public ElementId TextTypeId { get ; set ; }` |
+| Property | VectorOrientation | — | `public AnalysisDisplayStyleVectorOrientation VectorOrientation { get ; set ; }` |
+| Property | VectorPosition | — | `public AnalysisDisplayStyleVectorPosition VectorPosition { get ; set ; }` |
+| Property | VectorTextType | — | `public AnalysisDisplayStyleVectorTextType VectorTextType { get ; set ; }` |

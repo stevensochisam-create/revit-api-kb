@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.FabricFailures
 namespace: 
-version: 2024
+version: 2026
 members: 28
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.FabricFailures
 
-`.BuiltInFailures.FabricFailures` · Revit 2024 · 28 members
+`.BuiltInFailures.FabricFailures` · Revit 2026 · 28 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

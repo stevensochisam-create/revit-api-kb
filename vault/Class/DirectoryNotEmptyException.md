@@ -1,14 +1,14 @@
 ---
 type: DirectoryNotEmptyException
 namespace: Autodesk.Revit.Exceptions
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # DirectoryNotEmptyException
 
-`Autodesk.Revit.Exceptions.DirectoryNotEmptyException` · Revit 2024 · 1 members
+`Autodesk.Revit.Exceptions.DirectoryNotEmptyException` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

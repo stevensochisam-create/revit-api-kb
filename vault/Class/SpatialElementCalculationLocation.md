@@ -1,16 +1,15 @@
 ---
 type: SpatialElementCalculationLocation
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 2
+version: 2026
+members: 1
 tags: [revit-api, class]
 ---
 
 # SpatialElementCalculationLocation
 
-`Autodesk.Revit.DB.SpatialElementCalculationLocation` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.SpatialElementCalculationLocation` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | MarkerPosition | 2014 | `public XYZ MarkerPosition { get ; }` |
-| Property | Parameter | — | `` |
+| Property | MarkerPosition | — | `public XYZ MarkerPosition { get ; }` |

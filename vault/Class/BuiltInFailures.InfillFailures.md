@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.InfillFailures
 namespace: 
-version: 2024
+version: 2026
 members: 13
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.InfillFailures
 
-`.BuiltInFailures.InfillFailures` · Revit 2024 · 13 members
+`.BuiltInFailures.InfillFailures` · Revit 2026 · 13 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

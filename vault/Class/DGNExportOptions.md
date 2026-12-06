@@ -1,24 +1,25 @@
 ---
 type: DGNExportOptions
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 10
+version: 2026
+members: 11
 tags: [revit-api, class]
 ---
 
 # DGNExportOptions
 
-`Autodesk.Revit.DB.DGNExportOptions` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.DGNExportOptions` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | DGNExportOptions | — | `` |
 | Constructor | DGNExportOptions | — | `public DGNExportOptions ()` |
-| Method | GetExportLineweightTable | 2014 | `public ExportLineweightTable GetExportLineweightTable ()` |
-| Method | GetPredefinedOptions | 2013 | `public static DGNExportOptions GetPredefinedOptions ( Document document , string setup )` |
+| Constructor | DGNExportOptions(DGNExportOptions) | — | `public DGNExportOptions ( DGNExportOptions option )` |
+| Method | GetExportLineweightTable | — | `public ExportLineweightTable GetExportLineweightTable ()` |
+| Method | GetPredefinedOptions | — | `public static DGNExportOptions GetPredefinedOptions ( Document document , string setup )` |
 | Method | GetPredefinedSetupNames | — | `public static IList < string > GetPredefinedSetupNames ( Document document )` |
-| Method | SetExportLineweightTable | 2014 | `public void SetExportLineweightTable ( ExportLineweightTable lineweightTable )` |
-| Property | FileVersion | 2013 | `public DGNFileFormat FileVersion { get ; set ; }` |
+| Method | SetExportLineweightTable | — | `public void SetExportLineweightTable ( ExportLineweightTable lineweightTable )` |
+| Property | FileVersion | — | `public DGNFileFormat FileVersion { get ; set ; }` |
 | Property | MergedViews | — | `public bool MergedViews { get ; set ; }` |
-| Property | SeedName | 2013 | `public string SeedName { get ; set ; }` |
-| Property | WorkingUnits | 2021.1 | `public bool WorkingUnits { get ; set ; }` |
+| Property | SeedName | — | `public string SeedName { get ; set ; }` |
+| Property | WorkingUnits | — | `public bool WorkingUnits { get ; set ; }` |

@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.IlluminationFailures
 namespace: 
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.IlluminationFailures
 
-`.BuiltInFailures.IlluminationFailures` · Revit 2024 · 4 members
+`.BuiltInFailures.IlluminationFailures` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

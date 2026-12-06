@@ -1,19 +1,19 @@
 ---
 type: IFCFileReadOptions
 namespace: Autodesk.Revit.DB.IFC
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # IFCFileReadOptions
 
-`Autodesk.Revit.DB.IFC.IFCFileReadOptions` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.IFC.IFCFileReadOptions` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | IFCFileReadOptions | 2014 | `public IFCFileReadOptions ()` |
+| Constructor | IFCFileReadOptions | — | `public IFCFileReadOptions ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | FileName | 2014 | `public string FileName { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | XMLConfigFileName | 2014 | `public string XMLConfigFileName { get ; set ; }` |
+| Property | FileName | — | `public string FileName { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | XMLConfigFileName | — | `public string XMLConfigFileName { get ; set ; }` |

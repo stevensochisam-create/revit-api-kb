@@ -1,14 +1,14 @@
 ---
 type: ExportLineweightTable
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 15
 tags: [revit-api, class]
 ---
 
 # ExportLineweightTable
 
-`Autodesk.Revit.DB.ExportLineweightTable` · Revit 2024 · 15 members
+`Autodesk.Revit.DB.ExportLineweightTable` · Revit 2026 · 15 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -25,5 +25,5 @@ tags: [revit-api, class]
 | Method | GetValues | — | `public IList < ExportLineweightInfo > GetValues ()` |
 | Method | Remove | — | `public void Remove ( ExportLineweightKey exportLineweightKey )` |
 | Property | Count | — | `public int Count { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Item | 2014 | `public ExportLineweightInfo this [ ExportLineweightKey lineweightKey ] { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Item | — | `public ExportLineweightInfo this [ ExportLineweightKey lineweightKey ] { get ; set ; }` |

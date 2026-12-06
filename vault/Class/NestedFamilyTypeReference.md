@@ -1,18 +1,17 @@
 ---
 type: NestedFamilyTypeReference
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 4
+version: 2026
+members: 3
 tags: [revit-api, class]
 ---
 
 # NestedFamilyTypeReference
 
-`Autodesk.Revit.DB.NestedFamilyTypeReference` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.NestedFamilyTypeReference` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | CategoryId | 2016 | `public ElementId CategoryId { get ; }` |
-| Property | FamilyName | 2016 | `public string FamilyName { get ; }` |
-| Property | Parameter | — | `` |
-| Property | TypeName | 2016 | `public string TypeName { get ; }` |
+| Property | CategoryId | — | `public ElementId CategoryId { get ; }` |
+| Property | FamilyName | — | `public string FamilyName { get ; }` |
+| Property | TypeName | — | `public string TypeName { get ; }` |

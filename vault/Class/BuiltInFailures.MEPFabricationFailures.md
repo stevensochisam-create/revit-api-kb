@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.MEPFabricationFailures
 namespace: 
-version: 2024
-members: 55
+version: 2026
+members: 59
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.MEPFabricationFailures
 
-`.BuiltInFailures.MEPFabricationFailures` · Revit 2024 · 55 members
+`.BuiltInFailures.MEPFabricationFailures` · Revit 2026 · 59 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -26,6 +26,9 @@ tags: [revit-api, class]
 | Property | FabricationHangerSizeNotMatch | — | `public static FailureDefinitionId FabricationHangerSizeNotMatch { get ; }` |
 | Property | FabricationOutOfSizeCondition | — | `public static FailureDefinitionId FabricationOutOfSizeCondition { get ; }` |
 | Property | FabricationOverSizedCheck | — | `public static FailureDefinitionId FabricationOverSizedCheck { get ; }` |
+| Property | FabricationPartBadConnectionAlignmentWarning | — | `public static FailureDefinitionId FabricationPartBadConnectionAlignmentWarning { get ; }` |
+| Property | FabricationPartBadConnectionConnectivityWarning | — | `public static FailureDefinitionId FabricationPartBadConnectionConnectivityWarning { get ; }` |
+| Property | FabricationPartBadConnectionSizeWarning | — | `public static FailureDefinitionId FabricationPartBadConnectionSizeWarning { get ; }` |
 | Property | FabricationPartCannotBeMirrored | — | `public static FailureDefinitionId FabricationPartCannotBeMirrored { get ; }` |
 | Property | FabricationPartCannotChangeServiceSizeWarning | — | `public static FailureDefinitionId FabricationPartCannotChangeServiceSizeWarning { get ; }` |
 | Property | FabricationPartCannotChangeSlopeError | — | `public static FailureDefinitionId FabricationPartCannotChangeSlopeError { get ; }` |
@@ -44,6 +47,7 @@ tags: [revit-api, class]
 | Property | FabricationPartFitFailure | — | `public static FailureDefinitionId FabricationPartFitFailure { get ; }` |
 | Property | FabricationPartHasInvalidGeometry | — | `public static FailureDefinitionId FabricationPartHasInvalidGeometry { get ; }` |
 | Property | FabricationPartInvalidConnection | — | `public static FailureDefinitionId FabricationPartInvalidConnection { get ; }` |
+| Property | FabricationPartInvalidInsulationSpecificationWarning | — | `public static FailureDefinitionId FabricationPartInvalidInsulationSpecificationWarning { get ; }` |
 | Property | FabricationPartInvalidSpecification | — | `public static FailureDefinitionId FabricationPartInvalidSpecification { get ; }` |
 | Property | FabricationPartNoPartTypeFound | — | `public static FailureDefinitionId FabricationPartNoPartTypeFound { get ; }` |
 | Property | FabricationPartNotAttachedToStraight | — | `public static FailureDefinitionId FabricationPartNotAttachedToStraight { get ; }` |

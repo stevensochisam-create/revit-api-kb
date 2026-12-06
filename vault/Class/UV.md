@@ -1,19 +1,20 @@
 ---
 type: UV
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 23
+version: 2026
+members: 26
 tags: [revit-api, class]
 ---
 
 # UV
 
-`Autodesk.Revit.DB.UV` · Revit 2024 · 23 members
+`Autodesk.Revit.DB.UV` · Revit 2026 · 26 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | UV | — | `` |
 | Constructor | UV | — | `public UV ()` |
+| Constructor | UV(Double, Double) | — | `public UV ( double u , double v )` |
 | Method | Add | — | `public UV Add ( UV source )` |
 | Method | AngleTo | — | `public double AngleTo ( UV source )` |
 | Method | CrossProduct | — | `public double CrossProduct ( UV source )` |
@@ -22,6 +23,8 @@ tags: [revit-api, class]
 | Method | DotProduct | — | `public double DotProduct ( UV source )` |
 | Method | GetLength | — | `public double GetLength ()` |
 | Method | IsAlmostEqualTo | — | `` |
+| Method | IsAlmostEqualTo(UV) | — | `public bool IsAlmostEqualTo ( UV source )` |
+| Method | IsAlmostEqualTo(UV, Double) | — | `public bool IsAlmostEqualTo ( UV source , double tolerance )` |
 | Method | IsUnitLength | — | `public bool IsUnitLength ()` |
 | Method | IsZeroLength | — | `public bool IsZeroLength ()` |
 | Method | Multiply | — | `public UV Multiply ( double value )` |

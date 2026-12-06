@@ -1,16 +1,15 @@
 ---
 type: FabricAreaType
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 2
+version: 2026
+members: 1
 tags: [revit-api, class]
 ---
 
 # FabricAreaType
 
-`Autodesk.Revit.DB.Structure.FabricAreaType` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.Structure.FabricAreaType` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | CreateDefaultFabricAreaType | 2015 | `public static ElementId CreateDefaultFabricAreaType ( Document aDoc )` |
-| Property | Parameter | — | `` |
+| Method | CreateDefaultFabricAreaType | — | `public static ElementId CreateDefaultFabricAreaType ( Document aDoc )` |

@@ -1,23 +1,24 @@
 ---
 type: TemporaryGraphicsManager
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 9
+version: 2026
+members: 10
 tags: [revit-api, class]
 ---
 
 # TemporaryGraphicsManager
 
-`Autodesk.Revit.DB.TemporaryGraphicsManager` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.TemporaryGraphicsManager` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | AddControl | 2022 | `public int AddControl ( InCanvasControlData data , ElementId ownerViewId )` |
-| Method | Clear | 2022 | `public void Clear ()` |
+| Method | AddControl | — | `public int AddControl ( InCanvasControlData data , ElementId ownerViewId )` |
+| Method | Clear | — | `public void Clear ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetAll | 2022 | `public ICollection < int > GetAll ()` |
-| Method | GetTemporaryGraphicsManager | 2022 | `public static TemporaryGraphicsManager GetTemporaryGraphicsManager ( Document document )` |
-| Method | RemoveControl | 2022 | `public void RemoveControl ( int index )` |
-| Method | SetVisibility | 2022 | `public void SetVisibility ( int index , bool visible )` |
-| Method | UpdateControl | 2022 | `public void UpdateControl ( int index , InCanvasControlData data )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetAll | — | `public ICollection < int > GetAll ()` |
+| Method | GetTemporaryGraphicsManager | — | `public static TemporaryGraphicsManager GetTemporaryGraphicsManager ( Document document )` |
+| Method | RemoveControl | — | `public void RemoveControl ( int index )` |
+| Method | SetTooltip | — | `public void SetTooltip ( int index , string tooltip )` |
+| Method | SetVisibility | — | `public void SetVisibility ( int index , bool visible )` |
+| Method | UpdateControl | — | `public void UpdateControl ( int index , InCanvasControlData data )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

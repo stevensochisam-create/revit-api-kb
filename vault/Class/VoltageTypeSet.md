@@ -1,14 +1,14 @@
 ---
 type: VoltageTypeSet
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # VoltageTypeSet
 
-`Autodesk.Revit.DB.Electrical.VoltageTypeSet` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.Electrical.VoltageTypeSet` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

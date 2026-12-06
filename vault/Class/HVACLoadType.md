@@ -1,29 +1,28 @@
 ---
 type: HVACLoadType
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 15
+version: 2026
+members: 14
 tags: [revit-api, class]
 ---
 
 # HVACLoadType
 
-`Autodesk.Revit.DB.Analysis.HVACLoadType` · Revit 2024 · 15 members
+`Autodesk.Revit.DB.Analysis.HVACLoadType` · Revit 2026 · 14 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | AirChangesPerHour | 2018 | `public double AirChangesPerHour { get ; set ; }` |
-| Property | AreaPerPerson | 2018 | `public double AreaPerPerson { get ; set ; }` |
-| Property | CoolingSetPoint | 2021.1 | `public double CoolingSetPoint { get ; set ; }` |
-| Property | DehumidificationSetPoint | 2021.1 | `public double DehumidificationSetPoint { get ; set ; }` |
-| Property | HeatingSetPoint | 2021.1 | `public double HeatingSetPoint { get ; set ; }` |
-| Property | HumidificationSetPoint | 2021.1 | `public double HumidificationSetPoint { get ; set ; }` |
-| Property | LatentHeatGainPerPerson | 2018 | `public double LatentHeatGainPerPerson { get ; set ; }` |
-| Property | LightingLoadDensity | 2018 | `public double LightingLoadDensity { get ; set ; }` |
-| Property | OutdoorAirFlowStandard | 2018 | `public OutdoorAirFlowStandard OutdoorAirFlowStandard { get ; set ; }` |
-| Property | OutdoorAirPerArea | 2018 | `public double OutdoorAirPerArea { get ; set ; }` |
-| Property | OutdoorAirPerPerson | 2018 | `public double OutdoorAirPerPerson { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | PlenumLighting | 2018 | `public double PlenumLighting { get ; set ; }` |
-| Property | PowerLoadDensity | 2018 | `public double PowerLoadDensity { get ; set ; }` |
-| Property | SensibleHeatGainPerPerson | 2018 | `public double SensibleHeatGainPerPerson { get ; set ; }` |
+| Property | AirChangesPerHour | — | `public double AirChangesPerHour { get ; set ; }` |
+| Property | AreaPerPerson | — | `public double AreaPerPerson { get ; set ; }` |
+| Property | CoolingSetPoint | — | `public double CoolingSetPoint { get ; set ; }` |
+| Property | DehumidificationSetPoint | — | `public double DehumidificationSetPoint { get ; set ; }` |
+| Property | HeatingSetPoint | — | `public double HeatingSetPoint { get ; set ; }` |
+| Property | HumidificationSetPoint | — | `public double HumidificationSetPoint { get ; set ; }` |
+| Property | LatentHeatGainPerPerson | — | `public double LatentHeatGainPerPerson { get ; set ; }` |
+| Property | LightingLoadDensity | — | `public double LightingLoadDensity { get ; set ; }` |
+| Property | OutdoorAirFlowStandard | — | `public OutdoorAirFlowStandard OutdoorAirFlowStandard { get ; set ; }` |
+| Property | OutdoorAirPerArea | — | `public double OutdoorAirPerArea { get ; set ; }` |
+| Property | OutdoorAirPerPerson | — | `public double OutdoorAirPerPerson { get ; set ; }` |
+| Property | PlenumLighting | — | `public double PlenumLighting { get ; set ; }` |
+| Property | PowerLoadDensity | — | `public double PowerLoadDensity { get ; set ; }` |
+| Property | SensibleHeatGainPerPerson | — | `public double SensibleHeatGainPerPerson { get ; set ; }` |

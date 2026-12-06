@@ -1,17 +1,18 @@
 ---
 type: DoubleParameterValue
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # DoubleParameterValue
 
-`Autodesk.Revit.DB.DoubleParameterValue` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.DoubleParameterValue` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | DoubleParameterValue | — | `` |
-| Constructor | DoubleParameterValue | 2016 Subscription Update | `public DoubleParameterValue ()` |
-| Property | Value | 2016 Subscription Update | `public double Value { get ; set ; }` |
+| Constructor | DoubleParameterValue | — | `public DoubleParameterValue ()` |
+| Constructor | DoubleParameterValue(Double) | — | `public DoubleParameterValue ( double value )` |
+| Property | Value | — | `public double Value { get ; set ; }` |

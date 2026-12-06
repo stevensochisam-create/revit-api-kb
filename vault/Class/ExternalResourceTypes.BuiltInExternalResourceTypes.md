@@ -1,14 +1,14 @@
 ---
 type: ExternalResourceTypes.BuiltInExternalResourceTypes
 namespace: 
-version: 2024
+version: 2026
 members: 16
 tags: [revit-api, class]
 ---
 
 # ExternalResourceTypes.BuiltInExternalResourceTypes
 
-`.ExternalResourceTypes.BuiltInExternalResourceTypes` · Revit 2024 · 16 members
+`.ExternalResourceTypes.BuiltInExternalResourceTypes` · Revit 2026 · 16 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

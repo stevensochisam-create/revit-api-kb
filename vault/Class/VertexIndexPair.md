@@ -1,14 +1,14 @@
 ---
 type: VertexIndexPair
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # VertexIndexPair
 
-`Autodesk.Revit.DB.VertexIndexPair` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.VertexIndexPair` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

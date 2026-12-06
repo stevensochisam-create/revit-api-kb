@@ -1,18 +1,18 @@
 ---
 type: RelinquishedItems
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # RelinquishedItems
 
-`Autodesk.Revit.DB.RelinquishedItems` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.RelinquishedItems` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetRelinquishedElements | 2014 | `public ICollection < ElementId > GetRelinquishedElements ()` |
-| Method | GetRelinquishedWorksets | 2014 | `public ICollection < WorksetId > GetRelinquishedWorksets ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetRelinquishedElements | — | `public ICollection < ElementId > GetRelinquishedElements ()` |
+| Method | GetRelinquishedWorksets | — | `public ICollection < WorksetId > GetRelinquishedWorksets ()` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

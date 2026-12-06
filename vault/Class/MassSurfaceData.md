@@ -1,33 +1,32 @@
 ---
 type: MassSurfaceData
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 19
+version: 2026
+members: 18
 tags: [revit-api, class]
 ---
 
 # MassSurfaceData
 
-`Autodesk.Revit.DB.Analysis.MassSurfaceData` · Revit 2024 · 19 members
+`Autodesk.Revit.DB.Analysis.MassSurfaceData` · Revit 2026 · 18 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetFaceReferences | 2012 | `public IList < Reference > GetFaceReferences ()` |
-| Property | Area | 2012 | `public double Area { get ; }` |
-| Property | CategoryIdForConceptualSurfaceType | 2012 | `public ElementId CategoryIdForConceptualSurfaceType { get ; }` |
-| Property | ConceptualConstructionId | 2012 | `public ElementId ConceptualConstructionId { get ; set ; }` |
-| Property | IsConceptualConstructionByEnergyData | 2012 | `public bool IsConceptualConstructionByEnergyData { get ; set ; }` |
-| Property | IsGlazingShaded | 2012 | `public bool IsGlazingShaded { get ; set ; }` |
-| Property | IsSlab | 2012 | `public bool IsSlab { get ; }` |
-| Property | IsUnderground | 2012 | `public bool IsUnderground { get ; set ; }` |
-| Property | MassLevelDataId | 2012 | `public ElementId MassLevelDataId { get ; }` |
-| Property | MaterialId | 2012 | `public ElementId MaterialId { get ; set ; }` |
-| Property | MaterialType | 2012 | `public MassSurfaceDataMaterialType MaterialType { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | PercentageGlazing | 2012 | `public double PercentageGlazing { get ; set ; }` |
-| Property | PercentageSkylights | 2012 | `public double PercentageSkylights { get ; set ; }` |
-| Property | ReferenceElementId | 2012 | `public ElementId ReferenceElementId { get ; }` |
-| Property | ShadeDepth | 2012 | `public double ShadeDepth { get ; set ; }` |
-| Property | SillHeight | 2012 | `public double SillHeight { get ; set ; }` |
-| Property | SkylightWidth | 2012 | `public double SkylightWidth { get ; set ; }` |
-| Property | SurfaceDataSource | 2012 | `public MassSurfaceDataSource SurfaceDataSource { get ; set ; }` |
+| Method | GetFaceReferences | — | `public IList < Reference > GetFaceReferences ()` |
+| Property | Area | — | `public double Area { get ; }` |
+| Property | CategoryIdForConceptualSurfaceType | — | `public ElementId CategoryIdForConceptualSurfaceType { get ; }` |
+| Property | ConceptualConstructionId | — | `public ElementId ConceptualConstructionId { get ; set ; }` |
+| Property | IsConceptualConstructionByEnergyData | — | `public bool IsConceptualConstructionByEnergyData { get ; set ; }` |
+| Property | IsGlazingShaded | — | `public bool IsGlazingShaded { get ; set ; }` |
+| Property | IsSlab | — | `public bool IsSlab { get ; }` |
+| Property | IsUnderground | — | `public bool IsUnderground { get ; set ; }` |
+| Property | MassLevelDataId | — | `public ElementId MassLevelDataId { get ; }` |
+| Property | MaterialId | — | `public ElementId MaterialId { get ; set ; }` |
+| Property | MaterialType | — | `public MassSurfaceDataMaterialType MaterialType { get ; set ; }` |
+| Property | PercentageGlazing | — | `public double PercentageGlazing { get ; set ; }` |
+| Property | PercentageSkylights | — | `public double PercentageSkylights { get ; set ; }` |
+| Property | ReferenceElementId | — | `public ElementId ReferenceElementId { get ; }` |
+| Property | ShadeDepth | — | `public double ShadeDepth { get ; set ; }` |
+| Property | SillHeight | — | `public double SillHeight { get ; set ; }` |
+| Property | SkylightWidth | — | `public double SkylightWidth { get ; set ; }` |
+| Property | SurfaceDataSource | — | `public MassSurfaceDataSource SurfaceDataSource { get ; set ; }` |

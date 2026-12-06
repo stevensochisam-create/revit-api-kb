@@ -1,17 +1,18 @@
 ---
 type: StructuralMaterialTypeFilter
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # StructuralMaterialTypeFilter
 
-`Autodesk.Revit.DB.Structure.StructuralMaterialTypeFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Structure.StructuralMaterialTypeFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | StructuralMaterialTypeFilter | — | `` |
-| Method | PassesFilter | — | `` |
-| Property | StructuralMaterialType | 2011 | `public StructuralMaterialType StructuralMaterialType { get ; }` |
+| Constructor | StructuralMaterialTypeFilter(StructuralMaterialType) | — | `public StructuralMaterialTypeFilter ( StructuralMaterialType structuralMaterialType )` |
+| Constructor | StructuralMaterialTypeFilter(StructuralMaterialType, Boolean) | — | `public StructuralMaterialTypeFilter ( StructuralMaterialType structuralMaterialType , bool inverted )` |
+| Property | StructuralMaterialType | — | `public StructuralMaterialType StructuralMaterialType { get ; }` |

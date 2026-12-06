@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.RoofFailures
 namespace: 
-version: 2024
+version: 2026
 members: 23
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.RoofFailures
 
-`.BuiltInFailures.RoofFailures` · Revit 2024 · 23 members
+`.BuiltInFailures.RoofFailures` · Revit 2026 · 23 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

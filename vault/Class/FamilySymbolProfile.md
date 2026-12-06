@@ -1,14 +1,14 @@
 ---
 type: FamilySymbolProfile
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # FamilySymbolProfile
 
-`Autodesk.Revit.DB.FamilySymbolProfile` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.FamilySymbolProfile` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

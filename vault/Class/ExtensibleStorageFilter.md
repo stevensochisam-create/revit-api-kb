@@ -1,17 +1,16 @@
 ---
 type: ExtensibleStorageFilter
 namespace: Autodesk.Revit.DB.ExtensibleStorage
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # ExtensibleStorageFilter
 
-`Autodesk.Revit.DB.ExtensibleStorage.ExtensibleStorageFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ExtensibleStorage.ExtensibleStorageFilter` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | ExtensibleStorageFilter | 2014 | `public ExtensibleStorageFilter ( Guid schemaGuid )` |
-| Method | PassesFilter | — | `` |
-| Property | SchemaGuid | 2014 | `public Guid SchemaGuid { get ; }` |
+| Constructor | ExtensibleStorageFilter | — | `public ExtensibleStorageFilter ( Guid schemaGuid )` |
+| Property | SchemaGuid | — | `public Guid SchemaGuid { get ; }` |

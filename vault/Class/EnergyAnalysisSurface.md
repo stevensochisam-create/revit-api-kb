@@ -1,36 +1,34 @@
 ---
 type: EnergyAnalysisSurface
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 22
+version: 2026
+members: 20
 tags: [revit-api, class]
 ---
 
 # EnergyAnalysisSurface
 
-`Autodesk.Revit.DB.Analysis.EnergyAnalysisSurface` · Revit 2024 · 22 members
+`Autodesk.Revit.DB.Analysis.EnergyAnalysisSurface` · Revit 2026 · 20 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetAdjacentAnalyticalSpace | 2012 | `public EnergyAnalysisSpace GetAdjacentAnalyticalSpace ()` |
-| Method | GetAnalyticalOpenings | 2012 | `public IList < EnergyAnalysisOpening > GetAnalyticalOpenings ()` |
-| Method | GetAnalyticalSpace | 2012 | `public EnergyAnalysisSpace GetAnalyticalSpace ()` |
-| Method | GetConstruction | 2024 | `public EnergyAnalysisConstruction GetConstruction ()` |
-| Method | GetPolyloop | 2012 | `public Polyloop GetPolyloop ()` |
-| Method | GetPolyloops | 2023 | `public IList < Polyloop > GetPolyloops ()` |
-| Property | Azimuth | 2012 | `public double Azimuth { get ; }` |
-| Property | CADLinkUniqueId | 2012 | `public string CADLinkUniqueId { get ; }` |
-| Property | CADObjectUniqueId | 2012 | `public string CADObjectUniqueId { get ; }` |
-| Property | Corner | 2012 | `public XYZ Corner { get ; }` |
-| Property | Height | 2012 | `public double Height { get ; }` |
-| Property | Normal | 2012 | `public XYZ Normal { get ; }` |
-| Property | OriginatingElementDescription | 2012 | `public string OriginatingElementDescription { get ; }` |
-| Property | OriginatingElementId | 2024 | `public LinkElementId OriginatingElementId { get ; }` |
-| Property | OriginatingElementName | 2024 | `public string OriginatingElementName { get ; }` |
-| Property | Parameter | — | `` |
-| Property | SurfaceId | 2012 | `public string SurfaceId { get ; }` |
-| Property | SurfaceName | 2012 | `public string SurfaceName { get ; }` |
-| Property | SurfaceType | 2012 | `public EnergyAnalysisSurfaceType SurfaceType { get ; }` |
-| Property | Tilt | 2012 | `public double Tilt { get ; }` |
-| Property | Type | 2012 | `public gbXMLSurfaceType Type { get ; }` |
-| Property | Width | 2012 | `public double Width { get ; }` |
+| Method | GetAdjacentAnalyticalSpace | — | `public EnergyAnalysisSpace GetAdjacentAnalyticalSpace ()` |
+| Method | GetAnalyticalOpenings | — | `public IList < EnergyAnalysisOpening > GetAnalyticalOpenings ()` |
+| Method | GetAnalyticalSpace | — | `public EnergyAnalysisSpace GetAnalyticalSpace ()` |
+| Method | GetConstruction | — | `public EnergyAnalysisConstruction GetConstruction ()` |
+| Method | GetPolyloops | — | `public IList < Polyloop > GetPolyloops ()` |
+| Property | Azimuth | — | `public double Azimuth { get ; }` |
+| Property | CADLinkUniqueId | — | `public string CADLinkUniqueId { get ; }` |
+| Property | CADObjectUniqueId | — | `public string CADObjectUniqueId { get ; }` |
+| Property | Corner | — | `public XYZ Corner { get ; }` |
+| Property | Height | — | `public double Height { get ; }` |
+| Property | Normal | — | `public XYZ Normal { get ; }` |
+| Property | OriginatingElementDescription | — | `public string OriginatingElementDescription { get ; }` |
+| Property | OriginatingElementId | — | `public LinkElementId OriginatingElementId { get ; }` |
+| Property | OriginatingElementName | — | `public string OriginatingElementName { get ; }` |
+| Property | SurfaceId | — | `public string SurfaceId { get ; }` |
+| Property | SurfaceName | — | `public string SurfaceName { get ; }` |
+| Property | SurfaceType | — | `public EnergyAnalysisSurfaceType SurfaceType { get ; }` |
+| Property | Tilt | — | `public double Tilt { get ; }` |
+| Property | Type | — | `public gbXMLSurfaceType Type { get ; }` |
+| Property | Width | — | `public double Width { get ; }` |

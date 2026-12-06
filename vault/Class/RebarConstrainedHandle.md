@@ -1,23 +1,29 @@
 ---
 type: RebarConstrainedHandle
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 9
+version: 2026
+members: 15
 tags: [revit-api, class]
 ---
 
 # RebarConstrainedHandle
 
-`Autodesk.Revit.DB.Structure.RebarConstrainedHandle` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.Structure.RebarConstrainedHandle` · Revit 2026 · 15 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
+| Method | CanSetBehavior | — | `public bool CanSetBehavior ( RebarHandleBehavior handleBehavior )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetCustomHandleTag | 2018 | `public int GetCustomHandleTag ()` |
-| Method | GetEdgeNumber | 2014 | `public int GetEdgeNumber ()` |
-| Method | GetHandleName | 2018 | `public string GetHandleName ()` |
-| Method | GetHandleType | 2014 | `public RebarHandleType GetHandleType ()` |
-| Method | IsCustomHandle | 2018 | `public bool IsCustomHandle ()` |
-| Method | IsEdgeHandle | 2014 | `public bool IsEdgeHandle ()` |
-| Method | IsValid | 2014 | `public bool IsValid ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetCustomHandleTag | — | `public int GetCustomHandleTag ()` |
+| Method | GetEdgeNumber | — | `public int GetEdgeNumber ()` |
+| Method | GetHandleName | — | `public string GetHandleName ()` |
+| Method | GetHandleSurface | — | `public Surface GetHandleSurface ()` |
+| Method | GetHandleType | — | `public RebarHandleType GetHandleType ()` |
+| Method | GetPossibleHandleBehaviors | — | `public IList < RebarHandleBehavior > GetPossibleHandleBehaviors ()` |
+| Method | IsCustomHandle | — | `public bool IsCustomHandle ()` |
+| Method | IsEdgeHandle | — | `public bool IsEdgeHandle ()` |
+| Method | IsEqual | — | `public bool IsEqual ( RebarConstrainedHandle other )` |
+| Method | IsValid | — | `public bool IsValid ()` |
+| Method | Move | — | `public void Move ( XYZ translataion )` |
+| Property | HandleBehavior | — | `public RebarHandleBehavior HandleBehavior { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

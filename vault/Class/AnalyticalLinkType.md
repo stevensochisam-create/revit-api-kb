@@ -1,22 +1,21 @@
 ---
 type: AnalyticalLinkType
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 8
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # AnalyticalLinkType
 
-`Autodesk.Revit.DB.Structure.AnalyticalLinkType` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.Structure.AnalyticalLinkType` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | IsValidAnalyticalFixityState | 2013 | `public static bool IsValidAnalyticalFixityState ( AnalyticalFixityState fixityState )` |
-| Property | Parameter | — | `` |
-| Property | RotationX | 2013 | `public AnalyticalFixityState RotationX { get ; set ; }` |
-| Property | RotationY | 2013 | `public AnalyticalFixityState RotationY { get ; set ; }` |
-| Property | RotationZ | 2013 | `public AnalyticalFixityState RotationZ { get ; set ; }` |
-| Property | TranslationX | 2013 | `public AnalyticalFixityState TranslationX { get ; set ; }` |
-| Property | TranslationY | 2013 | `public AnalyticalFixityState TranslationY { get ; set ; }` |
-| Property | TranslationZ | 2013 | `public AnalyticalFixityState TranslationZ { get ; set ; }` |
+| Method | IsValidAnalyticalFixityState | — | `public static bool IsValidAnalyticalFixityState ( AnalyticalFixityState fixityState )` |
+| Property | RotationX | — | `public AnalyticalFixityState RotationX { get ; set ; }` |
+| Property | RotationY | — | `public AnalyticalFixityState RotationY { get ; set ; }` |
+| Property | RotationZ | — | `public AnalyticalFixityState RotationZ { get ; set ; }` |
+| Property | TranslationX | — | `public AnalyticalFixityState TranslationX { get ; set ; }` |
+| Property | TranslationY | — | `public AnalyticalFixityState TranslationY { get ; set ; }` |
+| Property | TranslationZ | — | `public AnalyticalFixityState TranslationZ { get ; set ; }` |

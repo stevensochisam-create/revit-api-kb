@@ -1,17 +1,20 @@
 ---
 type: ElementCategoryFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 6
 tags: [revit-api, class]
 ---
 
 # ElementCategoryFilter
 
-`Autodesk.Revit.DB.ElementCategoryFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementCategoryFilter` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ElementCategoryFilter | — | `` |
-| Method | PassesFilter | — | `` |
-| Property | CategoryId | 2011 | `public ElementId CategoryId { get ; }` |
+| Constructor | ElementCategoryFilter(BuiltInCategory) | — | `public ElementCategoryFilter ( BuiltInCategory category )` |
+| Constructor | ElementCategoryFilter(BuiltInCategory, Boolean) | — | `public ElementCategoryFilter ( BuiltInCategory category , bool inverted )` |
+| Constructor | ElementCategoryFilter(ElementId) | — | `public ElementCategoryFilter ( ElementId categoryId )` |
+| Constructor | ElementCategoryFilter(ElementId, Boolean) | — | `public ElementCategoryFilter ( ElementId categoryId , bool inverted )` |
+| Property | CategoryId | — | `public ElementId CategoryId { get ; }` |

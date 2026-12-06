@@ -1,21 +1,21 @@
 ---
 type: EnergyAnalysisWindowType
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # EnergyAnalysisWindowType
 
-`Autodesk.Revit.DB.Analysis.EnergyAnalysisWindowType` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.Analysis.EnergyAnalysisWindowType` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetSolarHeatGainCoefficientsForSolarIndicientAngles | 2024 | `public IDictionary < double , double > GetSolarHeatGainCoefficientsForSolarIndicientAngles ()` |
-| Property | Description | 2024 | `public string Description { get ; }` |
-| Property | HeatTransferCoefficient | 2024 | `public double HeatTransferCoefficient { get ; }` |
-| Property | Parameter | — | `` |
-| Property | SolarHeatGainCoefficient | 2024 | `public double SolarHeatGainCoefficient { get ; }` |
-| Property | Transmittance | 2024 | `public double Transmittance { get ; }` |
-| Property | WindowTypeName | 2024 | `public string WindowTypeName { get ; }` |
+| Method | GetSolarHeatGainCoefficientsForSolarIndicientAngles | — | `public IDictionary < double , double > GetSolarHeatGainCoefficientsForSolarIndicientAngles ()` |
+| Property | Description | — | `public string Description { get ; }` |
+| Property | HeatTransferCoefficient | — | `public double HeatTransferCoefficient { get ; }` |
+| Property | IsSchematic | — | `public bool IsSchematic { get ; }` |
+| Property | SolarHeatGainCoefficient | — | `public double SolarHeatGainCoefficient { get ; }` |
+| Property | Transmittance | — | `public double Transmittance { get ; }` |
+| Property | WindowTypeName | — | `public string WindowTypeName { get ; }` |

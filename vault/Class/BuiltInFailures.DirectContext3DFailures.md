@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.DirectContext3DFailures
 namespace: 
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.DirectContext3DFailures
 
-`.BuiltInFailures.DirectContext3DFailures` · Revit 2024 · 2 members
+`.BuiltInFailures.DirectContext3DFailures` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

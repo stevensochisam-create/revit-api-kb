@@ -1,22 +1,23 @@
 ---
 type: KeyBasedTreeEntriesLoadResults
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 8
+version: 2026
+members: 9
 tags: [revit-api, class]
 ---
 
 # KeyBasedTreeEntriesLoadResults
 
-`Autodesk.Revit.DB.KeyBasedTreeEntriesLoadResults` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.KeyBasedTreeEntriesLoadResults` · Revit 2026 · 9 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | KeyBasedTreeEntriesLoadResults | 2015 | `public KeyBasedTreeEntriesLoadResults ()` |
+| Constructor | KeyBasedTreeEntriesLoadResults | — | `public KeyBasedTreeEntriesLoadResults ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetFailureMessages | 2015 | `public IList < FailureMessage > GetFailureMessages ()` |
-| Method | GetFileReadErrors | 2015 | `public IList < string > GetFileReadErrors ()` |
-| Method | GetFileSyntaxErrors | 2015 | `public IList < string > GetFileSyntaxErrors ()` |
+| Method | GetFailureMessages | — | `public IList < FailureMessage > GetFailureMessages ()` |
+| Method | GetFileReadErrors | — | `public IList < string > GetFileReadErrors ()` |
+| Method | GetFileSyntaxErrors | — | `public IList < string > GetFileSyntaxErrors ()` |
 | Method | GetKeyBasedTreeEntryErrors | — | `` |
-| Method | GetKeyBasedTreeEntryErrors | 2015 | `public IList < KeyBasedTreeEntryError > GetKeyBasedTreeEntryErrors ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetKeyBasedTreeEntryErrors | — | `public IList < KeyBasedTreeEntryError > GetKeyBasedTreeEntryErrors ()` |
+| Method | GetKeyBasedTreeEntryErrors(KeyBasedTreeEntryErrorType) | — | `public IList < KeyBasedTreeEntryError > GetKeyBasedTreeEntryErrors ( KeyBasedTreeEntryErrorType type )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

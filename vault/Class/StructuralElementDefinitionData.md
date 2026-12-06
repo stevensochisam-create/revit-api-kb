@@ -1,28 +1,28 @@
 ---
 type: StructuralElementDefinitionData
 namespace: Autodesk.Revit.DB.Structure.StructuralSections
-version: 2024
+version: 2026
 members: 14
 tags: [revit-api, class]
 ---
 
 # StructuralElementDefinitionData
 
-`Autodesk.Revit.DB.Structure.StructuralSections.StructuralElementDefinitionData` · Revit 2024 · 14 members
+`Autodesk.Revit.DB.Structure.StructuralSections.StructuralElementDefinitionData` · Revit 2026 · 14 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | StructuralElementDefinitionData | 2018 | `public StructuralElementDefinitionData ()` |
+| Constructor | StructuralElementDefinitionData | — | `public StructuralElementDefinitionData ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | CenterCurve | 2018 | `public Curve CenterCurve { get ; }` |
-| Property | Curve | 2018 | `public Curve Curve { get ; }` |
-| Property | EndShortening | 2018 | `public double EndShortening { get ; }` |
-| Property | IsMirrored | 2018 | `public bool IsMirrored { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Normal | 2018 | `public XYZ Normal { get ; }` |
-| Property | Section | 2018 | `public StructuralSection Section { get ; }` |
-| Property | StartShortening | 2018 | `public double StartShortening { get ; }` |
-| Property | YJust | 2018 | `public YJustification YJust { get ; }` |
-| Property | YOffset | 2018 | `public double YOffset { get ; }` |
-| Property | ZJust | 2018 | `public ZJustification ZJust { get ; }` |
-| Property | ZOffset | 2018 | `public double ZOffset { get ; }` |
+| Property | CenterCurve | — | `public Curve CenterCurve { get ; }` |
+| Property | Curve | — | `public Curve Curve { get ; }` |
+| Property | EndShortening | — | `public double EndShortening { get ; }` |
+| Property | IsMirrored | — | `public bool IsMirrored { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Normal | — | `public XYZ Normal { get ; }` |
+| Property | Section | — | `public StructuralSection Section { get ; }` |
+| Property | StartShortening | — | `public double StartShortening { get ; }` |
+| Property | YJust | — | `public YJustification YJust { get ; }` |
+| Property | YOffset | — | `public double YOffset { get ; }` |
+| Property | ZJust | — | `public ZJustification ZJust { get ; }` |
+| Property | ZOffset | — | `public double ZOffset { get ; }` |

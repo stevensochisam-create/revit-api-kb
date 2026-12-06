@@ -1,18 +1,18 @@
 ---
 type: DocumentSaveToLocalProgressChangedEventArgs
 namespace: Autodesk.Revit.DB.Events
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # DocumentSaveToLocalProgressChangedEventArgs
 
-`Autodesk.Revit.DB.Events.DocumentSaveToLocalProgressChangedEventArgs` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.Events.DocumentSaveToLocalProgressChangedEventArgs` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | BeforeSaveToCentral | 2017 Subscription Update | `public bool BeforeSaveToCentral { get ; }` |
-| Property | FinishedStreams | 2017 Subscription Update | `public int FinishedStreams { get ; }` |
-| Property | SaveToLocalFinished | 2017 Subscription Update | `public bool SaveToLocalFinished { get ; }` |
-| Property | TotalStreams | 2017 Subscription Update | `public int TotalStreams { get ; }` |
+| Property | BeforeSaveToCentral | — | `public bool BeforeSaveToCentral { get ; }` |
+| Property | FinishedStreams | — | `public int FinishedStreams { get ; }` |
+| Property | SaveToLocalFinished | — | `public bool SaveToLocalFinished { get ; }` |
+| Property | TotalStreams | — | `public int TotalStreams { get ; }` |

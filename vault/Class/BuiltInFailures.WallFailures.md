@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.WallFailures
 namespace: 
-version: 2024
-members: 58
+version: 2026
+members: 59
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.WallFailures
 
-`.BuiltInFailures.WallFailures` · Revit 2024 · 58 members
+`.BuiltInFailures.WallFailures` · Revit 2026 · 59 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ tags: [revit-api, class]
 | Property | CannotRedoFaceBased | — | `public static FailureDefinitionId CannotRedoFaceBased { get ; }` |
 | Property | CannotRedoFaceBasedWarn | — | `public static FailureDefinitionId CannotRedoFaceBasedWarn { get ; }` |
 | Property | CannotRedoFaceRoof | — | `public static FailureDefinitionId CannotRedoFaceRoof { get ; }` |
+| Property | CannotRedoFaceToposolid | — | `public static FailureDefinitionId CannotRedoFaceToposolid { get ; }` |
 | Property | CannotSlantStackedWallError | — | `public static FailureDefinitionId CannotSlantStackedWallError { get ; }` |
 | Property | CannotSplitJoinHostsInplaceFamilies | — | `public static FailureDefinitionId CannotSplitJoinHostsInplaceFamilies { get ; }` |
 | Property | CannotSplitVerticallyCompoundWall | — | `public static FailureDefinitionId CannotSplitVerticallyCompoundWall { get ; }` |

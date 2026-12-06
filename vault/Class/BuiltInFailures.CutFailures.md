@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.CutFailures
 namespace: 
-version: 2024
+version: 2026
 members: 19
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.CutFailures
 
-`.BuiltInFailures.CutFailures` · Revit 2024 · 19 members
+`.BuiltInFailures.CutFailures` · Revit 2026 · 19 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

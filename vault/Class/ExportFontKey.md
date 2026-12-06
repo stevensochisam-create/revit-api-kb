@@ -1,19 +1,21 @@
 ---
 type: ExportFontKey
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 5
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # ExportFontKey
 
-`Autodesk.Revit.DB.ExportFontKey` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.ExportFontKey` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ExportFontKey | — | `` |
-| Constructor | ExportFontKey | 2014 | `public ExportFontKey ()` |
+| Constructor | ExportFontKey | — | `public ExportFontKey ()` |
+| Constructor | ExportFontKey(ExportFontKey) | — | `public ExportFontKey ( ExportFontKey other )` |
+| Constructor | ExportFontKey(String) | — | `public ExportFontKey ( string originalFontName )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | OriginalFontName | 2014 | `public string OriginalFontName { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | OriginalFontName | — | `public string OriginalFontName { get ; set ; }` |

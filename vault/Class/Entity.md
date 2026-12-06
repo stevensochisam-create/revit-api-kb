@@ -1,27 +1,40 @@
 ---
 type: Entity
 namespace: Autodesk.Revit.DB.ExtensibleStorage
-version: 2024
-members: 13
+version: 2026
+members: 26
 tags: [revit-api, class]
 ---
 
 # Entity
 
-`Autodesk.Revit.DB.ExtensibleStorage.Entity` · Revit 2024 · 13 members
+`Autodesk.Revit.DB.ExtensibleStorage.Entity` · Revit 2026 · 26 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | Entity | — | `` |
-| Constructor | Entity | 2012 | `public Entity ()` |
+| Constructor | Entity | — | `public Entity ()` |
+| Constructor | Entity(Entity) | — | `public Entity ( Entity other )` |
+| Constructor | Entity(Guid) | — | `public Entity ( Guid schemaGUID )` |
+| Constructor | Entity(Schema) | — | `public Entity ( Schema schema )` |
 | Method | Clear | — | `` |
+| Method | Clear(Field) | — | `public void Clear ( Field field )` |
+| Method | Clear(String) | — | `public void Clear ( string fieldName )` |
 | Method | Dispose | — | `public void Dispose ()` |
 | Method | Get | — | `` |
-| Method | IsValid | 2012 | `public bool IsValid ()` |
-| Method | ReadAccessGranted | 2012 | `public bool ReadAccessGranted ()` |
-| Method | RecognizedField | 2012 | `public bool RecognizedField ( Field field )` |
+| Method | Get<FieldType>(Field) | — | `public FieldType Get <FieldType>( Field field )` |
+| Method | Get<FieldType>(Field, ForgeTypeId) | — | `public FieldType Get <FieldType>( Field field , ForgeTypeId unitTypeId )` |
+| Method | Get<FieldType>(String) | — | `public FieldType Get <FieldType>( string fieldName )` |
+| Method | Get<FieldType>(String, ForgeTypeId) | — | `public FieldType Get <FieldType>( string fieldName , ForgeTypeId unitTypeId )` |
+| Method | IsValid | — | `public bool IsValid ()` |
+| Method | ReadAccessGranted | — | `public bool ReadAccessGranted ()` |
+| Method | RecognizedField | — | `public bool RecognizedField ( Field field )` |
 | Method | Set | — | `` |
-| Method | WriteAccessGranted | 2012 | `public bool WriteAccessGranted ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Schema | 2012 | `public Schema Schema { get ; }` |
-| Property | SchemaGUID | 2012 | `public Guid SchemaGUID { get ; }` |
+| Method | Set<FieldType>(Field, FieldType) | — | `public void Set <FieldType>( Field field , FieldType value )` |
+| Method | Set<FieldType>(Field, FieldType, ForgeTypeId) | — | `public void Set <FieldType>( Field field , FieldType value , ForgeTypeId unitTypeId )` |
+| Method | Set<FieldType>(String, FieldType) | — | `public void Set <FieldType>( string fieldName , FieldType value )` |
+| Method | Set<FieldType>(String, FieldType, ForgeTypeId) | — | `public void Set <FieldType>( string fieldName , FieldType value , ForgeTypeId unitTypeId )` |
+| Method | WriteAccessGranted | — | `public bool WriteAccessGranted ()` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Schema | — | `public Schema Schema { get ; }` |
+| Property | SchemaGUID | — | `public Guid SchemaGUID { get ; }` |

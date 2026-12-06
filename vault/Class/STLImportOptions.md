@@ -1,16 +1,17 @@
 ---
 type: STLImportOptions
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 2
+version: 2026
+members: 3
 tags: [revit-api, class]
 ---
 
 # STLImportOptions
 
-`Autodesk.Revit.DB.STLImportOptions` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.STLImportOptions` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | STLImportOptions | — | `` |
-| Constructor | STLImportOptions | 2022.1 | `public STLImportOptions ()` |
+| Constructor | STLImportOptions | — | `public STLImportOptions ()` |
+| Constructor | STLImportOptions(STLImportOptions) | — | `public STLImportOptions ( STLImportOptions option )` |

@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.ConstraintFailures
 namespace: 
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.ConstraintFailures
 
-`.BuiltInFailures.ConstraintFailures` · Revit 2024 · 4 members
+`.BuiltInFailures.ConstraintFailures` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

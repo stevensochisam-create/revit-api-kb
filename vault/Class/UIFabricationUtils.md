@@ -1,20 +1,20 @@
 ---
 type: UIFabricationUtils
 namespace: Autodesk.Revit.UI
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # UIFabricationUtils
 
-`Autodesk.Revit.UI.UIFabricationUtils` · Revit 2024 · 6 members
+`Autodesk.Revit.UI.UIFabricationUtils` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetOpenConnectorIndicatorAwayColor | 2017 | `public static Color GetOpenConnectorIndicatorAwayColor ()` |
-| Method | GetOpenConnectorIndicatorPlanColor | 2017 | `public static Color GetOpenConnectorIndicatorPlanColor ()` |
-| Method | GetOpenConnectorIndicatorTowardsColor | 2017 | `public static Color GetOpenConnectorIndicatorTowardsColor ()` |
-| Method | SetOpenConnectorIndicatorAwayColor | 2017 | `public static void SetOpenConnectorIndicatorAwayColor ( Color color )` |
-| Method | SetOpenConnectorIndicatorPlanColor | 2017 | `public static void SetOpenConnectorIndicatorPlanColor ( Color color )` |
-| Method | SetOpenConnectorIndicatorTowardsColor | 2017 | `public static void SetOpenConnectorIndicatorTowardsColor ( Color color )` |
+| Method | GetOpenConnectorIndicatorAwayColor | — | `public static Color GetOpenConnectorIndicatorAwayColor ()` |
+| Method | GetOpenConnectorIndicatorPlanColor | — | `public static Color GetOpenConnectorIndicatorPlanColor ()` |
+| Method | GetOpenConnectorIndicatorTowardsColor | — | `public static Color GetOpenConnectorIndicatorTowardsColor ()` |
+| Method | SetOpenConnectorIndicatorAwayColor | — | `public static void SetOpenConnectorIndicatorAwayColor ( Color color )` |
+| Method | SetOpenConnectorIndicatorPlanColor | — | `public static void SetOpenConnectorIndicatorPlanColor ( Color color )` |
+| Method | SetOpenConnectorIndicatorTowardsColor | — | `public static void SetOpenConnectorIndicatorTowardsColor ( Color color )` |

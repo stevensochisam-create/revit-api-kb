@@ -1,17 +1,18 @@
 ---
 type: StructuralInstanceUsageFilter
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # StructuralInstanceUsageFilter
 
-`Autodesk.Revit.DB.Structure.StructuralInstanceUsageFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Structure.StructuralInstanceUsageFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | StructuralInstanceUsageFilter | — | `` |
-| Method | PassesFilter | — | `` |
-| Property | StructuralUsage | 2011 | `public StructuralInstanceUsage StructuralUsage { get ; }` |
+| Constructor | StructuralInstanceUsageFilter(StructuralInstanceUsage) | — | `public StructuralInstanceUsageFilter ( StructuralInstanceUsage structuralUsage )` |
+| Constructor | StructuralInstanceUsageFilter(StructuralInstanceUsage, Boolean) | — | `public StructuralInstanceUsageFilter ( StructuralInstanceUsage structuralUsage , bool inverted )` |
+| Property | StructuralUsage | — | `public StructuralInstanceUsage StructuralUsage { get ; }` |

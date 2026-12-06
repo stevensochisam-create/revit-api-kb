@@ -1,21 +1,21 @@
 ---
 type: PostPattern
 namespace: Autodesk.Revit.DB.Architecture
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # PostPattern
 
-`Autodesk.Revit.DB.Architecture.PostPattern` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.Architecture.PostPattern` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | CornerPost | 2019 | `public BalusterInfo CornerPost { get ; }` |
-| Property | CornerPostAngle | 2019 | `public double CornerPostAngle { get ; set ; }` |
-| Property | CornerPostCondition | 2019 | `public BreakCornerCondition CornerPostCondition { get ; set ; }` |
-| Property | EndPost | 2019 | `public BalusterInfo EndPost { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | StartPost | 2019 | `public BalusterInfo StartPost { get ; }` |
+| Property | CornerPost | — | `public BalusterInfo CornerPost { get ; }` |
+| Property | CornerPostAngle | — | `public double CornerPostAngle { get ; set ; }` |
+| Property | CornerPostCondition | — | `public BreakCornerCondition CornerPostCondition { get ; set ; }` |
+| Property | EndPost | — | `public BalusterInfo EndPost { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | StartPost | — | `public BalusterInfo StartPost { get ; }` |

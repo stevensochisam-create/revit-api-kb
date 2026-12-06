@@ -1,23 +1,25 @@
 ---
 type: ExportDWGSettings
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 9
+version: 2026
+members: 11
 tags: [revit-api, class]
 ---
 
 # ExportDWGSettings
 
-`Autodesk.Revit.DB.ExportDWGSettings` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.ExportDWGSettings` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Create | — | `` |
-| Method | FindByName | 2018 | `public static ExportDWGSettings FindByName ( Document aDoc , string name )` |
-| Method | GetActivePredefinedSettings | 2018 | `public static ExportDWGSettings GetActivePredefinedSettings ( Document aDoc )` |
-| Method | GetDWGExportOptions | 2013 | `public DWGExportOptions GetDWGExportOptions ()` |
-| Method | GetDXFExportOptions | 2013 | `public DXFExportOptions GetDXFExportOptions ()` |
-| Method | ListNames | 2013 | `public static IList < string > ListNames ( Document aDoc )` |
-| Method | SetDWGExportOptions | 2013 | `public void SetDWGExportOptions ( DWGExportOptions options )` |
-| Method | SetDXFExportOptions | 2013 | `public void SetDXFExportOptions ( DXFExportOptions options )` |
-| Property | Parameter | — | `` |
+| Method | Create(Document, String) | — | `public static ExportDWGSettings Create ( Document document , string name )` |
+| Method | Create(Document, String, DWGExportOptions) | — | `public static ExportDWGSettings Create ( Document document , string name , DWGExportOptions options )` |
+| Method | Create(Document, String, DXFExportOptions) | — | `public static ExportDWGSettings Create ( Document document , string name , DXFExportOptions options )` |
+| Method | FindByName | — | `public static ExportDWGSettings FindByName ( Document aDoc , string name )` |
+| Method | GetActivePredefinedSettings | — | `public static ExportDWGSettings GetActivePredefinedSettings ( Document aDoc )` |
+| Method | GetDWGExportOptions | — | `public DWGExportOptions GetDWGExportOptions ()` |
+| Method | GetDXFExportOptions | — | `public DXFExportOptions GetDXFExportOptions ()` |
+| Method | ListNames | — | `public static IList < string > ListNames ( Document aDoc )` |
+| Method | SetDWGExportOptions | — | `public void SetDWGExportOptions ( DWGExportOptions options )` |
+| Method | SetDXFExportOptions | — | `public void SetDXFExportOptions ( DXFExportOptions options )` |

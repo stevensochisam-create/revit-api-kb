@@ -1,18 +1,18 @@
 ---
 type: SolidCurveIntersectionOptions
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # SolidCurveIntersectionOptions
 
-`Autodesk.Revit.DB.SolidCurveIntersectionOptions` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.SolidCurveIntersectionOptions` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | SolidCurveIntersectionOptions | 2013 | `public SolidCurveIntersectionOptions ()` |
+| Constructor | SolidCurveIntersectionOptions | — | `public SolidCurveIntersectionOptions ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | ResultType | 2013 | `public SolidCurveIntersectionMode ResultType { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | ResultType | — | `public SolidCurveIntersectionMode ResultType { get ; set ; }` |

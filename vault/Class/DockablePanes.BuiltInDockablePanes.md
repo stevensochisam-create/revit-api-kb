@@ -1,14 +1,14 @@
 ---
 type: DockablePanes.BuiltInDockablePanes
 namespace: 
-version: 2024
-members: 10
+version: 2026
+members: 11
 tags: [revit-api, class]
 ---
 
 # DockablePanes.BuiltInDockablePanes
 
-`.DockablePanes.BuiltInDockablePanes` · Revit 2024 · 10 members
+`.DockablePanes.BuiltInDockablePanes` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -20,5 +20,6 @@ tags: [revit-api, class]
 | Property | ProjectBrowser | — | `public static DockablePaneId ProjectBrowser { get ; }` |
 | Property | PropertiesPalette | — | `public static DockablePaneId PropertiesPalette { get ; }` |
 | Property | RebarBrowser | — | `public static DockablePaneId RebarBrowser { get ; }` |
+| Property | SharedViews | — | `public static DockablePaneId SharedViews { get ; }` |
 | Property | SystemNavigator | — | `public static DockablePaneId SystemNavigator { get ; }` |
 | Property | ViewBrowser | — | `public static DockablePaneId ViewBrowser { get ; }` |

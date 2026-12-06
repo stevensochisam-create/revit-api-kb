@@ -1,19 +1,19 @@
 ---
 type: MEPConnectorInfo
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # MEPConnectorInfo
 
-`Autodesk.Revit.DB.MEPConnectorInfo` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.MEPConnectorInfo` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsPrimary | 2016 | `public bool IsPrimary { get ; }` |
-| Property | IsSecondary | 2016 | `public bool IsSecondary { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | LinkedConnector | 2016 | `public Connector LinkedConnector { get ; }` |
+| Property | IsPrimary | — | `public bool IsPrimary { get ; }` |
+| Property | IsSecondary | — | `public bool IsSecondary { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | LinkedConnector | — | `public Connector LinkedConnector { get ; }` |

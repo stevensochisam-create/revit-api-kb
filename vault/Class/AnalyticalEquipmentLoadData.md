@@ -1,22 +1,24 @@
 ---
 type: AnalyticalEquipmentLoadData
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
-members: 8
+version: 2026
+members: 10
 tags: [revit-api, class]
 ---
 
 # AnalyticalEquipmentLoadData
 
-`Autodesk.Revit.DB.Electrical.AnalyticalEquipmentLoadData` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.Electrical.AnalyticalEquipmentLoadData` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | ApparentLoad | 2023 | `public double ApparentLoad { get ; set ; }` |
-| Property | Current | 2023 | `public double Current { get ; }` |
-| Property | LoadClassification | 2023 | `public ElementId LoadClassification { get ; set ; }` |
-| Property | LoadSet | 2024 | `public ElementId LoadSet { get ; set ; }` |
-| Property | LoadType | 2023 | `public ElectricalLoadType LoadType { get ; }` |
-| Property | PowerFactor | 2023 | `public double PowerFactor { get ; set ; }` |
-| Property | TrueLoad | 2023 | `public double TrueLoad { get ; }` |
-| Property | Voltage | 2023 | `public double Voltage { get ; set ; }` |
+| Property | ApparentLoad | — | `public double ApparentLoad { get ; set ; }` |
+| Property | Current | — | `public double Current { get ; }` |
+| Property | LoadClassification | — | `public ElementId LoadClassification { get ; set ; }` |
+| Property | LoadSet | — | `public ElementId LoadSet { get ; set ; }` |
+| Property | LoadType | — | `public ElectricalLoadType LoadType { get ; }` |
+| Property | PhasesNumber | — | `public int PhasesNumber { get ; set ; }` |
+| Property | PowerFactor | — | `public double PowerFactor { get ; set ; }` |
+| Property | PowerFactorState | — | `public PowerFactorStateType PowerFactorState { get ; set ; }` |
+| Property | TrueLoad | — | `public double TrueLoad { get ; }` |
+| Property | Voltage | — | `public double Voltage { get ; set ; }` |

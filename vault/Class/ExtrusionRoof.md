@@ -1,17 +1,16 @@
 ---
 type: ExtrusionRoof
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # ExtrusionRoof
 
-`Autodesk.Revit.DB.ExtrusionRoof` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ExtrusionRoof` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | GetProfile | — | `public ModelCurveArray GetProfile ()` |
 | Property | CurtainGrids | — | `public CurtainGridSet CurtainGrids { get ; }` |
-| Property | Parameter | — | `` |

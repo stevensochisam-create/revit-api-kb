@@ -1,16 +1,18 @@
 ---
 type: WorksetKindFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 2
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # WorksetKindFilter
 
-`Autodesk.Revit.DB.WorksetKindFilter` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.WorksetKindFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | WorksetKindFilter | — | `` |
-| Property | WorksetKind | 2012 | `public WorksetKind WorksetKind { get ; }` |
+| Constructor | WorksetKindFilter(WorksetKind) | — | `public WorksetKindFilter ( WorksetKind worksetKind )` |
+| Constructor | WorksetKindFilter(WorksetKind, Boolean) | — | `public WorksetKindFilter ( WorksetKind worksetKind , bool inverted )` |
+| Property | WorksetKind | — | `public WorksetKind WorksetKind { get ; }` |

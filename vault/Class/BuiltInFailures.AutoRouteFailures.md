@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.AutoRouteFailures
 namespace: 
-version: 2024
-members: 46
+version: 2026
+members: 47
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.AutoRouteFailures
 
-`.BuiltInFailures.AutoRouteFailures` · Revit 2024 · 46 members
+`.BuiltInFailures.AutoRouteFailures` · Revit 2026 · 47 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@ tags: [revit-api, class]
 | Property | FailedDowngradeCrossToElbow | — | `public static FailureDefinitionId FailedDowngradeCrossToElbow { get ; }` |
 | Property | FailedDowngradeCrossToTee | — | `public static FailureDefinitionId FailedDowngradeCrossToTee { get ; }` |
 | Property | FailedDowngradeTeeToCross | — | `public static FailureDefinitionId FailedDowngradeTeeToCross { get ; }` |
+| Property | FamilySymbolNestingElementsError | — | `public static FailureDefinitionId FamilySymbolNestingElementsError { get ; }` |
 | Property | FittingParamsCauseGeometryToFailError | — | `public static FailureDefinitionId FittingParamsCauseGeometryToFailError { get ; }` |
 | Property | FittingParamsCauseGeometryToFailWarning | — | `public static FailureDefinitionId FittingParamsCauseGeometryToFailWarning { get ; }` |
 | Property | HighlightedElementDisconnected | — | `public static FailureDefinitionId HighlightedElementDisconnected { get ; }` |

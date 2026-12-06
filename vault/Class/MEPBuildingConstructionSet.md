@@ -1,14 +1,14 @@
 ---
 type: MEPBuildingConstructionSet
 namespace: Autodesk.Revit.DB.Mechanical
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # MEPBuildingConstructionSet
 
-`Autodesk.Revit.DB.Mechanical.MEPBuildingConstructionSet` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.Mechanical.MEPBuildingConstructionSet` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

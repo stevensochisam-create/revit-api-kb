@@ -1,19 +1,18 @@
 ---
 type: KeyBasedTreeEntryTable
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 5
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # KeyBasedTreeEntryTable
 
-`Autodesk.Revit.DB.KeyBasedTreeEntryTable` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.KeyBasedTreeEntryTable` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetKeyBasedTreeEntries | 2015 | `public KeyBasedTreeEntries GetKeyBasedTreeEntries ()` |
-| Method | LoadFrom | 2015 | `public ExternalResourceLoadStatus LoadFrom ( ExternalResourceReference desiredResourceReference , KeyBasedTreeEntriesLoadResults loadResults )` |
-| Method | Reload | 2015 | `public ExternalResourceLoadStatus Reload ( KeyBasedTreeEntriesLoadResults loadResults )` |
-| Method | ServerSupports | 2015 | `public bool ServerSupports ( ExternalResourceReference extRef )` |
-| Property | Parameter | — | `` |
+| Method | GetKeyBasedTreeEntries | — | `public KeyBasedTreeEntries GetKeyBasedTreeEntries ()` |
+| Method | LoadFrom | — | `public ExternalResourceLoadStatus LoadFrom ( ExternalResourceReference desiredResourceReference , KeyBasedTreeEntriesLoadResults loadResults )` |
+| Method | Reload | — | `public ExternalResourceLoadStatus Reload ( KeyBasedTreeEntriesLoadResults loadResults )` |
+| Method | ServerSupports | — | `public bool ServerSupports ( ExternalResourceReference extRef )` |

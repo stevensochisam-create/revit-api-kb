@@ -1,24 +1,25 @@
 ---
 type: AnalysisDisplayMarkersAndTextSettings
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 10
+version: 2026
+members: 11
 tags: [revit-api, class]
 ---
 
 # AnalysisDisplayMarkersAndTextSettings
 
-`Autodesk.Revit.DB.Analysis.AnalysisDisplayMarkersAndTextSettings` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.Analysis.AnalysisDisplayMarkersAndTextSettings` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | AnalysisDisplayMarkersAndTextSettings | — | `` |
-| Constructor | AnalysisDisplayMarkersAndTextSettings | 2011 | `public AnalysisDisplayMarkersAndTextSettings ()` |
+| Constructor | AnalysisDisplayMarkersAndTextSettings | — | `public AnalysisDisplayMarkersAndTextSettings ()` |
+| Constructor | AnalysisDisplayMarkersAndTextSettings(AnalysisDisplayMarkersAndTextSettings) | — | `public AnalysisDisplayMarkersAndTextSettings ( AnalysisDisplayMarkersAndTextSettings other )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | IsEqual | 2011 | `public bool IsEqual ( AnalysisDisplayMarkersAndTextSettings other )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | MarkerSize | 2011 | `public double MarkerSize { get ; set ; }` |
-| Property | MarkerType | 2011 | `public AnalysisDisplayStyleMarkerType MarkerType { get ; set ; }` |
-| Property | Rounding | 2011 | `public double Rounding { get ; set ; }` |
-| Property | TextLabelType | 2011 | `public AnalysisDisplayStyleMarkerTextLabelType TextLabelType { get ; set ; }` |
-| Property | TextTypeId | 2011 | `public ElementId TextTypeId { get ; set ; }` |
+| Method | IsEqual | — | `public bool IsEqual ( AnalysisDisplayMarkersAndTextSettings other )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | MarkerSize | — | `public double MarkerSize { get ; set ; }` |
+| Property | MarkerType | — | `public AnalysisDisplayStyleMarkerType MarkerType { get ; set ; }` |
+| Property | Rounding | — | `public double Rounding { get ; set ; }` |
+| Property | TextLabelType | — | `public AnalysisDisplayStyleMarkerTextLabelType TextLabelType { get ; set ; }` |
+| Property | TextTypeId | — | `public ElementId TextTypeId { get ; set ; }` |

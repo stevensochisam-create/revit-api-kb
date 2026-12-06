@@ -1,16 +1,15 @@
 ---
 type: PipeInsulation
 namespace: Autodesk.Revit.DB.Plumbing
-version: 2024
-members: 2
+version: 2026
+members: 1
 tags: [revit-api, class]
 ---
 
 # PipeInsulation
 
-`Autodesk.Revit.DB.Plumbing.PipeInsulation` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.Plumbing.PipeInsulation` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Create | 2012 | `public static PipeInsulation Create ( Document document , ElementId pipeOrContentElementId , ElementId pipeInsulationTypeId , double Thickness )` |
-| Property | Parameter | — | `` |
+| Method | Create | — | `public static PipeInsulation Create ( Document document , ElementId pipeOrContentElementId , ElementId pipeInsulationTypeId , double Thickness )` |

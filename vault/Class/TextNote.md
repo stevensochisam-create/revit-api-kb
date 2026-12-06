@@ -1,25 +1,28 @@
 ---
 type: TextNote
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 11
+version: 2026
+members: 14
 tags: [revit-api, class]
 ---
 
 # TextNote
 
-`Autodesk.Revit.DB.TextNote` · Revit 2024 · 11 members
+`Autodesk.Revit.DB.TextNote` · Revit 2026 · 14 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | AddLeader | — | `public Leader AddLeader ( TextNoteLeaderTypes leaderType )` |
 | Method | Create | — | `` |
-| Method | GetFormattedText | 2017 | `public FormattedText GetFormattedText ()` |
-| Method | GetLeaders | 2016 | `public IList < Leader > GetLeaders ()` |
+| Method | Create(Document, ElementId, XYZ, Double, String, ElementId) | — | `public static TextNote Create ( Document document , ElementId viewId , XYZ position , double width , string text , ElementId typeId )` |
+| Method | Create(Document, ElementId, XYZ, Double, String, TextNoteOptions) | — | `public static TextNote Create ( Document document , ElementId viewId , XYZ position , double width , string text , TextNoteOptions options )` |
+| Method | Create(Document, ElementId, XYZ, String, ElementId) | — | `public static TextNote Create ( Document document , ElementId viewId , XYZ position , string text , ElementId typeId )` |
+| Method | Create(Document, ElementId, XYZ, String, TextNoteOptions) | — | `public static TextNote Create ( Document document , ElementId viewId , XYZ position , string text , TextNoteOptions options )` |
+| Method | GetFormattedText | — | `public FormattedText GetFormattedText ()` |
+| Method | GetLeaders | — | `public IList < Leader > GetLeaders ()` |
 | Method | RemoveLeaders | — | `public void RemoveLeaders ()` |
-| Method | SetFormattedText | 2017 | `public void SetFormattedText ( FormattedText formattedText )` |
-| Property | LeaderCount | 2016 | `public int LeaderCount { get ; }` |
-| Property | LeaderLeftAttachment | 2016 | `public LeaderAtachement LeaderLeftAttachment { get ; set ; }` |
-| Property | LeaderRightAttachment | 2016 | `public LeaderAtachement LeaderRightAttachment { get ; set ; }` |
-| Property | Parameter | — | `` |
+| Method | SetFormattedText | — | `public void SetFormattedText ( FormattedText formattedText )` |
+| Property | LeaderCount | — | `public int LeaderCount { get ; }` |
+| Property | LeaderLeftAttachment | — | `public LeaderAtachement LeaderLeftAttachment { get ; set ; }` |
+| Property | LeaderRightAttachment | — | `public LeaderAtachement LeaderRightAttachment { get ; set ; }` |
 | Property | TextNoteType | — | `public TextNoteType TextNoteType { get ; set ; }` |

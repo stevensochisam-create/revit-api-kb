@@ -1,19 +1,20 @@
 ---
 type: HVACLoadSpaceType
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 5
+version: 2026
+members: 6
 tags: [revit-api, class]
 ---
 
 # HVACLoadSpaceType
 
-`Autodesk.Revit.DB.Analysis.HVACLoadSpaceType` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.Analysis.HVACLoadSpaceType` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Create | 2018 | `public static HVACLoadSpaceType Create ( Document document , string name )` |
+| Method | Create | — | `public static HVACLoadSpaceType Create ( Document document , string name )` |
 | Method | IsNameUnique | — | `` |
-| Property | IsPlenum | 2018 | `public bool IsPlenum { get ; }` |
-| Property | Parameter | — | `` |
-| Property | SpaceTypeName | 2018 | `public string SpaceTypeName { get ; set ; }` |
+| Method | IsNameUnique(Document, String) | — | `public static bool IsNameUnique ( Document document , string name )` |
+| Method | IsNameUnique(String) | — | `public bool IsNameUnique ( string name )` |
+| Property | IsPlenum | — | `public bool IsPlenum { get ; }` |
+| Property | SpaceTypeName | — | `public string SpaceTypeName { get ; set ; }` |

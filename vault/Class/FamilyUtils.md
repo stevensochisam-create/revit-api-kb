@@ -1,17 +1,17 @@
 ---
 type: FamilyUtils
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # FamilyUtils
 
-`Autodesk.Revit.DB.FamilyUtils` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.FamilyUtils` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | ConvertFamilyToFaceHostBased | — | `public static void ConvertFamilyToFaceHostBased ( Document document , ElementId familyId )` |
 | Method | FamilyCanConvertToFaceHostBased | — | `public static bool FamilyCanConvertToFaceHostBased ( Document document , ElementId familyId )` |
-| Method | GetProfileSymbols | 2014 | `public static ICollection < ElementId > GetProfileSymbols ( Document document , ProfileFamilyUsage profileFamilyUsage , bool oneCurveLoopOnly )` |
+| Method | GetProfileSymbols | — | `public static ICollection < ElementId > GetProfileSymbols ( Document document , ProfileFamilyUsage profileFamilyUsage , bool oneCurveLoopOnly )` |

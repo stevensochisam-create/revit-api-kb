@@ -1,16 +1,15 @@
 ---
 type: FilterNumericEquals
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 2
+version: 2026
+members: 1
 tags: [revit-api, class]
 ---
 
 # FilterNumericEquals
 
-`Autodesk.Revit.DB.FilterNumericEquals` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.FilterNumericEquals` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | FilterNumericEquals | 2011 | `public FilterNumericEquals ()` |
-| Method | Evaluate | — | `` |
+| Constructor | FilterNumericEquals | — | `public FilterNumericEquals ()` |

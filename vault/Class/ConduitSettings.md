@@ -1,22 +1,21 @@
 ---
 type: ConduitSettings
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
-members: 8
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # ConduitSettings
 
-`Autodesk.Revit.DB.Electrical.ConduitSettings` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.Electrical.ConduitSettings` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetConduitSettings | 2017 | `public static ConduitSettings GetConduitSettings ( Document document )` |
-| Property | ConnectorSeparator | 2017 | `public string ConnectorSeparator { get ; set ; }` |
-| Property | FittingAnnotationSize | 2017 | `public double FittingAnnotationSize { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | RiseDropAnnotationSize | 2017 | `public double RiseDropAnnotationSize { get ; set ; }` |
-| Property | SizePrefix | 2017 | `public string SizePrefix { get ; set ; }` |
-| Property | SizeSuffix | 2017 | `public string SizeSuffix { get ; set ; }` |
-| Property | UseAnnotationScaleForSingleLineFittings | 2017 | `public bool UseAnnotationScaleForSingleLineFittings { get ; set ; }` |
+| Method | GetConduitSettings | — | `public static ConduitSettings GetConduitSettings ( Document document )` |
+| Property | ConnectorSeparator | — | `public string ConnectorSeparator { get ; set ; }` |
+| Property | FittingAnnotationSize | — | `public double FittingAnnotationSize { get ; set ; }` |
+| Property | RiseDropAnnotationSize | — | `public double RiseDropAnnotationSize { get ; set ; }` |
+| Property | SizePrefix | — | `public string SizePrefix { get ; set ; }` |
+| Property | SizeSuffix | — | `public string SizeSuffix { get ; set ; }` |
+| Property | UseAnnotationScaleForSingleLineFittings | — | `public bool UseAnnotationScaleForSingleLineFittings { get ; set ; }` |

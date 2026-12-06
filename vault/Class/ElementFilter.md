@@ -1,18 +1,20 @@
 ---
 type: ElementFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 4
+version: 2026
+members: 6
 tags: [revit-api, class]
 ---
 
 # ElementFilter
 
-`Autodesk.Revit.DB.ElementFilter` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.ElementFilter` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
 | Method | PassesFilter | — | `` |
-| Property | Inverted | 2011 | `public bool Inverted { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | PassesFilter(Document, ElementId) | — | `public bool PassesFilter ( Document document , ElementId id )` |
+| Method | PassesFilter(Element) | — | `public bool PassesFilter ( Element element )` |
+| Property | Inverted | — | `public bool Inverted { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

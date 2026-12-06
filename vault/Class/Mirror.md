@@ -1,18 +1,18 @@
 ---
 type: Mirror
 namespace: Autodesk.Revit.DB.Visual
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # Mirror
 
-`Autodesk.Revit.DB.Visual.Mirror` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.Visual.Mirror` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | CommonTintColor | 2018.1 | `public static string CommonTintColor { get ; }` |
-| Property | CommonTintToggle | 2018.1 | `public static string CommonTintToggle { get ; }` |
-| Property | MirrorColorByObject | 2018.1 | `public static string MirrorColorByObject { get ; }` |
-| Property | MirrorTintcolor | 2018.1 | `public static string MirrorTintcolor { get ; }` |
+| Property | CommonTintColor | — | `public static string CommonTintColor { get ; }` |
+| Property | CommonTintToggle | — | `public static string CommonTintToggle { get ; }` |
+| Property | MirrorColorByObject | — | `public static string MirrorColorByObject { get ; }` |
+| Property | MirrorTintcolor | — | `public static string MirrorTintcolor { get ; }` |

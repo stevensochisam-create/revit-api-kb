@@ -1,24 +1,26 @@
 ---
 type: RebarCurvesData
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 10
+version: 2026
+members: 12
 tags: [revit-api, class]
 ---
 
 # RebarCurvesData
 
-`Autodesk.Revit.DB.Structure.RebarCurvesData` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.Structure.RebarCurvesData` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | AddBarGeometry | — | `` |
-| Method | CanAddBarGeometry | 2018 | `public bool CanAddBarGeometry ()` |
-| Method | ClearAllAddedBarGeometry | 2018 | `public void ClearAllAddedBarGeometry ()` |
+| Method | AddBarGeometry(CurveLoop) | — | `public RebarFreeFormValidationResult AddBarGeometry ( CurveLoop curves )` |
+| Method | AddBarGeometry(IList<Curve>) | — | `public RebarFreeFormValidationResult AddBarGeometry ( IList < Curve > curves )` |
+| Method | CanAddBarGeometry | — | `public bool CanAddBarGeometry ()` |
+| Method | ClearAllAddedBarGeometry | — | `public void ClearAllAddedBarGeometry ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetAddedBarGeometry | 2018 | `public IList < Curve > GetAddedBarGeometry ( int barIndex )` |
-| Method | GetDistributionPath | 2018 | `public IList < Curve > GetDistributionPath ()` |
-| Method | GetNumberOfBarGeometry | 2018 | `public int GetNumberOfBarGeometry ()` |
-| Method | GetRebarUpdateCurvesData | 2018 | `public RebarUpdateCurvesData GetRebarUpdateCurvesData ()` |
-| Method | SetDistributionPath | 2018 | `public void SetDistributionPath ( IList < Curve > path )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetAddedBarGeometry | — | `public IList < Curve > GetAddedBarGeometry ( int barIndex )` |
+| Method | GetDistributionPath | — | `public IList < Curve > GetDistributionPath ()` |
+| Method | GetNumberOfBarGeometry | — | `public int GetNumberOfBarGeometry ()` |
+| Method | GetRebarUpdateCurvesData | — | `public RebarUpdateCurvesData GetRebarUpdateCurvesData ()` |
+| Method | SetDistributionPath | — | `public void SetDistributionPath ( IList < Curve > path )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.AutoJoinFailures
 namespace: 
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.AutoJoinFailures
 
-`.BuiltInFailures.AutoJoinFailures` · Revit 2024 · 6 members
+`.BuiltInFailures.AutoJoinFailures` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

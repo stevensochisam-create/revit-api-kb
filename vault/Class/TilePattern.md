@@ -1,17 +1,16 @@
 ---
 type: TilePattern
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # TilePattern
 
-`Autodesk.Revit.DB.TilePattern` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.TilePattern` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | Parameter | — | `` |
 | Property | TilePatternType | — | `public TilePatternsBuiltIn TilePatternType { get ; }` |
 | Property | TilesPerSeedNode | — | `public int TilesPerSeedNode { get ; }` |

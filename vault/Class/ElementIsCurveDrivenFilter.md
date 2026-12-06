@@ -1,17 +1,17 @@
 ---
 type: ElementIsCurveDrivenFilter
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # ElementIsCurveDrivenFilter
 
-`Autodesk.Revit.DB.ElementIsCurveDrivenFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementIsCurveDrivenFilter` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ElementIsCurveDrivenFilter | — | `` |
-| Constructor | ElementIsCurveDrivenFilter | 2011 | `public ElementIsCurveDrivenFilter ()` |
-| Method | PassesFilter | — | `` |
+| Constructor | ElementIsCurveDrivenFilter | — | `public ElementIsCurveDrivenFilter ()` |
+| Constructor | ElementIsCurveDrivenFilter(Boolean) | — | `public ElementIsCurveDrivenFilter ( bool inverted )` |

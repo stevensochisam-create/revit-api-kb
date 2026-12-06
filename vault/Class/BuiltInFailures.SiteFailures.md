@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.SiteFailures
 namespace: 
-version: 2024
-members: 27
+version: 2026
+members: 28
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.SiteFailures
 
-`.BuiltInFailures.SiteFailures` · Revit 2024 · 27 members
+`.BuiltInFailures.SiteFailures` · Revit 2026 · 28 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ tags: [revit-api, class]
 | Property | CannotMakeSurface | — | `public static FailureDefinitionId CannotMakeSurface { get ; }` |
 | Property | ContourLabelEmpty | — | `public static FailureDefinitionId ContourLabelEmpty { get ; }` |
 | Property | EnterValueOrFormula | — | `public static FailureDefinitionId EnterValueOrFormula { get ; }` |
+| Property | GradeRegionElementsIngoreBottom | — | `public static FailureDefinitionId GradeRegionElementsIngoreBottom { get ; }` |
 | Property | GradingInSamePhase | — | `public static FailureDefinitionId GradingInSamePhase { get ; }` |
 | Property | NoHostForSubregion | — | `public static FailureDefinitionId NoHostForSubregion { get ; }` |
 | Property | NoHostForSubregionWarn | — | `public static FailureDefinitionId NoHostForSubregionWarn { get ; }` |

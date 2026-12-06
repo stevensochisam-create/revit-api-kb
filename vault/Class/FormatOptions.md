@@ -1,45 +1,58 @@
 ---
 type: FormatOptions
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 31
+version: 2026
+members: 44
 tags: [revit-api, class]
 ---
 
 # FormatOptions
 
-`Autodesk.Revit.DB.FormatOptions` · Revit 2024 · 31 members
+`Autodesk.Revit.DB.FormatOptions` · Revit 2026 · 44 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | FormatOptions | — | `` |
-| Constructor | FormatOptions | 2014 | `public FormatOptions ()` |
+| Constructor | FormatOptions | — | `public FormatOptions ()` |
+| Constructor | FormatOptions(ForgeTypeId) | — | `public FormatOptions ( ForgeTypeId unitTypeId )` |
+| Constructor | FormatOptions(ForgeTypeId, ForgeTypeId) | — | `public FormatOptions ( ForgeTypeId unitTypeId , ForgeTypeId symbolTypeId )` |
+| Constructor | FormatOptions(FormatOptions) | — | `public FormatOptions ( FormatOptions other )` |
 | Method | CanHaveSymbol | — | `` |
-| Method | CanHaveSymbol | 2014 | `public bool CanHaveSymbol ()` |
+| Method | CanHaveSymbol | — | `public bool CanHaveSymbol ()` |
+| Method | CanHaveSymbol(ForgeTypeId) | — | `public static bool CanHaveSymbol ( ForgeTypeId unitTypeId )` |
 | Method | CanSuppressLeadingZeros | — | `` |
-| Method | CanSuppressLeadingZeros | 2014 | `public bool CanSuppressLeadingZeros ()` |
+| Method | CanSuppressLeadingZeros | — | `public bool CanSuppressLeadingZeros ()` |
+| Method | CanSuppressLeadingZeros(ForgeTypeId) | — | `public static bool CanSuppressLeadingZeros ( ForgeTypeId unitTypeId )` |
 | Method | CanSuppressSpaces | — | `` |
-| Method | CanSuppressSpaces | 2014 | `public bool CanSuppressSpaces ()` |
+| Method | CanSuppressSpaces | — | `public bool CanSuppressSpaces ()` |
+| Method | CanSuppressSpaces(ForgeTypeId) | — | `public static bool CanSuppressSpaces ( ForgeTypeId unitTypeId )` |
 | Method | CanSuppressTrailingZeros | — | `` |
-| Method | CanSuppressTrailingZeros | 2014 | `public bool CanSuppressTrailingZeros ()` |
+| Method | CanSuppressTrailingZeros | — | `public bool CanSuppressTrailingZeros ()` |
+| Method | CanSuppressTrailingZeros(ForgeTypeId) | — | `public static bool CanSuppressTrailingZeros ( ForgeTypeId unitTypeId )` |
 | Method | CanUsePlusPrefix | — | `` |
-| Method | CanUsePlusPrefix | 2014 | `public bool CanUsePlusPrefix ()` |
+| Method | CanUsePlusPrefix | — | `public bool CanUsePlusPrefix ()` |
+| Method | CanUsePlusPrefix(ForgeTypeId) | — | `public static bool CanUsePlusPrefix ( ForgeTypeId unitTypeId )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetSymbolTypeId | 2014 | `public ForgeTypeId GetSymbolTypeId ()` |
-| Method | GetUnitTypeId | 2014 | `public ForgeTypeId GetUnitTypeId ()` |
+| Method | GetSymbolTypeId | — | `public ForgeTypeId GetSymbolTypeId ()` |
+| Method | GetUnitTypeId | — | `public ForgeTypeId GetUnitTypeId ()` |
 | Method | GetValidSymbols | — | `` |
-| Method | GetValidSymbols | 2014 | `public IList < ForgeTypeId > GetValidSymbols ()` |
+| Method | GetValidSymbols | — | `public IList < ForgeTypeId > GetValidSymbols ()` |
+| Method | GetValidSymbols(ForgeTypeId) | — | `public static IList < ForgeTypeId > GetValidSymbols ( ForgeTypeId unitTypeId )` |
 | Method | IsValidAccuracy | — | `` |
-| Method | IsValidForSpec | 2014 | `public bool IsValidForSpec ( ForgeTypeId specTypeId )` |
+| Method | IsValidAccuracy(Double) | — | `public bool IsValidAccuracy ( double accuracy )` |
+| Method | IsValidAccuracy(ForgeTypeId, Double) | — | `public static bool IsValidAccuracy ( ForgeTypeId unitTypeId , double accuracy )` |
+| Method | IsValidForSpec | — | `public bool IsValidForSpec ( ForgeTypeId specTypeId )` |
 | Method | IsValidSymbol | — | `` |
-| Method | SetSymbolTypeId | 2014 | `public void SetSymbolTypeId ( ForgeTypeId symbolTypeId )` |
-| Method | SetUnitTypeId | 2014 | `public FormatOptions SetUnitTypeId ( ForgeTypeId unitTypeId )` |
-| Property | Accuracy | 2014 | `public double Accuracy { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | RoundingMethod | 2016 | `public RoundingMethod RoundingMethod { get ; set ; }` |
-| Property | SuppressLeadingZeros | 2014 | `public bool SuppressLeadingZeros { get ; set ; }` |
-| Property | SuppressSpaces | 2014 | `public bool SuppressSpaces { get ; set ; }` |
-| Property | SuppressTrailingZeros | 2014 | `public bool SuppressTrailingZeros { get ; set ; }` |
-| Property | UseDefault | 2014 | `public bool UseDefault { get ; set ; }` |
-| Property | UseDigitGrouping | 2014 | `public bool UseDigitGrouping { get ; set ; }` |
-| Property | UsePlusPrefix | 2014 | `public bool UsePlusPrefix { get ; set ; }` |
+| Method | IsValidSymbol(ForgeTypeId) | — | `public bool IsValidSymbol ( ForgeTypeId symbolTypeId )` |
+| Method | IsValidSymbol(ForgeTypeId, ForgeTypeId) | — | `public static bool IsValidSymbol ( ForgeTypeId unitTypeId , ForgeTypeId symbolTypeId )` |
+| Method | SetSymbolTypeId | — | `public void SetSymbolTypeId ( ForgeTypeId symbolTypeId )` |
+| Method | SetUnitTypeId | — | `public FormatOptions SetUnitTypeId ( ForgeTypeId unitTypeId )` |
+| Property | Accuracy | — | `public double Accuracy { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | RoundingMethod | — | `public RoundingMethod RoundingMethod { get ; set ; }` |
+| Property | SuppressLeadingZeros | — | `public bool SuppressLeadingZeros { get ; set ; }` |
+| Property | SuppressSpaces | — | `public bool SuppressSpaces { get ; set ; }` |
+| Property | SuppressTrailingZeros | — | `public bool SuppressTrailingZeros { get ; set ; }` |
+| Property | UseDefault | — | `public bool UseDefault { get ; set ; }` |
+| Property | UseDigitGrouping | — | `public bool UseDigitGrouping { get ; set ; }` |
+| Property | UsePlusPrefix | — | `public bool UsePlusPrefix { get ; set ; }` |

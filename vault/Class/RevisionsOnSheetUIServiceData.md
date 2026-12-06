@@ -1,14 +1,14 @@
 ---
 type: RevisionsOnSheetUIServiceData
 namespace: Autodesk.Revit.UI
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # RevisionsOnSheetUIServiceData
 
-`Autodesk.Revit.UI.RevisionsOnSheetUIServiceData` · Revit 2024 · 7 members
+`Autodesk.Revit.UI.RevisionsOnSheetUIServiceData` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -17,5 +17,5 @@ tags: [revit-api, class]
 | Method | GetRevitElementIds | — | `public IList < ElementId > GetRevitElementIds ()` |
 | Property | Document | — | `public Document Document { get ; }` |
 | Property | IsReset | — | `public bool IsReset { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
 | Property | ParamId | — | `public ElementId ParamId { get ; }` |

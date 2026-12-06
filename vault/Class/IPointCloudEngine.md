@@ -1,16 +1,16 @@
 ---
 type: IPointCloudEngine
 namespace: Autodesk.Revit.DB.PointClouds
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # IPointCloudEngine
 
-`Autodesk.Revit.DB.PointClouds.IPointCloudEngine` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.PointClouds.IPointCloudEngine` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | CreatePointCloudAccess | 2012 | `IPointCloudAccess CreatePointCloudAccess ( string identifier )` |
-| Method | Free | 2012 | `void Free ()` |
+| Method | CreatePointCloudAccess | — | `IPointCloudAccess CreatePointCloudAccess ( string identifier )` |
+| Method | Free | — | `void Free ()` |

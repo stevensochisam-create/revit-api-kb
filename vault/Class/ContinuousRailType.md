@@ -1,27 +1,26 @@
 ---
 type: ContinuousRailType
 namespace: Autodesk.Revit.DB.Architecture
-version: 2024
-members: 13
+version: 2026
+members: 12
 tags: [revit-api, class]
 ---
 
 # ContinuousRailType
 
-`Autodesk.Revit.DB.Architecture.ContinuousRailType` · Revit 2024 · 13 members
+`Autodesk.Revit.DB.Architecture.ContinuousRailType` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | DefaultJoinOption | 2013 | `public RailTypeDefaultJoinOption DefaultJoinOption { get ; set ; }` |
-| Property | EndOrTopExtensionLength | 2013 | `public double EndOrTopExtensionLength { get ; set ; }` |
-| Property | EndOrTopExtensionStyle | 2013 | `public RailExtensionStyle EndOrTopExtensionStyle { get ; set ; }` |
-| Property | EndOrTopTermination | 2013 | `public ElementId EndOrTopTermination { get ; set ; }` |
-| Property | FilletRadius | 2013 | `public double FilletRadius { get ; set ; }` |
-| Property | HandClearance | 2013 | `public double HandClearance { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | ProfileId | 2013 | `public ElementId ProfileId { get ; set ; }` |
-| Property | Projection | 2013 | `public double Projection { get ; }` |
-| Property | StartOrBottomExtensionLength | 2013 | `public double StartOrBottomExtensionLength { get ; set ; }` |
-| Property | StartOrBottomExtensionStyle | 2013 | `public RailExtensionStyle StartOrBottomExtensionStyle { get ; set ; }` |
-| Property | StartOrBottomTermination | 2013 | `public ElementId StartOrBottomTermination { get ; set ; }` |
-| Property | Transition | 2013 | `public RailTransitionOption Transition { get ; set ; }` |
+| Property | DefaultJoinOption | — | `public RailTypeDefaultJoinOption DefaultJoinOption { get ; set ; }` |
+| Property | EndOrTopExtensionLength | — | `public double EndOrTopExtensionLength { get ; set ; }` |
+| Property | EndOrTopExtensionStyle | — | `public RailExtensionStyle EndOrTopExtensionStyle { get ; set ; }` |
+| Property | EndOrTopTermination | — | `public ElementId EndOrTopTermination { get ; set ; }` |
+| Property | FilletRadius | — | `public double FilletRadius { get ; set ; }` |
+| Property | HandClearance | — | `public double HandClearance { get ; set ; }` |
+| Property | ProfileId | — | `public ElementId ProfileId { get ; set ; }` |
+| Property | Projection | — | `public double Projection { get ; }` |
+| Property | StartOrBottomExtensionLength | — | `public double StartOrBottomExtensionLength { get ; set ; }` |
+| Property | StartOrBottomExtensionStyle | — | `public RailExtensionStyle StartOrBottomExtensionStyle { get ; set ; }` |
+| Property | StartOrBottomTermination | — | `public ElementId StartOrBottomTermination { get ; set ; }` |
+| Property | Transition | — | `public RailTransitionOption Transition { get ; set ; }` |

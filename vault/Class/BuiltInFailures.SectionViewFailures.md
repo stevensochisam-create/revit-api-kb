@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.SectionViewFailures
 namespace: 
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.SectionViewFailures
 
-`.BuiltInFailures.SectionViewFailures` · Revit 2024 · 1 members
+`.BuiltInFailures.SectionViewFailures` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

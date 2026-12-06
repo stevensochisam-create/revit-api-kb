@@ -1,14 +1,14 @@
 ---
 type: NumberingSchemaTypes.StructuralNumberingSchemas
 namespace: 
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # NumberingSchemaTypes.StructuralNumberingSchemas
 
-`.NumberingSchemaTypes.StructuralNumberingSchemas` · Revit 2024 · 3 members
+`.NumberingSchemaTypes.StructuralNumberingSchemas` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

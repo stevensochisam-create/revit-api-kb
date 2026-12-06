@@ -1,17 +1,16 @@
 ---
 type: PipeScheduleType
 namespace: Autodesk.Revit.DB.Plumbing
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # PipeScheduleType
 
-`Autodesk.Revit.DB.Plumbing.PipeScheduleType` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Plumbing.PipeScheduleType` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Create | 2017 | `public static PipeScheduleType Create ( Document doc , string name )` |
-| Method | GetPipeScheduleId | 2017 | `public static ElementId GetPipeScheduleId ( Document doc , string name )` |
-| Property | Parameter | — | `` |
+| Method | Create | — | `public static PipeScheduleType Create ( Document doc , string name )` |
+| Method | GetPipeScheduleId | — | `public static ElementId GetPipeScheduleId ( Document doc , string name )` |

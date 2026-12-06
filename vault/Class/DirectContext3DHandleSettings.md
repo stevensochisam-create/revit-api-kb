@@ -1,23 +1,28 @@
 ---
 type: DirectContext3DHandleSettings
 namespace: Autodesk.Revit.DB.DirectContext3D
-version: 2024
-members: 9
+version: 2026
+members: 14
 tags: [revit-api, class]
 ---
 
 # DirectContext3DHandleSettings
 
-`Autodesk.Revit.DB.DirectContext3D.DirectContext3DHandleSettings` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.DirectContext3D.DirectContext3DHandleSettings` · Revit 2026 · 14 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | DirectContext3DHandleSettings | — | `` |
-| Constructor | DirectContext3DHandleSettings | 2018 | `public DirectContext3DHandleSettings ()` |
-| Method | Assign | 2018 | `public void Assign ( DirectContext3DHandleSettings other )` |
+| Constructor | DirectContext3DHandleSettings | — | `public DirectContext3DHandleSettings ()` |
+| Constructor | DirectContext3DHandleSettings(Boolean, Int32) | — | `public DirectContext3DHandleSettings ( bool visibility , int transparency )` |
+| Constructor | DirectContext3DHandleSettings(DirectContext3DHandleSettings) | — | `public DirectContext3DHandleSettings ( DirectContext3DHandleSettings other )` |
+| Method | Assign | — | `public void Assign ( DirectContext3DHandleSettings other )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetTransparency | 2018 | `public int GetTransparency ()` |
-| Method | IsEqual | 2018 | `public bool IsEqual ( DirectContext3DHandleSettings other )` |
-| Method | SetTransparency | 2018 | `public void SetTransparency ( int transparency )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Visibility | 2018 | `public bool Visibility { get ; set ; }` |
+| Method | GetColor | — | `public Color GetColor ()` |
+| Method | GetTransparency | — | `public int GetTransparency ()` |
+| Method | IsEqual | — | `public bool IsEqual ( DirectContext3DHandleSettings other )` |
+| Method | SetColor | — | `public void SetColor ( Color color )` |
+| Method | SetTransparency | — | `public void SetTransparency ( int transparency )` |
+| Method | SetVisibility | — | `public void SetVisibility ( bool visibility )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Visibility | — | `public bool Visibility { get ; }` |

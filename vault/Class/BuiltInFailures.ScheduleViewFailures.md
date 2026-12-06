@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.ScheduleViewFailures
 namespace: 
-version: 2024
-members: 13
+version: 2026
+members: 14
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.ScheduleViewFailures
 
-`.BuiltInFailures.ScheduleViewFailures` · Revit 2024 · 13 members
+`.BuiltInFailures.ScheduleViewFailures` · Revit 2026 · 14 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@ tags: [revit-api, class]
 | Property | DuplicateFieldRemovedFromKeySchedule | — | `public static FailureDefinitionId DuplicateFieldRemovedFromKeySchedule { get ; }` |
 | Property | NoColumnsJoinedToGridLines | — | `public static FailureDefinitionId NoColumnsJoinedToGridLines { get ; }` |
 | Property | NotGridName | — | `public static FailureDefinitionId NotGridName { get ; }` |
+| Property | PanelScheduleDataPanelSlotInconsistency | — | `public static FailureDefinitionId PanelScheduleDataPanelSlotInconsistency { get ; }` |
 | Property | PanelScheduleLoadClassInconsistency | — | `public static FailureDefinitionId PanelScheduleLoadClassInconsistency { get ; }` |
 | Property | PanelScheduleSlotInconsistency | — | `public static FailureDefinitionId PanelScheduleSlotInconsistency { get ; }` |
 | Property | PanelScheduleSwitchboardSlotInconsistency | — | `public static FailureDefinitionId PanelScheduleSwitchboardSlotInconsistency { get ; }` |

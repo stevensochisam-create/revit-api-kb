@@ -1,14 +1,14 @@
 ---
 type: SlabShapeCreaseArrayIterator
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # SlabShapeCreaseArrayIterator
 
-`Autodesk.Revit.DB.SlabShapeCreaseArrayIterator` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.SlabShapeCreaseArrayIterator` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

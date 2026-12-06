@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.DPartFailures
 namespace: 
-version: 2024
+version: 2026
 members: 22
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.DPartFailures
 
-`.BuiltInFailures.DPartFailures` · Revit 2024 · 22 members
+`.BuiltInFailures.DPartFailures` · Revit 2026 · 22 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

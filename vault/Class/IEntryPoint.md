@@ -1,14 +1,14 @@
 ---
 type: IEntryPoint
 namespace: Autodesk.Revit.DB.Macros
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # IEntryPoint
 
-`Autodesk.Revit.DB.Macros.IEntryPoint` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.Macros.IEntryPoint` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

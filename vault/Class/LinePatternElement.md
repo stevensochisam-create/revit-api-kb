@@ -1,21 +1,21 @@
 ---
 type: LinePatternElement
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # LinePatternElement
 
-`Autodesk.Revit.DB.LinePatternElement` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.LinePatternElement` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Create | 2012 | `public static LinePatternElement Create ( Document document , LinePattern linePattern )` |
+| Method | Create | — | `public static LinePatternElement Create ( Document document , LinePattern linePattern )` |
 | Method | GetLinePattern | — | `` |
-| Method | GetLinePattern | 2012 | `public LinePattern GetLinePattern ()` |
-| Method | GetLinePatternElementByName | 2012 | `public static LinePatternElement GetLinePatternElementByName ( Document document , string name )` |
-| Method | GetSolidPatternId | 2012 | `public static ElementId GetSolidPatternId ()` |
-| Method | SetLinePattern | 2012 | `public void SetLinePattern ( LinePattern newLinePattern )` |
-| Property | Parameter | — | `` |
+| Method | GetLinePattern | — | `public LinePattern GetLinePattern ()` |
+| Method | GetLinePattern(Document, ElementId) | — | `public static LinePattern GetLinePattern ( Document document , ElementId elementId )` |
+| Method | GetLinePatternElementByName | — | `public static LinePatternElement GetLinePatternElementByName ( Document document , string name )` |
+| Method | GetSolidPatternId | — | `public static ElementId GetSolidPatternId ()` |
+| Method | SetLinePattern | — | `public void SetLinePattern ( LinePattern newLinePattern )` |

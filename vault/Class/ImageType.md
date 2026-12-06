@@ -1,32 +1,31 @@
 ---
 type: ImageType
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 18
+version: 2026
+members: 17
 tags: [revit-api, class]
 ---
 
 # ImageType
 
-`Autodesk.Revit.DB.ImageType` · Revit 2024 · 18 members
+`Autodesk.Revit.DB.ImageType` · Revit 2026 · 17 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | CanReload | 2020 | `public bool CanReload ()` |
-| Method | Create | 2020 | `public static ImageType Create ( Document document , ImageTypeOptions options )` |
-| Method | GetImage | 2015 | `public Bitmap GetImage ()` |
-| Method | Reload | 2015 | `public void Reload ()` |
-| Method | ReloadFrom | 2020 | `public void ReloadFrom ( ImageTypeOptions options )` |
-| Method | Unload | 2021 | `public void Unload ()` |
-| Property | ExternalResourceType | 2020 | `public static ExternalResourceType ExternalResourceType { get ; }` |
-| Property | Height | 2021 | `public double Height { get ; }` |
-| Property | HeightInPixels | 2021 | `public int HeightInPixels { get ; }` |
-| Property | PageNumber | 2020 | `public int PageNumber { get ; }` |
-| Property | Parameter | — | `` |
-| Property | Path | 2015 | `public string Path { get ; }` |
-| Property | PathType | 2020 | `public PathType PathType { get ; }` |
-| Property | Resolution | 2021 | `public double Resolution { get ; }` |
-| Property | Source | 2021 | `public ImageTypeSource Source { get ; }` |
-| Property | Status | 2021 | `public ImageTypeStatus Status { get ; }` |
-| Property | Width | 2021 | `public double Width { get ; }` |
-| Property | WidthInPixels | 2021 | `public int WidthInPixels { get ; }` |
+| Method | CanReload | — | `public bool CanReload ()` |
+| Method | Create | — | `public static ImageType Create ( Document document , ImageTypeOptions options )` |
+| Method | GetImage | — | `public Bitmap GetImage ()` |
+| Method | Reload | — | `public void Reload ()` |
+| Method | ReloadFrom | — | `public void ReloadFrom ( ImageTypeOptions options )` |
+| Method | Unload | — | `public void Unload ()` |
+| Property | ExternalResourceType | — | `public static ExternalResourceType ExternalResourceType { get ; }` |
+| Property | Height | — | `public double Height { get ; }` |
+| Property | HeightInPixels | — | `public int HeightInPixels { get ; }` |
+| Property | PageNumber | — | `public int PageNumber { get ; }` |
+| Property | Path | — | `public string Path { get ; }` |
+| Property | PathType | — | `public PathType PathType { get ; }` |
+| Property | Resolution | — | `public double Resolution { get ; }` |
+| Property | Source | — | `public ImageTypeSource Source { get ; }` |
+| Property | Status | — | `public ImageTypeStatus Status { get ; }` |
+| Property | Width | — | `public double Width { get ; }` |
+| Property | WidthInPixels | — | `public int WidthInPixels { get ; }` |

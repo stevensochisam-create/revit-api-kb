@@ -1,21 +1,21 @@
 ---
 type: ExportLinetypeTableIterator
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # ExportLinetypeTableIterator
 
-`Autodesk.Revit.DB.ExportLinetypeTableIterator` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.ExportLinetypeTableIterator` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | IsDone | 2014 | `public virtual bool IsDone ()` |
-| Method | MoveNext | 2014 | `public virtual bool MoveNext ()` |
-| Method | Reset | 2014 | `public virtual void Reset ()` |
+| Method | IsDone | — | `public virtual bool IsDone ()` |
+| Method | MoveNext | — | `public virtual bool MoveNext ()` |
+| Method | Reset | — | `public virtual void Reset ()` |
 | Property | Current | — | `public virtual KeyValuePair < ExportLinetypeKey , ExportLinetypeInfo > Current { get ; }` |
 | Property | CurrentObject | — | `internal Object CurrentObject { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.ViewSheetFailures
 namespace: 
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.ViewSheetFailures
 
-`.BuiltInFailures.ViewSheetFailures` · Revit 2024 · 6 members
+`.BuiltInFailures.ViewSheetFailures` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

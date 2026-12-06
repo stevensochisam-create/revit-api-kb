@@ -1,34 +1,35 @@
 ---
 type: TableCellStyleOverrideOptions
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 20
+version: 2026
+members: 21
 tags: [revit-api, class]
 ---
 
 # TableCellStyleOverrideOptions
 
-`Autodesk.Revit.DB.TableCellStyleOverrideOptions` · Revit 2024 · 20 members
+`Autodesk.Revit.DB.TableCellStyleOverrideOptions` · Revit 2026 · 21 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | TableCellStyleOverrideOptions | — | `` |
-| Constructor | TableCellStyleOverrideOptions | 2014 | `public TableCellStyleOverrideOptions ()` |
+| Constructor | TableCellStyleOverrideOptions | — | `public TableCellStyleOverrideOptions ()` |
+| Constructor | TableCellStyleOverrideOptions(TableCellStyleOverrideOptions) | — | `public TableCellStyleOverrideOptions ( TableCellStyleOverrideOptions other )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | SetAllOverrides | 2014 | `public void SetAllOverrides ( bool bOverride )` |
-| Property | BackgroundColor | 2014 | `public bool BackgroundColor { get ; set ; }` |
-| Property | Bold | 2014 | `public bool Bold { get ; set ; }` |
-| Property | BorderBottomLineStyle | 2014 | `public bool BorderBottomLineStyle { get ; set ; }` |
-| Property | BorderLeftLineStyle | 2014 | `public bool BorderLeftLineStyle { get ; set ; }` |
-| Property | BorderLineStyle | 2014 | `public bool BorderLineStyle { get ; set ; }` |
-| Property | BorderRightLineStyle | 2014 | `public bool BorderRightLineStyle { get ; set ; }` |
-| Property | BorderTopLineStyle | 2014 | `public bool BorderTopLineStyle { get ; set ; }` |
-| Property | Font | 2014 | `public bool Font { get ; set ; }` |
-| Property | FontColor | 2014 | `public bool FontColor { get ; set ; }` |
-| Property | FontSize | 2014 | `public bool FontSize { get ; set ; }` |
-| Property | HorizontalAlignment | 2014 | `public bool HorizontalAlignment { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Italics | 2014 | `public bool Italics { get ; set ; }` |
-| Property | TextOrientation | 2014 | `public bool TextOrientation { get ; set ; }` |
-| Property | Underline | 2014 | `public bool Underline { get ; set ; }` |
-| Property | VerticalAlignment | 2014 | `public bool VerticalAlignment { get ; set ; }` |
+| Method | SetAllOverrides | — | `public void SetAllOverrides ( bool bOverride )` |
+| Property | BackgroundColor | — | `public bool BackgroundColor { get ; set ; }` |
+| Property | Bold | — | `public bool Bold { get ; set ; }` |
+| Property | BorderBottomLineStyle | — | `public bool BorderBottomLineStyle { get ; set ; }` |
+| Property | BorderLeftLineStyle | — | `public bool BorderLeftLineStyle { get ; set ; }` |
+| Property | BorderLineStyle | — | `public bool BorderLineStyle { get ; set ; }` |
+| Property | BorderRightLineStyle | — | `public bool BorderRightLineStyle { get ; set ; }` |
+| Property | BorderTopLineStyle | — | `public bool BorderTopLineStyle { get ; set ; }` |
+| Property | Font | — | `public bool Font { get ; set ; }` |
+| Property | FontColor | — | `public bool FontColor { get ; set ; }` |
+| Property | FontSize | — | `public bool FontSize { get ; set ; }` |
+| Property | HorizontalAlignment | — | `public bool HorizontalAlignment { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Italics | — | `public bool Italics { get ; set ; }` |
+| Property | TextOrientation | — | `public bool TextOrientation { get ; set ; }` |
+| Property | Underline | — | `public bool Underline { get ; set ; }` |
+| Property | VerticalAlignment | — | `public bool VerticalAlignment { get ; set ; }` |

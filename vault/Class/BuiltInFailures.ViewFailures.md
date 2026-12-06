@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.ViewFailures
 namespace: 
-version: 2024
+version: 2026
 members: 20
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.ViewFailures
 
-`.BuiltInFailures.ViewFailures` · Revit 2024 · 20 members
+`.BuiltInFailures.ViewFailures` · Revit 2026 · 20 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

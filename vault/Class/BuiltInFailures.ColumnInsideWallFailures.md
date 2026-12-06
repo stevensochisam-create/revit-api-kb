@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.ColumnInsideWallFailures
 namespace: 
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.ColumnInsideWallFailures
 
-`.BuiltInFailures.ColumnInsideWallFailures` · Revit 2024 · 7 members
+`.BuiltInFailures.ColumnInsideWallFailures` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

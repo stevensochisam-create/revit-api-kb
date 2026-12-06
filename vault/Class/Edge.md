@@ -1,14 +1,14 @@
 ---
 type: Edge
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 13
+version: 2026
+members: 17
 tags: [revit-api, class]
 ---
 
 # Edge
 
-`Autodesk.Revit.DB.Edge` · Revit 2024 · 13 members
+`Autodesk.Revit.DB.Edge` · Revit 2026 · 17 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -18,9 +18,13 @@ tags: [revit-api, class]
 | Method | Evaluate | — | `public XYZ Evaluate ( double param )` |
 | Method | EvaluateOnFace | — | `public UV EvaluateOnFace ( double param , Face face )` |
 | Method | GetCurveUV | — | `` |
+| Method | GetCurveUV(Int32) | — | `public CurveUV GetCurveUV ( int index )` |
+| Method | GetCurveUV(Int32, Transform2D) | — | `public CurveUV GetCurveUV ( int index , Transform2D transform )` |
 | Method | GetEndPointReference | — | `public Reference GetEndPointReference ( int index )` |
-| Method | GetFace | 2014 | `public Face GetFace ( int index )` |
+| Method | GetFace | — | `public Face GetFace ( int index )` |
 | Method | IsFlippedOnFace | — | `` |
+| Method | IsFlippedOnFace(Face) | — | `public bool IsFlippedOnFace ( Face face )` |
+| Method | IsFlippedOnFace(Int32) | — | `public bool IsFlippedOnFace ( int index )` |
 | Method | Tessellate | — | `public IList < XYZ > Tessellate ()` |
 | Method | TessellateOnFace | — | `public IList < UV > TessellateOnFace ( Face face )` |
 | Property | ApproximateLength | — | `public double ApproximateLength { get ; }` |

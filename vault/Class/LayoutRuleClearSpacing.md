@@ -1,14 +1,14 @@
 ---
 type: LayoutRuleClearSpacing
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # LayoutRuleClearSpacing
 
-`Autodesk.Revit.DB.LayoutRuleClearSpacing` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.LayoutRuleClearSpacing` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

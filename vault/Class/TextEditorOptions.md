@@ -1,19 +1,19 @@
 ---
 type: TextEditorOptions
 namespace: Autodesk.Revit.UI
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # TextEditorOptions
 
-`Autodesk.Revit.UI.TextEditorOptions` · Revit 2024 · 5 members
+`Autodesk.Revit.UI.TextEditorOptions` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetTextEditorOptions | 2017 | `public static TextEditorOptions GetTextEditorOptions ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | ShowBorder | 2017 | `public bool ShowBorder { get ; set ; }` |
-| Property | ShowOpaqueBackground | 2017 | `public bool ShowOpaqueBackground { get ; set ; }` |
+| Method | GetTextEditorOptions | — | `public static TextEditorOptions GetTextEditorOptions ()` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | ShowBorder | — | `public bool ShowBorder { get ; set ; }` |
+| Property | ShowOpaqueBackground | — | `public bool ShowOpaqueBackground { get ; set ; }` |

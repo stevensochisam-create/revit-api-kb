@@ -1,17 +1,19 @@
 ---
 type: InitialWattageIntensity
 namespace: Autodesk.Revit.DB.Lighting
-version: 2024
-members: 3
+version: 2026
+members: 5
 tags: [revit-api, class]
 ---
 
 # InitialWattageIntensity
 
-`Autodesk.Revit.DB.Lighting.InitialWattageIntensity` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Lighting.InitialWattageIntensity` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | InitialWattageIntensity | — | `` |
-| Property | Efficacy | 2013 | `public double Efficacy { get ; set ; }` |
-| Property | Wattage | 2013 | `public double Wattage { get ; set ; }` |
+| Constructor | InitialWattageIntensity(Double, Double) | — | `public InitialWattageIntensity ( double efficacy , double wattage )` |
+| Constructor | InitialWattageIntensity(InitialWattageIntensity) | — | `public InitialWattageIntensity ( InitialWattageIntensity other )` |
+| Property | Efficacy | — | `public double Efficacy { get ; set ; }` |
+| Property | Wattage | — | `public double Wattage { get ; set ; }` |

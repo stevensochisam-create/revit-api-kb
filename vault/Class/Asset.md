@@ -1,14 +1,14 @@
 ---
 type: Asset
 namespace: Autodesk.Revit.DB.Visual
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # Asset
 
-`Autodesk.Revit.DB.Visual.Asset` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Visual.Asset` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

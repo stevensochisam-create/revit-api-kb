@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.RebarCouplerFailures
 namespace: 
-version: 2024
+version: 2026
 members: 20
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.RebarCouplerFailures
 
-`.BuiltInFailures.RebarCouplerFailures` · Revit 2024 · 20 members
+`.BuiltInFailures.RebarCouplerFailures` · Revit 2026 · 20 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

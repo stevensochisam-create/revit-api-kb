@@ -1,14 +1,14 @@
 ---
 type: RegenerationFailedException
 namespace: Autodesk.Revit.Exceptions
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # RegenerationFailedException
 
-`Autodesk.Revit.Exceptions.RegenerationFailedException` · Revit 2024 · 1 members
+`Autodesk.Revit.Exceptions.RegenerationFailedException` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

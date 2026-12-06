@@ -1,22 +1,21 @@
 ---
 type: ExportPDFSettings
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 8
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # ExportPDFSettings
 
-`Autodesk.Revit.DB.ExportPDFSettings` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.ExportPDFSettings` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Create | 2022 | `public static ExportPDFSettings Create ( Document document , string name , PDFExportOptions options )` |
-| Method | FindByName | 2022 | `public static ExportPDFSettings FindByName ( Document document , string name )` |
-| Method | GetActivePredefinedSettings | 2022 | `public static ExportPDFSettings GetActivePredefinedSettings ( Document document )` |
-| Method | GetOptions | 2022 | `public PDFExportOptions GetOptions ()` |
-| Method | IsValidName | 2022 | `public static bool IsValidName ( Document document , string name )` |
-| Method | ListNames | 2022 | `public static IList < string > ListNames ( Document document )` |
-| Method | SetOptions | 2022 | `public void SetOptions ( PDFExportOptions options )` |
-| Property | Parameter | — | `` |
+| Method | Create | — | `public static ExportPDFSettings Create ( Document document , string name , PDFExportOptions options )` |
+| Method | FindByName | — | `public static ExportPDFSettings FindByName ( Document document , string name )` |
+| Method | GetActivePredefinedSettings | — | `public static ExportPDFSettings GetActivePredefinedSettings ( Document document )` |
+| Method | GetOptions | — | `public PDFExportOptions GetOptions ()` |
+| Method | IsValidName | — | `public static bool IsValidName ( Document document , string name )` |
+| Method | ListNames | — | `public static IList < string > ListNames ( Document document )` |
+| Method | SetOptions | — | `public void SetOptions ( PDFExportOptions options )` |

@@ -1,30 +1,31 @@
 ---
 type: LinkLoadResult
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 16
+version: 2026
+members: 17
 tags: [revit-api, class]
 ---
 
 # LinkLoadResult
 
-`Autodesk.Revit.DB.LinkLoadResult` · Revit 2024 · 16 members
+`Autodesk.Revit.DB.LinkLoadResult` · Revit 2026 · 17 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | LinkLoadResult | — | `` |
-| Constructor | LinkLoadResult | 2013 | `public LinkLoadResult ()` |
+| Constructor | LinkLoadResult | — | `public LinkLoadResult ()` |
+| Constructor | LinkLoadResult(LinkLoadResult) | — | `public LinkLoadResult ( LinkLoadResult other )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetCentralModelName | 2013 | `public ModelPath GetCentralModelName ()` |
-| Method | GetExternalResourceReference | 2015 | `public ExternalResourceReference GetExternalResourceReference ()` |
-| Method | GetExternalResourceReferencesFromFailedLoads | 2015 | `public IList < ExternalResourceReference > GetExternalResourceReferencesFromFailedLoads ()` |
-| Method | GetLinkLoadResult | 2015 | `public LinkLoadResult GetLinkLoadResult ( ExternalResourceReference matchExtResRef )` |
-| Method | GetModelName | 2013 | `public ModelPath GetModelName ()` |
-| Method | GetNestedLinkLoadResults | 2013 | `public IDictionary < string , LinkLoadResult > GetNestedLinkLoadResults ()` |
-| Method | GetParentModelName | 2013 | `public ModelPath GetParentModelName ()` |
-| Method | IsCodeSuccess | 2013 | `public static bool IsCodeSuccess ( LinkLoadResultType code )` |
-| Property | ElementId | 2013 | `public ElementId ElementId { get ; }` |
-| Property | IsCircularLink | 2013 | `public bool IsCircularLink { get ; }` |
-| Property | IsNested | 2013 | `public bool IsNested { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | LoadResult | 2013 | `public LinkLoadResultType LoadResult { get ; }` |
+| Method | GetCentralModelName | — | `public ModelPath GetCentralModelName ()` |
+| Method | GetExternalResourceReference | — | `public ExternalResourceReference GetExternalResourceReference ()` |
+| Method | GetExternalResourceReferencesFromFailedLoads | — | `public IList < ExternalResourceReference > GetExternalResourceReferencesFromFailedLoads ()` |
+| Method | GetLinkLoadResult | — | `public LinkLoadResult GetLinkLoadResult ( ExternalResourceReference matchExtResRef )` |
+| Method | GetModelName | — | `public ModelPath GetModelName ()` |
+| Method | GetNestedLinkLoadResults | — | `public IDictionary < string , LinkLoadResult > GetNestedLinkLoadResults ()` |
+| Method | GetParentModelName | — | `public ModelPath GetParentModelName ()` |
+| Method | IsCodeSuccess | — | `public static bool IsCodeSuccess ( LinkLoadResultType code )` |
+| Property | ElementId | — | `public ElementId ElementId { get ; }` |
+| Property | IsCircularLink | — | `public bool IsCircularLink { get ; }` |
+| Property | IsNested | — | `public bool IsNested { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | LoadResult | — | `public LinkLoadResultType LoadResult { get ; }` |

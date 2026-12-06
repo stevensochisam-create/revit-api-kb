@@ -1,14 +1,14 @@
 ---
 type: Opening
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 8
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # Opening
 
-`Autodesk.Revit.DB.Opening` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.Opening` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -18,5 +18,4 @@ tags: [revit-api, class]
 | Property | IsRectBoundary | — | `public bool IsRectBoundary { get ; }` |
 | Property | IsTransparentIn3D | — | `public bool IsTransparentIn3D { get ; set ; }` |
 | Property | IsTransparentInElevation | — | `public bool IsTransparentInElevation { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | SketchId | 2022 | `public ElementId SketchId { get ; }` |
+| Property | SketchId | — | `public ElementId SketchId { get ; }` |

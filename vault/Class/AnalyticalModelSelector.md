@@ -1,19 +1,22 @@
 ---
 type: AnalyticalModelSelector
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 5
+version: 2026
+members: 8
 tags: [revit-api, class]
 ---
 
 # AnalyticalModelSelector
 
-`Autodesk.Revit.DB.Structure.AnalyticalModelSelector` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.Structure.AnalyticalModelSelector` · Revit 2026 · 8 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | AnalyticalModelSelector | — | `` |
-| Constructor | AnalyticalModelSelector | 2011 | `public AnalyticalModelSelector ()` |
+| Constructor | AnalyticalModelSelector | — | `public AnalyticalModelSelector ()` |
+| Constructor | AnalyticalModelSelector(AnalyticalCurveSelector) | — | `public AnalyticalModelSelector ( AnalyticalCurveSelector inCurveSelector )` |
+| Constructor | AnalyticalModelSelector(Curve) | — | `public AnalyticalModelSelector ( Curve curve )` |
+| Constructor | AnalyticalModelSelector(Curve, AnalyticalCurveSelector) | — | `public AnalyticalModelSelector ( Curve curve , AnalyticalCurveSelector inCurveSelector )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | CurveSelector | 2011 | `public AnalyticalCurveSelector CurveSelector { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Property | CurveSelector | — | `public AnalyticalCurveSelector CurveSelector { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

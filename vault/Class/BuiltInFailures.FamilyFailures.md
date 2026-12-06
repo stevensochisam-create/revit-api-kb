@@ -1,20 +1,22 @@
 ---
 type: BuiltInFailures.FamilyFailures
 namespace: 
-version: 2024
-members: 108
+version: 2026
+members: 113
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.FamilyFailures
 
-`.BuiltInFailures.FamilyFailures` · Revit 2024 · 108 members
+`.BuiltInFailures.FamilyFailures` · Revit 2026 · 113 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Property | CannotAddParameterToFamily | — | `public static FailureDefinitionId CannotAddParameterToFamily { get ; }` |
+| Property | CannotApplySplitWithGap | — | `public static FailureDefinitionId CannotApplySplitWithGap { get ; }` |
 | Property | CannotChangeCategory | — | `public static FailureDefinitionId CannotChangeCategory { get ; }` |
 | Property | CannotChangeInstFam | — | `public static FailureDefinitionId CannotChangeInstFam { get ; }` |
+| Property | CannotChangeTypeLineBased | — | `public static FailureDefinitionId CannotChangeTypeLineBased { get ; }` |
 | Property | CannotConvertInstHostToWorkPlane | — | `public static FailureDefinitionId CannotConvertInstHostToWorkPlane { get ; }` |
 | Property | CannotConvertInstWorkPlaneToHost | — | `public static FailureDefinitionId CannotConvertInstWorkPlaneToHost { get ; }` |
 | Property | CannotCopyByPatternFamilies | — | `public static FailureDefinitionId CannotCopyByPatternFamilies { get ; }` |
@@ -32,6 +34,8 @@ tags: [revit-api, class]
 | Property | CannotRegenerateCorruptFamily | — | `public static FailureDefinitionId CannotRegenerateCorruptFamily { get ; }` |
 | Property | CannotRotateElement | — | `public static FailureDefinitionId CannotRotateElement { get ; }` |
 | Property | CannotSetFamilyTypeToNone | — | `public static FailureDefinitionId CannotSetFamilyTypeToNone { get ; }` |
+| Property | CannotSplitElement | — | `public static FailureDefinitionId CannotSplitElement { get ; }` |
+| Property | CannotSplitWhileBackgroundTasksAreInProgress | — | `public static FailureDefinitionId CannotSplitWhileBackgroundTasksAreInProgress { get ; }` |
 | Property | CannotUnlockFamilyTemplate | — | `public static FailureDefinitionId CannotUnlockFamilyTemplate { get ; }` |
 | Property | CantCopySelectionToNonStory | — | `public static FailureDefinitionId CantCopySelectionToNonStory { get ; }` |
 | Property | CantEditWhileGrouped | — | `public static FailureDefinitionId CantEditWhileGrouped { get ; }` |
@@ -87,6 +91,7 @@ tags: [revit-api, class]
 | Property | FrozenBecauseMonitorRelationshipGone | — | `public static FailureDefinitionId FrozenBecauseMonitorRelationshipGone { get ; }` |
 | Property | HighlightedElementFamRefsInvalidError | — | `public static FailureDefinitionId HighlightedElementFamRefsInvalidError { get ; }` |
 | Property | HighlightedElementFamRefsInvalidWarning | — | `public static FailureDefinitionId HighlightedElementFamRefsInvalidWarning { get ; }` |
+| Property | InsertOrientationChangedToBeValid | — | `public static FailureDefinitionId InsertOrientationChangedToBeValid { get ; }` |
 | Property | InstMayCutMoreOrFewerHosts | — | `public static FailureDefinitionId InstMayCutMoreOrFewerHosts { get ; }` |
 | Property | InstOutsideFaceBoundary | — | `public static FailureDefinitionId InstOutsideFaceBoundary { get ; }` |
 | Property | InvalidContextForAdaptivePlacement | — | `public static FailureDefinitionId InvalidContextForAdaptivePlacement { get ; }` |

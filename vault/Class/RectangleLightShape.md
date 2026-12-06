@@ -1,18 +1,20 @@
 ---
 type: RectangleLightShape
 namespace: Autodesk.Revit.DB.Lighting
-version: 2024
-members: 4
+version: 2026
+members: 6
 tags: [revit-api, class]
 ---
 
 # RectangleLightShape
 
-`Autodesk.Revit.DB.Lighting.RectangleLightShape` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.Lighting.RectangleLightShape` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | RectangleLightShape | — | `` |
-| Constructor | RectangleLightShape | 2013 | `public RectangleLightShape ()` |
-| Property | EmitLength | 2013 | `public double EmitLength { get ; set ; }` |
-| Property | EmitWidth | 2013 | `public double EmitWidth { get ; set ; }` |
+| Constructor | RectangleLightShape | — | `public RectangleLightShape ()` |
+| Constructor | RectangleLightShape(Double, Double) | — | `public RectangleLightShape ( double emitLength , double emitWidth )` |
+| Constructor | RectangleLightShape(RectangleLightShape) | — | `public RectangleLightShape ( RectangleLightShape other )` |
+| Property | EmitLength | — | `public double EmitLength { get ; set ; }` |
+| Property | EmitWidth | — | `public double EmitWidth { get ; set ; }` |

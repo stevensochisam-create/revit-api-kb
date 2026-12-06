@@ -1,78 +1,80 @@
 ---
 type: EnergyDataSettings
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 64
+version: 2026
+members: 66
 tags: [revit-api, class]
 ---
 
 # EnergyDataSettings
 
-`Autodesk.Revit.DB.Analysis.EnergyDataSettings` · Revit 2024 · 64 members
+`Autodesk.Revit.DB.Analysis.EnergyDataSettings` · Revit 2026 · 66 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | CheckAnalysisType | 2011 | `public static bool CheckAnalysisType ( AnalysisMode analysisType )` |
-| Method | CheckBuildingConstructionClass | 2011 | `public static bool CheckBuildingConstructionClass ( HVACLoadConstructionClass buildingConstructionClass )` |
-| Method | CheckBuildingEnvelope | 2015 | `public static bool CheckBuildingEnvelope ( gbXMLExportBuildingEnvelope determinationMethod )` |
-| Method | CheckBuildingHVACSystem | 2011 | `public static bool CheckBuildingHVACSystem ( gbXMLBuildingHVACSystem buildingHVACSystem )` |
-| Method | CheckBuildingOperatingSchedule | 2011 | `public static bool CheckBuildingOperatingSchedule ( gbXMLBuildingOperatingSchedule buildingOperatingSchedule )` |
-| Method | CheckBuildingType | 2011 | `public static bool CheckBuildingType ( gbXMLBuildingType buildingType )` |
-| Method | CheckConstructionSetElement | 2011 | `public bool CheckConstructionSetElement ( ElementId constructionSetElementId )` |
-| Method | CheckExportCategory | 2011 | `public static bool CheckExportCategory ( ElementId exportCategoryId )` |
-| Method | CheckExportComplexity | 2011 | `public static bool CheckExportComplexity ( gbXMLExportComplexity exportComplexity )` |
+| Method | CheckAnalysisType | — | `public static bool CheckAnalysisType ( AnalysisMode analysisType )` |
+| Method | CheckBuildingConstructionClass | — | `public static bool CheckBuildingConstructionClass ( HVACLoadConstructionClass buildingConstructionClass )` |
+| Method | CheckBuildingEnvelope | — | `public static bool CheckBuildingEnvelope ( gbXMLExportBuildingEnvelope determinationMethod )` |
+| Method | CheckBuildingHVACSystem | — | `public static bool CheckBuildingHVACSystem ( gbXMLBuildingHVACSystem buildingHVACSystem )` |
+| Method | CheckBuildingOperatingSchedule | — | `public static bool CheckBuildingOperatingSchedule ( gbXMLBuildingOperatingSchedule buildingOperatingSchedule )` |
+| Method | CheckBuildingType | — | `public static bool CheckBuildingType ( gbXMLBuildingType buildingType )` |
+| Method | CheckConstructionSetElement | — | `public bool CheckConstructionSetElement ( ElementId constructionSetElementId )` |
+| Method | CheckExportCategory | — | `public static bool CheckExportCategory ( ElementId exportCategoryId )` |
+| Method | CheckExportComplexity | — | `public static bool CheckExportComplexity ( gbXMLExportComplexity exportComplexity )` |
 | Method | CheckGroundPlane | — | `` |
-| Method | CheckProjectPhase | 2011 | `public bool CheckProjectPhase ( ElementId projectPhaseId )` |
-| Method | CheckProjectReportType | 2011 | `public static bool CheckProjectReportType ( HVACLoadLoadsReportType projectReportType )` |
-| Method | CheckRangeOfPercentageGlazing | 2011 | `public static bool CheckRangeOfPercentageGlazing ( double percentageGlazing )` |
-| Method | CheckRangeOfPercentageSkylights | 2011 | `public static bool CheckRangeOfPercentageSkylights ( double percentageSkylights )` |
-| Method | CheckRangeOfShadeDepth | 2011 | `public static bool CheckRangeOfShadeDepth ( double shadeDepth )` |
-| Method | CheckRangeOfSillHeight | 2011 | `public static bool CheckRangeOfSillHeight ( double sillHeight )` |
-| Method | CheckRangeOfSkylightWidth | 2011 | `public static bool CheckRangeOfSkylightWidth ( double skylightWidth )` |
-| Method | CheckRangeOfSliverSpaceTolerance | 2011 | `public static bool CheckRangeOfSliverSpaceTolerance ( double silverSpaceTolerance )` |
-| Method | CheckServiceType | 2011 | `public static bool CheckServiceType ( gbXMLServiceType serviceType )` |
-| Method | GetBuildingConstructionSetElementId | 2011 | `public static ElementId GetBuildingConstructionSetElementId ( Document ccda )` |
-| Method | GetFromDocument | 2011 | `public static EnergyDataSettings GetFromDocument ( Document cda )` |
-| Method | GetReportsFolderParsed | 2022 | `public string GetReportsFolderParsed ()` |
-| Method | IsDocumentUsingEnergyDataAnalyticalModel | 2011 | `public static bool IsDocumentUsingEnergyDataAnalyticalModel ( Document ccda )` |
-| Method | SetReportsFolder | 2022 | `public void SetReportsFolder ( string folderPath )` |
-| Property | AnalysisType | 2011 | `public AnalysisMode AnalysisType { get ; set ; }` |
-| Property | AnalyticalGridCellSize | 2015 | `public double AnalyticalGridCellSize { get ; set ; }` |
-| Property | BuildingConstructionClass | 2011 | `public HVACLoadConstructionClass BuildingConstructionClass { get ; set ; }` |
-| Property | BuildingEnvelopeDeterminationMethod | 2015 | `public gbXMLExportBuildingEnvelope BuildingEnvelopeDeterminationMethod { get ; set ; }` |
-| Property | BuildingHVACSystem | 2011 | `public gbXMLBuildingHVACSystem BuildingHVACSystem { get ; set ; }` |
-| Property | BuildingOperatingSchedule | 2011 | `public gbXMLBuildingOperatingSchedule BuildingOperatingSchedule { get ; set ; }` |
-| Property | BuildingType | 2011 | `public gbXMLBuildingType BuildingType { get ; set ; }` |
-| Property | BuildingTypeId | 2011 | `public ElementId BuildingTypeId { get ; set ; }` |
-| Property | CoreOffset | 2011 | `public double CoreOffset { get ; set ; }` |
-| Property | CreateAnalyticalModel | 2011 | `public bool CreateAnalyticalModel { get ; }` |
-| Property | DividePerimeter | 2011 | `public bool DividePerimeter { get ; set ; }` |
-| Property | EnergyModel | 2011 | `public bool EnergyModel { get ; set ; }` |
-| Property | ExportCategory | 2011 | `public ElementId ExportCategory { get ; set ; }` |
-| Property | ExportComplexity | 2011 | `public gbXMLExportComplexity ExportComplexity { get ; set ; }` |
-| Property | ExportDefaults | 2011 | `public bool ExportDefaults { get ; set ; }` |
-| Property | GroundPlane | 2011 | `public ElementId GroundPlane { get ; set ; }` |
-| Property | IncludeThermalProperties | 2011 | `public bool IncludeThermalProperties { get ; set ; }` |
-| Property | IsExportMullionsEnabled | 2011 | `public bool IsExportMullionsEnabled { get ; }` |
-| Property | IsExportShadingSurfacesEnabled | 2011 | `public bool IsExportShadingSurfacesEnabled { get ; }` |
-| Property | IsExportSimplifiedCurtainSystemsEnabled | 2011 | `public bool IsExportSimplifiedCurtainSystemsEnabled { get ; }` |
-| Property | IsGlazingShaded | 2011 | `public bool IsGlazingShaded { get ; set ; }` |
-| Property | OutsideAirChangesRatePerHour | 2011 | `public double OutsideAirChangesRatePerHour { get ; set ; }` |
-| Property | OutsideAirPerArea | 2011 | `public double OutsideAirPerArea { get ; set ; }` |
-| Property | OutsideAirPerPerson | 2011 | `public double OutsideAirPerPerson { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | PercentageGlazing | 2011 | `public double PercentageGlazing { get ; set ; }` |
-| Property | PercentageSkylights | 2011 | `public double PercentageSkylights { get ; set ; }` |
-| Property | ProjectPhase | 2011 | `public ElementId ProjectPhase { get ; set ; }` |
-| Property | ProjectReportType | 2011 | `public HVACLoadLoadsReportType ProjectReportType { get ; set ; }` |
-| Property | ReportsFolder | 2011 | `public string ReportsFolder { get ; }` |
-| Property | ServiceType | 2011 | `public gbXMLServiceType ServiceType { get ; set ; }` |
-| Property | ShadeDepth | 2011 | `public double ShadeDepth { get ; set ; }` |
-| Property | SillHeight | 2011 | `public double SillHeight { get ; set ; }` |
-| Property | SkylightWidth | 2011 | `public double SkylightWidth { get ; set ; }` |
-| Property | SliverSpaceTolerance | 2011 | `public double SliverSpaceTolerance { get ; set ; }` |
-| Property | UseAirChangesPerHour | 2011 | `public bool UseAirChangesPerHour { get ; set ; }` |
-| Property | UseCurrentViewOnly | 2024 | `public bool UseCurrentViewOnly { get ; set ; }` |
-| Property | UseHeatingCredits | 2011 | `public bool UseHeatingCredits { get ; set ; }` |
-| Property | UseOutsideAirPerArea | 2011 | `public bool UseOutsideAirPerArea { get ; set ; }` |
-| Property | UseOutsideAirPerPerson | 2011 | `public bool UseOutsideAirPerPerson { get ; set ; }` |
+| Method | CheckGroundPlane(Document, ElementId) | — | `public static bool CheckGroundPlane ( Document ccda , ElementId groundPlaneId )` |
+| Method | CheckGroundPlane(ElementId) | — | `public bool CheckGroundPlane ( ElementId groundPlaneId )` |
+| Method | CheckProjectPhase | — | `public bool CheckProjectPhase ( ElementId projectPhaseId )` |
+| Method | CheckProjectReportType | — | `public static bool CheckProjectReportType ( HVACLoadLoadsReportType projectReportType )` |
+| Method | CheckRangeOfPercentageGlazing | — | `public static bool CheckRangeOfPercentageGlazing ( double percentageGlazing )` |
+| Method | CheckRangeOfPercentageSkylights | — | `public static bool CheckRangeOfPercentageSkylights ( double percentageSkylights )` |
+| Method | CheckRangeOfShadeDepth | — | `public static bool CheckRangeOfShadeDepth ( double shadeDepth )` |
+| Method | CheckRangeOfSillHeight | — | `public static bool CheckRangeOfSillHeight ( double sillHeight )` |
+| Method | CheckRangeOfSkylightWidth | — | `public static bool CheckRangeOfSkylightWidth ( double skylightWidth )` |
+| Method | CheckRangeOfSliverSpaceTolerance | — | `public static bool CheckRangeOfSliverSpaceTolerance ( double silverSpaceTolerance )` |
+| Method | CheckServiceType | — | `public static bool CheckServiceType ( gbXMLServiceType serviceType )` |
+| Method | GetBuildingConstructionSetElementId | — | `public static ElementId GetBuildingConstructionSetElementId ( Document ccda )` |
+| Method | GetEnergyDataSettings | — | `public static EnergyDataSettings GetEnergyDataSettings ( Document doc )` |
+| Method | GetFromDocument | — | `public static EnergyDataSettings GetFromDocument ( Document cda )` |
+| Method | GetReportsFolderParsed | — | `public string GetReportsFolderParsed ()` |
+| Method | IsDocumentUsingEnergyDataAnalyticalModel | — | `public static bool IsDocumentUsingEnergyDataAnalyticalModel ( Document ccda )` |
+| Method | SetReportsFolder | — | `public void SetReportsFolder ( string folderPath )` |
+| Property | AnalysisType | — | `public AnalysisMode AnalysisType { get ; set ; }` |
+| Property | AnalyticalGridCellSize | — | `public double AnalyticalGridCellSize { get ; set ; }` |
+| Property | BuildingConstructionClass | — | `public HVACLoadConstructionClass BuildingConstructionClass { get ; set ; }` |
+| Property | BuildingEnvelopeDeterminationMethod | — | `public gbXMLExportBuildingEnvelope BuildingEnvelopeDeterminationMethod { get ; set ; }` |
+| Property | BuildingHVACSystem | — | `public gbXMLBuildingHVACSystem BuildingHVACSystem { get ; set ; }` |
+| Property | BuildingOperatingSchedule | — | `public gbXMLBuildingOperatingSchedule BuildingOperatingSchedule { get ; set ; }` |
+| Property | BuildingType | — | `public gbXMLBuildingType BuildingType { get ; set ; }` |
+| Property | BuildingTypeId | — | `public ElementId BuildingTypeId { get ; set ; }` |
+| Property | CoreOffset | — | `public double CoreOffset { get ; set ; }` |
+| Property | CreateAnalyticalModel | — | `public bool CreateAnalyticalModel { get ; }` |
+| Property | DividePerimeter | — | `public bool DividePerimeter { get ; set ; }` |
+| Property | EnergyModel | — | `public bool EnergyModel { get ; set ; }` |
+| Property | ExportCategory | — | `public ElementId ExportCategory { get ; set ; }` |
+| Property | ExportComplexity | — | `public gbXMLExportComplexity ExportComplexity { get ; set ; }` |
+| Property | ExportDefaults | — | `public bool ExportDefaults { get ; set ; }` |
+| Property | GroundPlane | — | `public ElementId GroundPlane { get ; set ; }` |
+| Property | IncludeThermalProperties | — | `public bool IncludeThermalProperties { get ; set ; }` |
+| Property | IsExportMullionsEnabled | — | `public bool IsExportMullionsEnabled { get ; }` |
+| Property | IsExportShadingSurfacesEnabled | — | `public bool IsExportShadingSurfacesEnabled { get ; }` |
+| Property | IsExportSimplifiedCurtainSystemsEnabled | — | `public bool IsExportSimplifiedCurtainSystemsEnabled { get ; }` |
+| Property | IsGlazingShaded | — | `public bool IsGlazingShaded { get ; set ; }` |
+| Property | OutsideAirChangesRatePerHour | — | `public double OutsideAirChangesRatePerHour { get ; set ; }` |
+| Property | OutsideAirPerArea | — | `public double OutsideAirPerArea { get ; set ; }` |
+| Property | OutsideAirPerPerson | — | `public double OutsideAirPerPerson { get ; set ; }` |
+| Property | PercentageGlazing | — | `public double PercentageGlazing { get ; set ; }` |
+| Property | PercentageSkylights | — | `public double PercentageSkylights { get ; set ; }` |
+| Property | ProjectPhase | — | `public ElementId ProjectPhase { get ; set ; }` |
+| Property | ProjectReportType | — | `public HVACLoadLoadsReportType ProjectReportType { get ; set ; }` |
+| Property | ReportsFolder | — | `public string ReportsFolder { get ; }` |
+| Property | ServiceType | — | `public gbXMLServiceType ServiceType { get ; set ; }` |
+| Property | ShadeDepth | — | `public double ShadeDepth { get ; set ; }` |
+| Property | SillHeight | — | `public double SillHeight { get ; set ; }` |
+| Property | SkylightWidth | — | `public double SkylightWidth { get ; set ; }` |
+| Property | SliverSpaceTolerance | — | `public double SliverSpaceTolerance { get ; set ; }` |
+| Property | UseAirChangesPerHour | — | `public bool UseAirChangesPerHour { get ; set ; }` |
+| Property | UseCurrentViewOnly | — | `public bool UseCurrentViewOnly { get ; set ; }` |
+| Property | UseHeatingCredits | — | `public bool UseHeatingCredits { get ; set ; }` |
+| Property | UseOutsideAirPerArea | — | `public bool UseOutsideAirPerArea { get ; set ; }` |
+| Property | UseOutsideAirPerPerson | — | `public bool UseOutsideAirPerPerson { get ; set ; }` |

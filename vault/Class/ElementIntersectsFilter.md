@@ -1,17 +1,16 @@
 ---
 type: ElementIntersectsFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # ElementIntersectsFilter
 
-`Autodesk.Revit.DB.ElementIntersectsFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementIntersectsFilter` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | IsCategorySupported | 2012 | `public static bool IsCategorySupported ( Element element )` |
-| Method | IsElementSupported | 2012 | `public static bool IsElementSupported ( Element element )` |
-| Method | PassesFilter | — | `` |
+| Method | IsCategorySupported | — | `public static bool IsCategorySupported ( Element element )` |
+| Method | IsElementSupported | — | `public static bool IsElementSupported ( Element element )` |

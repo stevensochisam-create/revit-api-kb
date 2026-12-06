@@ -1,21 +1,20 @@
 ---
 type: PanelScheduleData
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
-members: 34
+version: 2026
+members: 33
 tags: [revit-api, class]
 ---
 
 # PanelScheduleData
 
-`Autodesk.Revit.DB.Electrical.PanelScheduleData` · Revit 2024 · 34 members
+`Autodesk.Revit.DB.Electrical.PanelScheduleData` · Revit 2026 · 33 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | AddLoadClassification | — | `public bool AddLoadClassification ( ElementId loadClassficationId )` |
 | Method | GetLoadClassifications | — | `public IList < ElementId > GetLoadClassifications ()` |
 | Method | GetNumberOfCircuitRows | — | `public int GetNumberOfCircuitRows ()` |
-| Method | GetSectionData | — | `` |
 | Method | IsSymmetric | — | `public bool IsSymmetric ()` |
 | Method | RemoveLoadClassification | — | `public void RemoveLoadClassification ( int nIndex )` |
 | Method | SetBorderAroundSchedule | — | `public void SetBorderAroundSchedule ( ElementId borderId )` |
@@ -29,12 +28,12 @@ tags: [revit-api, class]
 | Property | BodyShowsVerticalHeaders | — | `public bool BodyShowsVerticalHeaders { get ; }` |
 | Property | BorderAroundSchedule | — | `public ElementId BorderAroundSchedule { get ; }` |
 | Property | BorderAroundSections | — | `public ElementId BorderAroundSections { get ; }` |
-| Property | IsAutoShadingForLoadDisplay | 2022 | `public bool IsAutoShadingForLoadDisplay { get ; set ; }` |
+| Property | IsAutoShadingForLoadDisplay | — | `public bool IsAutoShadingForLoadDisplay { get ; set ; }` |
 | Property | IsFooterSectionHidden | — | `public bool IsFooterSectionHidden { get ; }` |
 | Property | IsHeaderSectionHidden | — | `public bool IsHeaderSectionHidden { get ; }` |
 | Property | IsPanelSinglePhase | — | `public bool IsPanelSinglePhase { get ; set ; }` |
 | Property | IsSummarySectionHidden | — | `public bool IsSummarySectionHidden { get ; }` |
-| Property | IsUnusedPhaseHidden | 2021 | `public bool IsUnusedPhaseHidden { get ; set ; }` |
+| Property | IsUnusedPhaseHidden | — | `public bool IsUnusedPhaseHidden { get ; set ; }` |
 | Property | NumberOfSlots | — | `public int NumberOfSlots { get ; }` |
 | Property | PanelConfiguration | — | `public PanelConfiguration PanelConfiguration { get ; }` |
 | Property | PhaseLoadType | — | `public PanelSchedulePhaseLoadType PhaseLoadType { get ; }` |

@@ -1,24 +1,27 @@
 ---
 type: SchedulableField
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 10
+version: 2026
+members: 13
 tags: [revit-api, class]
 ---
 
 # SchedulableField
 
-`Autodesk.Revit.DB.SchedulableField` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.SchedulableField` · Revit 2026 · 13 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | SchedulableField | — | `` |
-| Constructor | SchedulableField | 2013 | `public SchedulableField ()` |
+| Constructor | SchedulableField | — | `public SchedulableField ()` |
+| Constructor | SchedulableField(Guid) | — | `public SchedulableField ( Guid customFieldId )` |
+| Constructor | SchedulableField(ScheduleFieldType) | — | `public SchedulableField ( ScheduleFieldType fieldType )` |
+| Constructor | SchedulableField(ScheduleFieldType, ElementId) | — | `public SchedulableField ( ScheduleFieldType fieldType , ElementId parameterId )` |
 | Method | Dispose | — | `public void Dispose ()` |
 | Method | Equals | — | `public override bool Equals ( Object obj )` |
-| Method | GetCustomFieldData | 2024 | `public CustomFieldData GetCustomFieldData ()` |
+| Method | GetCustomFieldData | — | `public CustomFieldData GetCustomFieldData ()` |
 | Method | GetHashCode | — | `public override int GetHashCode ()` |
-| Method | GetName | 2013 | `public string GetName ( Document document )` |
-| Property | FieldType | 2013 | `public ScheduleFieldType FieldType { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | ParameterId | 2013 | `public ElementId ParameterId { get ; set ; }` |
+| Method | GetName | — | `public string GetName ( Document document )` |
+| Property | FieldType | — | `public ScheduleFieldType FieldType { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | ParameterId | — | `public ElementId ParameterId { get ; set ; }` |

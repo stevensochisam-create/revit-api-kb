@@ -1,16 +1,16 @@
 ---
 type: RebarShapeConstraintCircumference
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # RebarShapeConstraintCircumference
 
-`Autodesk.Revit.DB.Structure.RebarShapeConstraintCircumference` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.Structure.RebarShapeConstraintCircumference` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | RebarShapeConstraintCircumference | 2012 | `public RebarShapeConstraintCircumference ( ElementId paramId , RebarShapeArcReferenceType refType )` |
-| Property | ArcReferenceType | 2012 | `public RebarShapeArcReferenceType ArcReferenceType { get ; }` |
+| Constructor | RebarShapeConstraintCircumference | — | `public RebarShapeConstraintCircumference ( ElementId paramId , RebarShapeArcReferenceType refType )` |
+| Property | ArcReferenceType | — | `public RebarShapeArcReferenceType ArcReferenceType { get ; }` |

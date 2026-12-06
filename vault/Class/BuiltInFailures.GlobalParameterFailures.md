@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.GlobalParameterFailures
 namespace: 
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.GlobalParameterFailures
 
-`.BuiltInFailures.GlobalParameterFailures` · Revit 2024 · 6 members
+`.BuiltInFailures.GlobalParameterFailures` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

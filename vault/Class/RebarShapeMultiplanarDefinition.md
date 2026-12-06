@@ -1,14 +1,14 @@
 ---
 type: RebarShapeMultiplanarDefinition
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
+version: 2026
 members: 9
 tags: [revit-api, class]
 ---
 
 # RebarShapeMultiplanarDefinition
 
-`Autodesk.Revit.DB.Structure.RebarShapeMultiplanarDefinition` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.Structure.RebarShapeMultiplanarDefinition` · Revit 2026 · 9 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -19,5 +19,5 @@ tags: [revit-api, class]
 | Property | IsDuplicateShapePresent | — | `public bool IsDuplicateShapePresent { get ; }` |
 | Property | IsEndConnectorPresent | — | `public bool IsEndConnectorPresent { get ; }` |
 | Property | IsStartConnectorPresent | — | `public bool IsStartConnectorPresent { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
 | Property | OutOfPlaneBendDiameter | — | `public double OutOfPlaneBendDiameter { get ; set ; }` |

@@ -1,18 +1,18 @@
 ---
 type: SymbolGeometryId
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # SymbolGeometryId
 
-`Autodesk.Revit.DB.SymbolGeometryId` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.SymbolGeometryId` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | AsUniqueIdentifier | 2023 | `public string AsUniqueIdentifier ()` |
+| Method | AsUniqueIdentifier | — | `public string AsUniqueIdentifier ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | SymbolId | 2023 | `public ElementId SymbolId { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | SymbolId | — | `public ElementId SymbolId { get ; }` |

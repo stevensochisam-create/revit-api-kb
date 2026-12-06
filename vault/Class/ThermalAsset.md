@@ -1,37 +1,38 @@
 ---
 type: ThermalAsset
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 23
+version: 2026
+members: 24
 tags: [revit-api, class]
 ---
 
 # ThermalAsset
 
-`Autodesk.Revit.DB.ThermalAsset` · Revit 2024 · 23 members
+`Autodesk.Revit.DB.ThermalAsset` · Revit 2026 · 24 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | ThermalAsset | 2013 | `public ThermalAsset ( string name , ThermalMaterialType materialType )` |
-| Method | Copy | 2013 | `public ThermalAsset Copy ()` |
+| Constructor | ThermalAsset | — | `public ThermalAsset ( string name , ThermalMaterialType materialType )` |
+| Method | Copy | — | `public ThermalAsset Copy ()` |
 | Method | Dispose | — | `public void Dispose ()` |
 | Method | Equals | — | `` |
-| Method | EqualsThermalOnly | 2013 | `public bool EqualsThermalOnly ( ThermalAsset other )` |
-| Property | Behavior | 2013 | `public StructuralBehavior Behavior { get ; set ; }` |
-| Property | Compressibility | 2013 | `public double Compressibility { get ; set ; }` |
-| Property | Density | 2013 | `public double Density { get ; set ; }` |
-| Property | ElectricalResistivity | 2013 | `public double ElectricalResistivity { get ; set ; }` |
-| Property | Emissivity | 2013 | `public double Emissivity { get ; set ; }` |
-| Property | GasViscosity | 2013 | `public double GasViscosity { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | LiquidViscosity | 2013 | `public double LiquidViscosity { get ; set ; }` |
-| Property | Name | 2013 | `public string Name { get ; set ; }` |
-| Property | Permeability | 2013 | `public double Permeability { get ; set ; }` |
-| Property | Porosity | 2013 | `public double Porosity { get ; set ; }` |
-| Property | Reflectivity | 2013 | `public double Reflectivity { get ; set ; }` |
-| Property | SpecificHeat | 2014 | `public double SpecificHeat { get ; set ; }` |
-| Property | SpecificHeatOfVaporization | 2013 | `public double SpecificHeatOfVaporization { get ; set ; }` |
-| Property | ThermalConductivity | 2013 | `public double ThermalConductivity { get ; set ; }` |
-| Property | ThermalMaterialType | 2013 | `public ThermalMaterialType ThermalMaterialType { get ; }` |
-| Property | TransmitsLight | 2013 | `public bool TransmitsLight { get ; set ; }` |
-| Property | VaporPressure | 2013 | `public double VaporPressure { get ; set ; }` |
+| Method | Equals(ThermalAsset) | — | `public bool Equals ( ThermalAsset other )` |
+| Method | EqualsThermalOnly | — | `public bool EqualsThermalOnly ( ThermalAsset other )` |
+| Property | Behavior | — | `public StructuralBehavior Behavior { get ; set ; }` |
+| Property | Compressibility | — | `public double Compressibility { get ; set ; }` |
+| Property | Density | — | `public double Density { get ; set ; }` |
+| Property | ElectricalResistivity | — | `public double ElectricalResistivity { get ; set ; }` |
+| Property | Emissivity | — | `public double Emissivity { get ; set ; }` |
+| Property | GasViscosity | — | `public double GasViscosity { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | LiquidViscosity | — | `public double LiquidViscosity { get ; set ; }` |
+| Property | Name | — | `public string Name { get ; set ; }` |
+| Property | Permeability | — | `public double Permeability { get ; set ; }` |
+| Property | Porosity | — | `public double Porosity { get ; set ; }` |
+| Property | Reflectivity | — | `public double Reflectivity { get ; set ; }` |
+| Property | SpecificHeat | — | `public double SpecificHeat { get ; set ; }` |
+| Property | SpecificHeatOfVaporization | — | `public double SpecificHeatOfVaporization { get ; set ; }` |
+| Property | ThermalConductivity | — | `public double ThermalConductivity { get ; set ; }` |
+| Property | ThermalMaterialType | — | `public ThermalMaterialType ThermalMaterialType { get ; }` |
+| Property | TransmitsLight | — | `public bool TransmitsLight { get ; set ; }` |
+| Property | VaporPressure | — | `public double VaporPressure { get ; set ; }` |

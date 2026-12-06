@@ -1,17 +1,18 @@
 ---
 type: ElementIntersectsSolidFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # ElementIntersectsSolidFilter
 
-`Autodesk.Revit.DB.ElementIntersectsSolidFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementIntersectsSolidFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ElementIntersectsSolidFilter | — | `` |
-| Method | GetSolid | 2012 | `public Solid GetSolid ()` |
-| Method | PassesFilter | — | `` |
+| Constructor | ElementIntersectsSolidFilter(Solid) | — | `public ElementIntersectsSolidFilter ( Solid solid )` |
+| Constructor | ElementIntersectsSolidFilter(Solid, Boolean) | — | `public ElementIntersectsSolidFilter ( Solid solid , bool inverted )` |
+| Method | GetSolid | — | `public Solid GetSolid ()` |

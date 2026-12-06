@@ -1,21 +1,20 @@
 ---
 type: ContinuousRail
 namespace: Autodesk.Revit.DB.Architecture
-version: 2024
-members: 7
+version: 2026
+members: 6
 tags: [revit-api, class]
 ---
 
 # ContinuousRail
 
-`Autodesk.Revit.DB.Architecture.ContinuousRail` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.Architecture.ContinuousRail` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetEndExtensionPath | 2013 | `public IList < Curve > GetEndExtensionPath ()` |
-| Method | GetPath | 2013 | `public IList < Curve > GetPath ()` |
-| Method | GetStartExtensionPath | 2013 | `public IList < Curve > GetStartExtensionPath ()` |
-| Method | GetSupports | 2013 | `public IList < ElementId > GetSupports ()` |
-| Property | HostRailingId | 2013 | `public ElementId HostRailingId { get ; }` |
-| Property | Length | 2013 | `public double Length { get ; }` |
-| Property | Parameter | — | `` |
+| Method | GetEndExtensionPath | — | `public IList < Curve > GetEndExtensionPath ()` |
+| Method | GetPath | — | `public IList < Curve > GetPath ()` |
+| Method | GetStartExtensionPath | — | `public IList < Curve > GetStartExtensionPath ()` |
+| Method | GetSupports | — | `public IList < ElementId > GetSupports ()` |
+| Property | HostRailingId | — | `public ElementId HostRailingId { get ; }` |
+| Property | Length | — | `public double Length { get ; }` |

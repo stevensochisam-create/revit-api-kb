@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.DesignOptionFailures
 namespace: 
-version: 2024
+version: 2026
 members: 43
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.DesignOptionFailures
 
-`.BuiltInFailures.DesignOptionFailures` · Revit 2024 · 43 members
+`.BuiltInFailures.DesignOptionFailures` · Revit 2026 · 43 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.RoomFailures
 namespace: 
-version: 2024
-members: 47
+version: 2026
+members: 48
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.RoomFailures
 
-`.BuiltInFailures.RoomFailures` · Revit 2024 · 47 members
+`.BuiltInFailures.RoomFailures` · Revit 2026 · 48 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ tags: [revit-api, class]
 | Property | InvalidReflectivityPercentage | — | `public static FailureDefinitionId InvalidReflectivityPercentage { get ; }` |
 | Property | InvisibleRoomBoundElemement | — | `public static FailureDefinitionId InvisibleRoomBoundElemement { get ; }` |
 | Property | LoadareaRecovered | — | `public static FailureDefinitionId LoadareaRecovered { get ; }` |
+| Property | NoReferenceRecenteredWarning | — | `public static FailureDefinitionId NoReferenceRecenteredWarning { get ; }` |
 | Property | OptionConflictBoundariesVaryMainAddToOptionSet | — | `public static FailureDefinitionId OptionConflictBoundariesVaryMainAddToOptionSet { get ; }` |
 | Property | OptionConflictBoundariesVaryMainSeparate | — | `public static FailureDefinitionId OptionConflictBoundariesVaryMainSeparate { get ; }` |
 | Property | OptionConflictBoundariesVaryOptionSeparate | — | `public static FailureDefinitionId OptionConflictBoundariesVaryOptionSeparate { get ; }` |

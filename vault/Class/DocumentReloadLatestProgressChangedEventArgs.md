@@ -1,17 +1,17 @@
 ---
 type: DocumentReloadLatestProgressChangedEventArgs
 namespace: Autodesk.Revit.DB.Events
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # DocumentReloadLatestProgressChangedEventArgs
 
-`Autodesk.Revit.DB.Events.DocumentReloadLatestProgressChangedEventArgs` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Events.DocumentReloadLatestProgressChangedEventArgs` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | IsMerging | 2017 Subscription Update | `public bool IsMerging { get ; }` |
-| Property | ReloadLatestFinished | 2017 Subscription Update | `public bool ReloadLatestFinished { get ; }` |
-| Property | RetryTimes | 2017 Subscription Update | `public int RetryTimes { get ; }` |
+| Property | IsMerging | — | `public bool IsMerging { get ; }` |
+| Property | ReloadLatestFinished | — | `public bool ReloadLatestFinished { get ; }` |
+| Property | RetryTimes | — | `public int RetryTimes { get ; }` |

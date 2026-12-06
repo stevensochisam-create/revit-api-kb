@@ -1,16 +1,15 @@
 ---
 type: AssemblyCodeTable
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 2
+version: 2026
+members: 1
 tags: [revit-api, class]
 ---
 
 # AssemblyCodeTable
 
-`Autodesk.Revit.DB.AssemblyCodeTable` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.AssemblyCodeTable` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetAssemblyCodeTable | 2015 | `public static AssemblyCodeTable GetAssemblyCodeTable ( Document doc )` |
-| Property | Parameter | — | `` |
+| Method | GetAssemblyCodeTable | — | `public static AssemblyCodeTable GetAssemblyCodeTable ( Document doc )` |

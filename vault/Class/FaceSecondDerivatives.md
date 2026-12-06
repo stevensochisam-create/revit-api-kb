@@ -1,19 +1,19 @@
 ---
 type: FaceSecondDerivatives
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # FaceSecondDerivatives
 
-`Autodesk.Revit.DB.FaceSecondDerivatives` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.FaceSecondDerivatives` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | MixedDerivative | 2016 | `public XYZ MixedDerivative { get ; }` |
-| Property | UUDerivative | 2016 | `public XYZ UUDerivative { get ; }` |
-| Property | VVDerivative | 2016 | `public XYZ VVDerivative { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | MixedDerivative | — | `public XYZ MixedDerivative { get ; }` |
+| Property | UUDerivative | — | `public XYZ UUDerivative { get ; }` |
+| Property | VVDerivative | — | `public XYZ VVDerivative { get ; }` |

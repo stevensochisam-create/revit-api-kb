@@ -1,16 +1,15 @@
 ---
 type: SpatialElementCalculationPoint
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 2
+version: 2026
+members: 1
 tags: [revit-api, class]
 ---
 
 # SpatialElementCalculationPoint
 
-`Autodesk.Revit.DB.SpatialElementCalculationPoint` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.SpatialElementCalculationPoint` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | Parameter | — | `` |
-| Property | Position | 2013 | `public XYZ Position { get ; set ; }` |
+| Property | Position | — | `public XYZ Position { get ; set ; }` |

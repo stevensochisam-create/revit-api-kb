@@ -1,20 +1,20 @@
 ---
 type: AlignmentStationLabelOptions
 namespace: Autodesk.Revit.DB.Infrastructure
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # AlignmentStationLabelOptions
 
-`Autodesk.Revit.DB.Infrastructure.AlignmentStationLabelOptions` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.Infrastructure.AlignmentStationLabelOptions` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | AlignmentStationLabelOptions | 2021.1 | `public AlignmentStationLabelOptions ( double station )` |
-| Property | HasLeader | 2021.1 | `public bool HasLeader { get ; set ; }` |
-| Property | LeaderEnd | 2021.1 | `public XYZ LeaderEnd { get ; set ; }` |
-| Property | LeaderShoulder | 2021.1 | `public XYZ LeaderShoulder { get ; set ; }` |
-| Property | Station | 2021.1 | `public double Station { get ; set ; }` |
-| Property | TypeId | 2021.1 | `public ElementId TypeId { get ; set ; }` |
+| Constructor | AlignmentStationLabelOptions | — | `public AlignmentStationLabelOptions ( double station )` |
+| Property | HasLeader | — | `public bool HasLeader { get ; set ; }` |
+| Property | LeaderEnd | — | `public XYZ LeaderEnd { get ; set ; }` |
+| Property | LeaderShoulder | — | `public XYZ LeaderShoulder { get ; set ; }` |
+| Property | Station | — | `public double Station { get ; set ; }` |
+| Property | TypeId | — | `public ElementId TypeId { get ; set ; }` |

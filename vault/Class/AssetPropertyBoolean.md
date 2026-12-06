@@ -1,14 +1,14 @@
 ---
 type: AssetPropertyBoolean
 namespace: Autodesk.Revit.DB.Visual
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # AssetPropertyBoolean
 
-`Autodesk.Revit.DB.Visual.AssetPropertyBoolean` · Revit 2024 · 1 members
+`Autodesk.Revit.DB.Visual.AssetPropertyBoolean` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

@@ -1,14 +1,14 @@
 ---
 type: WireMaterialTypeSetIterator
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # WireMaterialTypeSetIterator
 
-`Autodesk.Revit.DB.Electrical.WireMaterialTypeSetIterator` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.Electrical.WireMaterialTypeSetIterator` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

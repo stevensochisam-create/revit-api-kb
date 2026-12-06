@@ -1,19 +1,20 @@
 ---
 type: XYZ
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 28
+version: 2026
+members: 31
 tags: [revit-api, class]
 ---
 
 # XYZ
 
-`Autodesk.Revit.DB.XYZ` · Revit 2024 · 28 members
+`Autodesk.Revit.DB.XYZ` · Revit 2026 · 31 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | XYZ | — | `` |
 | Constructor | XYZ | — | `public XYZ ()` |
+| Constructor | XYZ(Double, Double, Double) | — | `public XYZ ( double x , double y , double z )` |
 | Method | Add | — | `public XYZ Add ( XYZ source )` |
 | Method | AngleOnPlaneTo | — | `public double AngleOnPlaneTo ( XYZ right , XYZ normal )` |
 | Method | AngleTo | — | `public double AngleTo ( XYZ source )` |
@@ -23,6 +24,8 @@ tags: [revit-api, class]
 | Method | DotProduct | — | `public double DotProduct ( XYZ source )` |
 | Method | GetLength | — | `public double GetLength ()` |
 | Method | IsAlmostEqualTo | — | `` |
+| Method | IsAlmostEqualTo(XYZ) | — | `public bool IsAlmostEqualTo ( XYZ source )` |
+| Method | IsAlmostEqualTo(XYZ, Double) | — | `public bool IsAlmostEqualTo ( XYZ source , double tolerance )` |
 | Method | IsUnitLength | — | `public bool IsUnitLength ()` |
 | Method | IsWithinLengthLimits | — | `public static bool IsWithinLengthLimits ( XYZ point )` |
 | Method | IsZeroLength | — | `public bool IsZeroLength ()` |

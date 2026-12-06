@@ -1,22 +1,24 @@
 ---
 type: AnalysisDisplayColorEntry
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 8
+version: 2026
+members: 10
 tags: [revit-api, class]
 ---
 
 # AnalysisDisplayColorEntry
 
-`Autodesk.Revit.DB.Analysis.AnalysisDisplayColorEntry` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.Analysis.AnalysisDisplayColorEntry` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | AnalysisDisplayColorEntry | — | `` |
-| Constructor | AnalysisDisplayColorEntry | 2011 | `public AnalysisDisplayColorEntry ()` |
+| Constructor | AnalysisDisplayColorEntry | — | `public AnalysisDisplayColorEntry ()` |
+| Constructor | AnalysisDisplayColorEntry(Color) | — | `public AnalysisDisplayColorEntry ( Color color )` |
+| Constructor | AnalysisDisplayColorEntry(Color, Double) | — | `public AnalysisDisplayColorEntry ( Color color , double value )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | HasValue | 2011 | `public bool HasValue ()` |
-| Method | IsEqual | 2011 | `public bool IsEqual ( AnalysisDisplayColorEntry other )` |
-| Property | Color | 2011 | `public Color Color { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Value | 2011 | `public double Value { get ; }` |
+| Method | HasValue | — | `public bool HasValue ()` |
+| Method | IsEqual | — | `public bool IsEqual ( AnalysisDisplayColorEntry other )` |
+| Property | Color | — | `public Color Color { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Value | — | `public double Value { get ; }` |

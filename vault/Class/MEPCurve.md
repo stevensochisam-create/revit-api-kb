@@ -1,14 +1,14 @@
 ---
 type: MEPCurve
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 8
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # MEPCurve
 
-`Autodesk.Revit.DB.MEPCurve` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.MEPCurve` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -17,6 +17,5 @@ tags: [revit-api, class]
 | Property | Height | — | `public double Height { get ; }` |
 | Property | LevelOffset | — | `public double LevelOffset { get ; set ; }` |
 | Property | MEPSystem | — | `public MEPSystem MEPSystem { get ; }` |
-| Property | Parameter | — | `` |
 | Property | ReferenceLevel | — | `public Level ReferenceLevel { get ; set ; }` |
 | Property | Width | — | `public double Width { get ; }` |

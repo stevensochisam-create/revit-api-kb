@@ -1,20 +1,20 @@
 ---
 type: WorksharingTooltipInfo
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # WorksharingTooltipInfo
 
-`Autodesk.Revit.DB.WorksharingTooltipInfo` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.WorksharingTooltipInfo` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetRequesters | 2012 | `public IList < string > GetRequesters ()` |
-| Property | Creator | 2012 | `public string Creator { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | LastChangedBy | 2012 | `public string LastChangedBy { get ; }` |
-| Property | Owner | 2012 | `public string Owner { get ; }` |
+| Method | GetRequesters | — | `public IList < string > GetRequesters ()` |
+| Property | Creator | — | `public string Creator { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | LastChangedBy | — | `public string LastChangedBy { get ; }` |
+| Property | Owner | — | `public string Owner { get ; }` |

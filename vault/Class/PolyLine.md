@@ -1,14 +1,14 @@
 ---
 type: PolyLine
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 8
 tags: [revit-api, class]
 ---
 
 # PolyLine
 
-`Autodesk.Revit.DB.PolyLine` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.PolyLine` · Revit 2026 · 8 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

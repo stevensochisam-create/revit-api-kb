@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.DividedSurfaceFailures
 namespace: 
-version: 2024
+version: 2026
 members: 32
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.DividedSurfaceFailures
 
-`.BuiltInFailures.DividedSurfaceFailures` · Revit 2024 · 32 members
+`.BuiltInFailures.DividedSurfaceFailures` · Revit 2026 · 32 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

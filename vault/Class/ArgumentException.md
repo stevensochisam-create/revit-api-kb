@@ -1,14 +1,14 @@
 ---
 type: ArgumentException
 namespace: Autodesk.Revit.Exceptions
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # ArgumentException
 
-`Autodesk.Revit.Exceptions.ArgumentException` · Revit 2024 · 3 members
+`Autodesk.Revit.Exceptions.ArgumentException` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

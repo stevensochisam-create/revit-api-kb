@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.RebarSystemFailures
 namespace: 
-version: 2024
-members: 30
+version: 2026
+members: 31
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.RebarSystemFailures
 
-`.BuiltInFailures.RebarSystemFailures` · Revit 2024 · 30 members
+`.BuiltInFailures.RebarSystemFailures` · Revit 2026 · 31 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -35,6 +35,7 @@ tags: [revit-api, class]
 | Property | HostFlagAreaOn | — | `public static FailureDefinitionId HostFlagAreaOn { get ; }` |
 | Property | HostFlagPathOff | — | `public static FailureDefinitionId HostFlagPathOff { get ; }` |
 | Property | HostFlagPathOn | — | `public static FailureDefinitionId HostFlagPathOn { get ; }` |
+| Property | InvalidLapSpliceInAreaReinforcement | — | `public static FailureDefinitionId InvalidLapSpliceInAreaReinforcement { get ; }` |
 | Property | LessThanTwoBars | — | `public static FailureDefinitionId LessThanTwoBars { get ; }` |
 | Property | PathReinforcementWrongHost | — | `public static FailureDefinitionId PathReinforcementWrongHost { get ; }` |
 | Property | RebarSystemOffset | — | `public static FailureDefinitionId RebarSystemOffset { get ; }` |

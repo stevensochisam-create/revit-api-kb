@@ -1,17 +1,20 @@
 ---
 type: ElementParameterFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 6
 tags: [revit-api, class]
 ---
 
 # ElementParameterFilter
 
-`Autodesk.Revit.DB.ElementParameterFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementParameterFilter` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ElementParameterFilter | — | `` |
-| Method | GetRules | 2011 | `public IList < FilterRule > GetRules ()` |
-| Method | PassesFilter | — | `` |
+| Constructor | ElementParameterFilter(FilterRule) | — | `public ElementParameterFilter ( FilterRule filterRule )` |
+| Constructor | ElementParameterFilter(FilterRule, Boolean) | — | `public ElementParameterFilter ( FilterRule filterRule , bool inverted )` |
+| Constructor | ElementParameterFilter(IList<FilterRule>) | — | `public ElementParameterFilter ( IList < FilterRule > filterRules )` |
+| Constructor | ElementParameterFilter(IList<FilterRule>, Boolean) | — | `public ElementParameterFilter ( IList < FilterRule > filterRules , bool inverted )` |
+| Method | GetRules | — | `public IList < FilterRule > GetRules ()` |

@@ -1,16 +1,18 @@
 ---
 type: PresetInitialColor
 namespace: Autodesk.Revit.DB.Lighting
-version: 2024
-members: 2
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # PresetInitialColor
 
-`Autodesk.Revit.DB.Lighting.PresetInitialColor` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.Lighting.PresetInitialColor` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | PresetInitialColor | — | `` |
-| Property | Preset | 2013 | `public ColorPreset Preset { get ; set ; }` |
+| Constructor | PresetInitialColor(ColorPreset) | — | `public PresetInitialColor ( ColorPreset presetIn )` |
+| Constructor | PresetInitialColor(PresetInitialColor) | — | `public PresetInitialColor ( PresetInitialColor other )` |
+| Property | Preset | — | `public ColorPreset Preset { get ; set ; }` |

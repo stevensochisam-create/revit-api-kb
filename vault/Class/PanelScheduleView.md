@@ -1,21 +1,23 @@
 ---
 type: PanelScheduleView
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
+version: 2026
 members: 45
 tags: [revit-api, class]
 ---
 
 # PanelScheduleView
 
-`Autodesk.Revit.DB.Electrical.PanelScheduleView` · Revit 2024 · 45 members
+`Autodesk.Revit.DB.Electrical.PanelScheduleView` · Revit 2026 · 45 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | AddSpace | 2018 | `public void AddSpace ( int nRow , int nCol )` |
-| Method | AddSpare | 2018 | `public void AddSpare ( int nRow , int nCol )` |
+| Method | AddSpace | — | `public void AddSpace ( int nRow , int nCol )` |
+| Method | AddSpare | — | `public void AddSpare ( int nRow , int nCol )` |
 | Method | CanMoveSlotTo | — | `public bool CanMoveSlotTo ( int nMovingRow , int nMovingCol , int nToRow , int nToCol )` |
 | Method | CreateInstanceView | — | `` |
+| Method | CreateInstanceView(Document, ElementId) | — | `public static PanelScheduleView CreateInstanceView ( Document ADoc , ElementId panelId )` |
+| Method | CreateInstanceView(Document, ElementId, ElementId) | — | `public static PanelScheduleView CreateInstanceView ( Document ADoc , ElementId templateId , ElementId panelId )` |
 | Method | GenerateInstanceFromTemplate | — | `public void GenerateInstanceFromTemplate ( ElementId templateId )` |
 | Method | GetApparentPhaseValue | — | `public double GetApparentPhaseValue ( ElementId circuitId , ElementId apparentLoadParam )` |
 | Method | GetCellsBySlotNumber | — | `public void GetCellsBySlotNumber ( int nSlotNumber , out IList < int > RowArr , out IList < int > ColArr )` |
@@ -34,8 +36,8 @@ tags: [revit-api, class]
 | Method | GetParamValue | — | `public string GetParamValue ( SectionType sectionType , int nRow , int nCol )` |
 | Method | GetSectionData | — | `public TableSectionData GetSectionData ( SectionType sectionType )` |
 | Method | GetSlotNumberByCell | — | `public int GetSlotNumberByCell ( int nRow , int nCol )` |
-| Method | GetSpareCurrentValue | 2013 | `public double GetSpareCurrentValue ( int row , int column , ElementId idCurrentParameter )` |
-| Method | GetSpareLoadValue | 2013 | `public double GetSpareLoadValue ( int row , int column , ElementId idLoadParameter )` |
+| Method | GetSpareCurrentValue | — | `public double GetSpareCurrentValue ( int row , int column , ElementId idCurrentParameter )` |
+| Method | GetSpareLoadValue | — | `public double GetSpareLoadValue ( int row , int column , ElementId idLoadParameter )` |
 | Method | GetTableData | — | `public PanelScheduleData GetTableData ()` |
 | Method | GetTemplate | — | `public ElementId GetTemplate ()` |
 | Method | IsCellInPhaseLoads | — | `public bool IsCellInPhaseLoads ( int nRow , int nCol )` |
@@ -47,13 +49,11 @@ tags: [revit-api, class]
 | Method | IsSpace | — | `public bool IsSpace ( int nRow , int nCol )` |
 | Method | IsSpare | — | `public bool IsSpare ( int nRow , int nCol )` |
 | Method | MoveSlotTo | — | `public void MoveSlotTo ( int nMovingRow , int nMovingCol , int nToRow , int nToCol )` |
-| Method | Print | — | `` |
-| Method | RemoveSpace | 2018 | `public void RemoveSpace ( int nRow , int nCol )` |
-| Method | RemoveSpare | 2018 | `public void RemoveSpare ( int nRow , int nCol )` |
-| Method | RenumberIndexes | 2021 | `public void RenumberIndexes ()` |
-| Method | SetLockSlot | 2023 | `public void SetLockSlot ( int nRow , int nCol , bool bLock )` |
+| Method | RemoveSpace | — | `public void RemoveSpace ( int nRow , int nCol )` |
+| Method | RemoveSpare | — | `public void RemoveSpare ( int nRow , int nCol )` |
+| Method | RenumberIndexes | — | `public void RenumberIndexes ()` |
+| Method | SetLockSlot | — | `public void SetLockSlot ( int nRow , int nCol , bool bLock )` |
 | Method | SetParamValue | — | `public bool SetParamValue ( SectionType sectionType , int nRow , int nCol , string sValue )` |
-| Method | SetSpareCurrentValue | 2013 | `public void SetSpareCurrentValue ( int row , int column , ElementId idCurrentParameter , double value )` |
-| Method | SetSpareLoadValue | 2013 | `public void SetSpareLoadValue ( int row , int column , ElementId idLoadParameter , double value )` |
-| Method | SwitchPhases | 2021 | `public void SwitchPhases ( int nRow , int nCol )` |
-| Property | Parameter | — | `` |
+| Method | SetSpareCurrentValue | — | `public void SetSpareCurrentValue ( int row , int column , ElementId idCurrentParameter , double value )` |
+| Method | SetSpareLoadValue | — | `public void SetSpareLoadValue ( int row , int column , ElementId idLoadParameter , double value )` |
+| Method | SwitchPhases | — | `public void SwitchPhases ( int nRow , int nCol )` |

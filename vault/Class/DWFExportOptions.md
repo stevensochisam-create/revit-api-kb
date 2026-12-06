@@ -1,22 +1,22 @@
 ---
 type: DWFExportOptions
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 12
 tags: [revit-api, class]
 ---
 
 # DWFExportOptions
 
-`Autodesk.Revit.DB.DWFExportOptions` · Revit 2024 · 12 members
+`Autodesk.Revit.DB.DWFExportOptions` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | DWFExportOptions | — | `public DWFExportOptions ()` |
-| Property | CropBoxVisible | 2015 | `public bool CropBoxVisible { get ; set ; }` |
+| Property | CropBoxVisible | — | `public bool CropBoxVisible { get ; set ; }` |
 | Property | ExportObjectData | — | `public bool ExportObjectData { get ; set ; }` |
-| Property | ExportOnlyViewId | 2019 | `public ElementId ExportOnlyViewId { get ; set ; }` |
-| Property | ExportTexture | 2015 Subscription Update | `public bool ExportTexture { get ; set ; }` |
+| Property | ExportOnlyViewId | — | `public ElementId ExportOnlyViewId { get ; set ; }` |
+| Property | ExportTexture | — | `public bool ExportTexture { get ; set ; }` |
 | Property | ExportingAreas | — | `public bool ExportingAreas { get ; set ; }` |
 | Property | ImageFormat | — | `public DWFImageFormat ImageFormat { get ; set ; }` |
 | Property | ImageQuality | — | `public DWFImageQuality ImageQuality { get ; set ; }` |

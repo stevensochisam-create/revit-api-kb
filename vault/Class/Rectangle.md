@@ -1,23 +1,25 @@
 ---
 type: Rectangle
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 9
+version: 2026
+members: 11
 tags: [revit-api, class]
 ---
 
 # Rectangle
 
-`Autodesk.Revit.DB.Rectangle` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.Rectangle` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | Rectangle | — | `` |
-| Constructor | Rectangle | 2014 | `public Rectangle ()` |
+| Constructor | Rectangle | — | `public Rectangle ()` |
+| Constructor | Rectangle(Int32, Int32, Int32, Int32) | — | `public Rectangle ( int left , int top , int right , int bottom )` |
+| Constructor | Rectangle(Rectangle) | — | `public Rectangle ( Rectangle other )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | IsNormalized | 2014 | `public bool IsNormalized ()` |
-| Property | Bottom | 2014 | `public int Bottom { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Left | 2014 | `public int Left { get ; set ; }` |
-| Property | Right | 2014 | `public int Right { get ; set ; }` |
-| Property | Top | 2014 | `public int Top { get ; set ; }` |
+| Method | IsNormalized | — | `public bool IsNormalized ()` |
+| Property | Bottom | — | `public int Bottom { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Left | — | `public int Left { get ; set ; }` |
+| Property | Right | — | `public int Right { get ; set ; }` |
+| Property | Top | — | `public int Top { get ; set ; }` |

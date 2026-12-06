@@ -1,20 +1,21 @@
 ---
 type: LayerModifier
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 6
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # LayerModifier
 
-`Autodesk.Revit.DB.LayerModifier` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.LayerModifier` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | LayerModifier | — | `` |
-| Constructor | LayerModifier | 2014 | `public LayerModifier ()` |
+| Constructor | LayerModifier | — | `public LayerModifier ()` |
+| Constructor | LayerModifier(ModifierType, String) | — | `public LayerModifier ( ModifierType modifierType , string separator )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | ModifierType | 2014 | `public ModifierType ModifierType { get ; set ; }` |
-| Property | Separator | 2014 | `public string Separator { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | ModifierType | — | `public ModifierType ModifierType { get ; set ; }` |
+| Property | Separator | — | `public string Separator { get ; set ; }` |

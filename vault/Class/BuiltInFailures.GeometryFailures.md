@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.GeometryFailures
 namespace: 
-version: 2024
+version: 2026
 members: 18
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.GeometryFailures
 
-`.BuiltInFailures.GeometryFailures` · Revit 2024 · 18 members
+`.BuiltInFailures.GeometryFailures` · Revit 2026 · 18 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

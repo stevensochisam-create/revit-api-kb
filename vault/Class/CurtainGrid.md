@@ -1,14 +1,14 @@
 ---
 type: CurtainGrid
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 20
 tags: [revit-api, class]
 ---
 
 # CurtainGrid
 
-`Autodesk.Revit.DB.CurtainGrid` · Revit 2024 · 20 members
+`Autodesk.Revit.DB.CurtainGrid` · Revit 2026 · 20 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

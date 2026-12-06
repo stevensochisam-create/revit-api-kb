@@ -1,40 +1,39 @@
 ---
 type: Family
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 26
+version: 2026
+members: 25
 tags: [revit-api, class]
 ---
 
 # Family
 
-`Autodesk.Revit.DB.Family` · Revit 2024 · 26 members
+`Autodesk.Revit.DB.Family` · Revit 2026 · 25 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | CanHaveStructuralSection | 2016 | `public bool CanHaveStructuralSection ()` |
-| Method | CanLoadFamilies | 2020.1 | `public static bool CanLoadFamilies ( Document document )` |
-| Method | ExtractPartAtom | 2011 | `public void ExtractPartAtom ( string xmlFilePath )` |
-| Method | GetFamilySymbolIds | 2015 | `public ISet < ElementId > GetFamilySymbolIds ()` |
-| Method | GetFamilyTypeParameterValues | 2016 | `public ISet < ElementId > GetFamilyTypeParameterValues ( ElementId parameterId )` |
-| Method | HasLargeSketches | 2017 | `public bool HasLargeSketches ()` |
-| Method | IsAppropriateCategoryId | 2015 | `public bool IsAppropriateCategoryId ( ElementId categoryId )` |
+| Method | CanHaveStructuralSection | — | `public bool CanHaveStructuralSection ()` |
+| Method | CanLoadFamilies | — | `public static bool CanLoadFamilies ( Document document )` |
+| Method | ExtractPartAtom | — | `public void ExtractPartAtom ( string xmlFilePath )` |
+| Method | GetFamilySymbolIds | — | `public ISet < ElementId > GetFamilySymbolIds ()` |
+| Method | GetFamilyTypeParameterValues | — | `public ISet < ElementId > GetFamilyTypeParameterValues ( ElementId parameterId )` |
+| Method | HasLargeSketches | — | `public bool HasLargeSketches ()` |
+| Method | IsAppropriateCategoryId | — | `public bool IsAppropriateCategoryId ( ElementId categoryId )` |
 | Property | CurtainPanelHorizontalSpacing | — | `public double CurtainPanelHorizontalSpacing { get ; set ; }` |
 | Property | CurtainPanelTilePattern | — | `public TilePatternsBuiltIn CurtainPanelTilePattern { get ; }` |
 | Property | CurtainPanelVerticalSpacing | — | `public double CurtainPanelVerticalSpacing { get ; set ; }` |
 | Property | FamilyCategory | — | `public Category FamilyCategory { get ; set ; }` |
-| Property | FamilyCategoryId | 2015 | `public ElementId FamilyCategoryId { get ; set ; }` |
-| Property | FamilyPlacementType | 2013 | `public FamilyPlacementType FamilyPlacementType { get ; }` |
+| Property | FamilyCategoryId | — | `public ElementId FamilyCategoryId { get ; set ; }` |
+| Property | FamilyPlacementType | — | `public FamilyPlacementType FamilyPlacementType { get ; }` |
 | Property | IsConceptualMassFamily | — | `public bool IsConceptualMassFamily { get ; }` |
 | Property | IsCurtainPanelFamily | — | `public bool IsCurtainPanelFamily { get ; }` |
 | Property | IsEditable | — | `public bool IsEditable { get ; }` |
 | Property | IsInPlace | — | `public bool IsInPlace { get ; }` |
-| Property | IsOwnerFamily | 2015 | `public bool IsOwnerFamily { get ; }` |
-| Property | IsParametric | 2017 | `public bool IsParametric { get ; }` |
-| Property | IsUserCreated | 2015 | `public bool IsUserCreated { get ; }` |
-| Property | Parameter | — | `` |
-| Property | ShowSpatialElementCalculationPoint | 2013 | `public bool ShowSpatialElementCalculationPoint { get ; set ; }` |
-| Property | StructuralCodeName | 2016 | `public string StructuralCodeName { get ; set ; }` |
-| Property | StructuralFamilyNameKey | 2016 | `public string StructuralFamilyNameKey { get ; set ; }` |
+| Property | IsOwnerFamily | — | `public bool IsOwnerFamily { get ; }` |
+| Property | IsParametric | — | `public bool IsParametric { get ; }` |
+| Property | IsUserCreated | — | `public bool IsUserCreated { get ; }` |
+| Property | ShowSpatialElementCalculationPoint | — | `public bool ShowSpatialElementCalculationPoint { get ; set ; }` |
+| Property | StructuralCodeName | — | `public string StructuralCodeName { get ; set ; }` |
+| Property | StructuralFamilyNameKey | — | `public string StructuralFamilyNameKey { get ; set ; }` |
 | Property | StructuralMaterialType | — | `public StructuralMaterialType StructuralMaterialType { get ; }` |
-| Property | StructuralSectionShape | 2015 | `public StructuralSectionShape StructuralSectionShape { get ; set ; }` |
+| Property | StructuralSectionShape | — | `public StructuralSectionShape StructuralSectionShape { get ; set ; }` |

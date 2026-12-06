@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.CurveFailures
 namespace: 
-version: 2024
+version: 2026
 members: 11
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.CurveFailures
 
-`.BuiltInFailures.CurveFailures` · Revit 2024 · 11 members
+`.BuiltInFailures.CurveFailures` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

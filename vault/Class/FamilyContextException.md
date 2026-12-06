@@ -1,14 +1,14 @@
 ---
 type: FamilyContextException
 namespace: Autodesk.Revit.Exceptions
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # FamilyContextException
 
-`Autodesk.Revit.Exceptions.FamilyContextException` · Revit 2024 · 1 members
+`Autodesk.Revit.Exceptions.FamilyContextException` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

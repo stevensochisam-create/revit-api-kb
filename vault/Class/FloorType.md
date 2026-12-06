@@ -1,18 +1,17 @@
 ---
 type: FloorType
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 4
+version: 2026
+members: 3
 tags: [revit-api, class]
 ---
 
 # FloorType
 
-`Autodesk.Revit.DB.FloorType` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.FloorType` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Property | IsFoundationSlab | — | `public bool IsFoundationSlab { get ; }` |
-| Property | Parameter | — | `` |
-| Property | StructuralMaterialId | 2014 | `public ElementId StructuralMaterialId { get ; set ; }` |
-| Property | ThermalProperties | 2013 | `public ThermalProperties ThermalProperties { get ; }` |
+| Property | StructuralMaterialId | — | `public ElementId StructuralMaterialId { get ; set ; }` |
+| Property | ThermalProperties | — | `public ThermalProperties ThermalProperties { get ; }` |

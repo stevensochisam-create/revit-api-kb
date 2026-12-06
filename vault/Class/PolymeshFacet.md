@@ -1,18 +1,18 @@
 ---
 type: PolymeshFacet
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # PolymeshFacet
 
-`Autodesk.Revit.DB.PolymeshFacet` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.PolymeshFacet` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | PolymeshFacet | 2019.2 | `public PolymeshFacet ( int v1 , int v2 , int v3 )` |
+| Constructor | PolymeshFacet | — | `public PolymeshFacet ( int v1 , int v2 , int v3 )` |
 | Method | GetVertices | — | `public IList < int > GetVertices ()` |
 | Method | ToString | — | `public override string ToString ()` |
 | Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

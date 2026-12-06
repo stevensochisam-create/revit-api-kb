@@ -1,17 +1,19 @@
 ---
 type: BasicLossFactor
 namespace: Autodesk.Revit.DB.Lighting
-version: 2024
-members: 3
+version: 2026
+members: 5
 tags: [revit-api, class]
 ---
 
 # BasicLossFactor
 
-`Autodesk.Revit.DB.Lighting.BasicLossFactor` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Lighting.BasicLossFactor` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | BasicLossFactor | — | `` |
-| Constructor | BasicLossFactor | 2013 | `public BasicLossFactor ()` |
-| Property | LossFactor | 2013 | `public double LossFactor { get ; set ; }` |
+| Constructor | BasicLossFactor | — | `public BasicLossFactor ()` |
+| Constructor | BasicLossFactor(BasicLossFactor) | — | `public BasicLossFactor ( BasicLossFactor other )` |
+| Constructor | BasicLossFactor(Double) | — | `public BasicLossFactor ( double lossFactorIn )` |
+| Property | LossFactor | — | `public double LossFactor { get ; set ; }` |

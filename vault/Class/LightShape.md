@@ -1,17 +1,17 @@
 ---
 type: LightShape
 namespace: Autodesk.Revit.DB.Lighting
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # LightShape
 
-`Autodesk.Revit.DB.Lighting.LightShape` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Lighting.LightShape` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Clone | 2013 | `public LightShape Clone ()` |
+| Method | Clone | — | `public LightShape Clone ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

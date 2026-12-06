@@ -1,16 +1,16 @@
 ---
 type: DockableFrameVisibilityChangedEventArgs
 namespace: Autodesk.Revit.UI.Events
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # DockableFrameVisibilityChangedEventArgs
 
-`Autodesk.Revit.UI.Events.DockableFrameVisibilityChangedEventArgs` · Revit 2024 · 2 members
+`Autodesk.Revit.UI.Events.DockableFrameVisibilityChangedEventArgs` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | DockableFrameShown | 2015 | `public bool DockableFrameShown { get ; }` |
-| Property | PaneId | 2015 | `public DockablePaneId PaneId { get ; }` |
+| Property | DockableFrameShown | — | `public bool DockableFrameShown { get ; }` |
+| Property | PaneId | — | `public DockablePaneId PaneId { get ; }` |

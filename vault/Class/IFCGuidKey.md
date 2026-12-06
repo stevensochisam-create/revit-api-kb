@@ -1,20 +1,22 @@
 ---
 type: IFCGuidKey
 namespace: Autodesk.Revit.DB.IFC
-version: 2024
-members: 6
+version: 2026
+members: 8
 tags: [revit-api, class]
 ---
 
 # IFCGuidKey
 
-`Autodesk.Revit.DB.IFC.IFCGuidKey` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.IFC.IFCGuidKey` · Revit 2026 · 8 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | IFCGuidKey | — | `` |
+| Constructor | IFCGuidKey(IFCGuidKey) | — | `public IFCGuidKey ( IFCGuidKey other )` |
+| Constructor | IFCGuidKey(String) | — | `public IFCGuidKey ( string ifcGuid )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | Equals | 2024 | `public override bool Equals ( Object other )` |
-| Method | GetHashCode | 2024 | `public override int GetHashCode ()` |
-| Property | IFCGlobalId | 2024 | `public string IFCGlobalId { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | Equals | — | `public override bool Equals ( Object other )` |
+| Method | GetHashCode | — | `public override int GetHashCode ()` |
+| Property | IFCGlobalId | — | `public string IFCGlobalId { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

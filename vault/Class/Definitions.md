@@ -1,20 +1,20 @@
 ---
 type: Definitions
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 9
 tags: [revit-api, class]
 ---
 
 # Definitions
 
-`Autodesk.Revit.DB.Definitions` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.Definitions` · Revit 2026 · 9 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | Definitions | — | `public Definitions ()` |
 | Method | Contains | — | `public bool Contains ( Definition definition )` |
-| Method | Create | 2015 | `public Definition Create ( ExternalDefinitionCreationOptions option )` |
+| Method | Create | — | `public Definition Create ( ExternalDefinitionCreationOptions option )` |
 | Method | Dispose | — | `public void Dispose ()` |
 | Method | GetBasicIEnumerator | — | `internal virtual IEnumerator GetBasicIEnumerator ()` |
 | Method | GetEnumerator | — | `public virtual IEnumerator < Definition > GetEnumerator ()` |

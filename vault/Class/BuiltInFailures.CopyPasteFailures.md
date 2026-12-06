@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.CopyPasteFailures
 namespace: 
-version: 2024
+version: 2026
 members: 98
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.CopyPasteFailures
 
-`.BuiltInFailures.CopyPasteFailures` · Revit 2024 · 98 members
+`.BuiltInFailures.CopyPasteFailures` · Revit 2026 · 98 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

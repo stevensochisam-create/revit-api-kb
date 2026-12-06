@@ -1,21 +1,23 @@
 ---
 type: EvaluatedParameter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 7
+version: 2026
+members: 9
 tags: [revit-api, class]
 ---
 
 # EvaluatedParameter
 
-`Autodesk.Revit.DB.EvaluatedParameter` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.EvaluatedParameter` · Revit 2026 · 9 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | AsValueString | — | `` |
+| Method | AsValueString(Document) | — | `public string AsValueString ( Document doc )` |
+| Method | AsValueString(Document, FormatOptions) | — | `public string AsValueString ( Document doc , FormatOptions options )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | Definition | 2024 | `public InternalDefinition Definition { get ; }` |
-| Property | HasValue | 2024 | `public bool HasValue { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | StorageType | 2024 | `public StorageType StorageType { get ; }` |
-| Property | Value | 2024 | `public ParameterValue Value { get ; }` |
+| Property | Definition | — | `public InternalDefinition Definition { get ; }` |
+| Property | HasValue | — | `public bool HasValue { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | StorageType | — | `public StorageType StorageType { get ; }` |
+| Property | Value | — | `public ParameterValue Value { get ; }` |

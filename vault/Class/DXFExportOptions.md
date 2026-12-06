@@ -1,17 +1,18 @@
 ---
 type: DXFExportOptions
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # DXFExportOptions
 
-`Autodesk.Revit.DB.DXFExportOptions` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.DXFExportOptions` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | DXFExportOptions | — | `` |
-| Constructor | DXFExportOptions | 2012 | `public DXFExportOptions ()` |
-| Method | GetPredefinedOptions | 2012 | `public static DXFExportOptions GetPredefinedOptions ( Document document , string setup )` |
+| Constructor | DXFExportOptions | — | `public DXFExportOptions ()` |
+| Constructor | DXFExportOptions(DXFExportOptions) | — | `public DXFExportOptions ( DXFExportOptions option )` |
+| Method | GetPredefinedOptions | — | `public static DXFExportOptions GetPredefinedOptions ( Document document , string setup )` |

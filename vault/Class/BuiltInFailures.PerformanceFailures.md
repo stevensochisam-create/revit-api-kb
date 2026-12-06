@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.PerformanceFailures
 namespace: 
-version: 2024
+version: 2026
 members: 17
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.PerformanceFailures
 
-`.BuiltInFailures.PerformanceFailures` · Revit 2024 · 17 members
+`.BuiltInFailures.PerformanceFailures` · Revit 2026 · 17 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

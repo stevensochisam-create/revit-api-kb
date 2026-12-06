@@ -1,14 +1,14 @@
 ---
 type: DefinitionBindingMap
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 11
 tags: [revit-api, class]
 ---
 
 # DefinitionBindingMap
 
-`Autodesk.Revit.DB.DefinitionBindingMap` · Revit 2024 · 11 members
+`Autodesk.Revit.DB.DefinitionBindingMap` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

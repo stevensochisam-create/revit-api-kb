@@ -1,27 +1,26 @@
 ---
 type: SiteLocation
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 13
+version: 2026
+members: 12
 tags: [revit-api, class]
 ---
 
 # SiteLocation
 
-`Autodesk.Revit.DB.SiteLocation` · Revit 2024 · 13 members
+`Autodesk.Revit.DB.SiteLocation` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | ConvertFromProjectTime | — | `public DateTime ConvertFromProjectTime ( DateTime projectTime )` |
 | Method | ConvertToProjectTime | — | `public DateTime ConvertToProjectTime ( DateTime inputTime )` |
-| Method | IsCompatibleWith | 2018 | `public bool IsCompatibleWith ( SiteLocation otherSiteLocation )` |
-| Method | SetGeoCoordinateSystem | 2019.2 | `public void SetGeoCoordinateSystem ( string coordSystem )` |
-| Property | Elevation | 2014 UR2 | `public double Elevation { get ; }` |
-| Property | GeoCoordinateSystemDefinition | 2018 | `public string GeoCoordinateSystemDefinition { get ; }` |
-| Property | GeoCoordinateSystemId | 2018 | `public string GeoCoordinateSystemId { get ; }` |
+| Method | IsCompatibleWith | — | `public bool IsCompatibleWith ( SiteLocation otherSiteLocation )` |
+| Method | SetGeoCoordinateSystem | — | `public void SetGeoCoordinateSystem ( string coordSystem )` |
+| Property | Elevation | — | `public double Elevation { get ; }` |
+| Property | GeoCoordinateSystemDefinition | — | `public string GeoCoordinateSystemDefinition { get ; }` |
+| Property | GeoCoordinateSystemId | — | `public string GeoCoordinateSystemId { get ; }` |
 | Property | Latitude | — | `public double Latitude { get ; set ; }` |
 | Property | Longitude | — | `public double Longitude { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | PlaceName | 2013 | `public string PlaceName { get ; set ; }` |
+| Property | PlaceName | — | `public string PlaceName { get ; set ; }` |
 | Property | TimeZone | — | `public double TimeZone { get ; set ; }` |
-| Property | WeatherStationName | 2014 UR2 | `public string WeatherStationName { get ; }` |
+| Property | WeatherStationName | — | `public string WeatherStationName { get ; }` |

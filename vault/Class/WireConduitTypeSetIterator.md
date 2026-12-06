@@ -1,14 +1,14 @@
 ---
 type: WireConduitTypeSetIterator
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # WireConduitTypeSetIterator
 
-`Autodesk.Revit.DB.Electrical.WireConduitTypeSetIterator` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.Electrical.WireConduitTypeSetIterator` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

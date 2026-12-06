@@ -1,21 +1,23 @@
 ---
 type: SpatialElementGeometryCalculator
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 7
+version: 2026
+members: 9
 tags: [revit-api, class]
 ---
 
 # SpatialElementGeometryCalculator
 
-`Autodesk.Revit.DB.SpatialElementGeometryCalculator` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.SpatialElementGeometryCalculator` · Revit 2026 · 9 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | SpatialElementGeometryCalculator | — | `` |
-| Method | CalculateSpatialElementGeometry | 2012 | `public SpatialElementGeometryResults CalculateSpatialElementGeometry ( SpatialElement spatialElement )` |
-| Method | CanCalculateGeometry | 2012 | `public static bool CanCalculateGeometry ( SpatialElement spatialElement )` |
+| Constructor | SpatialElementGeometryCalculator(Document) | — | `public SpatialElementGeometryCalculator ( Document aDoc )` |
+| Constructor | SpatialElementGeometryCalculator(Document, SpatialElementBoundaryOptions) | — | `public SpatialElementGeometryCalculator ( Document aDoc , SpatialElementBoundaryOptions options )` |
+| Method | CalculateSpatialElementGeometry | — | `public SpatialElementGeometryResults CalculateSpatialElementGeometry ( SpatialElement spatialElement )` |
+| Method | CanCalculateGeometry | — | `public static bool CanCalculateGeometry ( SpatialElement spatialElement )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetOptions | 2012 | `public SpatialElementBoundaryOptions GetOptions ()` |
-| Method | IsRoomOrSpace | 2012 | `public static bool IsRoomOrSpace ( SpatialElement spatialElement )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetOptions | — | `public SpatialElementBoundaryOptions GetOptions ()` |
+| Method | IsRoomOrSpace | — | `public static bool IsRoomOrSpace ( SpatialElement spatialElement )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

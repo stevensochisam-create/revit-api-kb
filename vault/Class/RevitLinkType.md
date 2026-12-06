@@ -1,41 +1,50 @@
 ---
 type: RevitLinkType
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 27
+version: 2026
+members: 36
 tags: [revit-api, class]
 ---
 
 # RevitLinkType
 
-`Autodesk.Revit.DB.RevitLinkType` · Revit 2024 · 27 members
+`Autodesk.Revit.DB.RevitLinkType` · Revit 2026 · 36 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Create | — | `` |
+| Method | Create(Document, ExternalResourceReference, RevitLinkOptions) | — | `public static LinkLoadResult Create ( Document document , ExternalResourceReference resourceReference , RevitLinkOptions options )` |
+| Method | Create(Document, ModelPath, RevitLinkOptions) | — | `public static LinkLoadResult Create ( Document document , ModelPath path , RevitLinkOptions options )` |
 | Method | CreateFromIFC | — | `` |
-| Method | GetChildIds | 2012 | `public ICollection < ElementId > GetChildIds ()` |
-| Method | GetConversionData | 2015 | `public LinkConversionData GetConversionData ()` |
-| Method | GetLinkedFileStatus | 2018.2 | `public LinkedFileStatus GetLinkedFileStatus ()` |
-| Method | GetParentId | 2012 | `public ElementId GetParentId ()` |
-| Method | GetPhaseMap | 2018.3 | `public IDictionary < ElementId , ElementId > GetPhaseMap ()` |
-| Method | GetRootId | 2012 | `public ElementId GetRootId ()` |
+| Method | CreateFromIFC(Document, ExternalResourceReference, String, Boolean, RevitLinkOptions) | — | `public static LinkLoadResult CreateFromIFC ( Document document , ExternalResourceReference resourceReference , string revitLinkedFilePath , bool recreateLink , RevitLinkOptions options )` |
+| Method | CreateFromIFC(Document, String, String, Boolean, RevitLinkOptions) | — | `public static LinkLoadResult CreateFromIFC ( Document document , string ifcFilePath , string revitLinkedFilePath , bool recreateLink , RevitLinkOptions options )` |
+| Method | GetChildIds | — | `public ICollection < ElementId > GetChildIds ()` |
+| Method | GetConversionData | — | `public LinkConversionData GetConversionData ()` |
+| Method | GetLinkedFileStatus | — | `public LinkedFileStatus GetLinkedFileStatus ()` |
+| Method | GetParentId | — | `public ElementId GetParentId ()` |
+| Method | GetPhaseMap | — | `public IDictionary < ElementId , ElementId > GetPhaseMap ()` |
+| Method | GetRootId | — | `public ElementId GetRootId ()` |
 | Method | GetTopLevelLink | — | `` |
-| Method | HasSaveablePositions | 2012 | `public bool HasSaveablePositions ()` |
-| Method | IsFromLocalPath | 2015 | `public bool IsFromLocalPath ()` |
-| Method | IsFromRevitServer | 2015 | `public bool IsFromRevitServer ()` |
-| Method | IsLoaded | 2012 | `public static bool IsLoaded ( Document document , ElementId typeId )` |
-| Method | IsNotLoadedIntoMultipleOpenDocuments | 2014 | `public bool IsNotLoadedIntoMultipleOpenDocuments ()` |
-| Method | Load | 2014 | `public LinkLoadResult Load ()` |
+| Method | GetTopLevelLink(Document, ExternalResourceReference) | — | `public static ElementId GetTopLevelLink ( Document document , ExternalResourceReference reference )` |
+| Method | GetTopLevelLink(Document, ModelPath) | — | `public static ElementId GetTopLevelLink ( Document document , ModelPath path )` |
+| Method | HasSaveablePositions | — | `public bool HasSaveablePositions ()` |
+| Method | IsFromLocalPath | — | `public bool IsFromLocalPath ()` |
+| Method | IsFromRevitServer | — | `public bool IsFromRevitServer ()` |
+| Method | IsLoaded | — | `public static bool IsLoaded ( Document document , ElementId typeId )` |
+| Method | IsNotLoadedIntoMultipleOpenDocuments | — | `public bool IsNotLoadedIntoMultipleOpenDocuments ()` |
+| Method | Load | — | `public LinkLoadResult Load ()` |
 | Method | LoadFrom | — | `` |
-| Method | Reload | 2015 | `public LinkLoadResult Reload ()` |
-| Method | RevertLocalUnloadStatus | 2016 Subscription Update | `public LinkedFileStatus RevertLocalUnloadStatus ()` |
-| Method | SavePositions | 2014 | `public bool SavePositions ( ISaveSharedCoordinatesCallback callback )` |
-| Method | Unload | 2014 | `public void Unload ( ISaveSharedCoordinatesCallback callback )` |
-| Method | UnloadLocally | 2016 Subscripton Update | `public bool UnloadLocally ( ISaveSharedCoordinatesCallbackForUnloadLocally callback )` |
+| Method | LoadFrom(ExternalResourceReference, WorksetConfiguration) | — | `public LinkLoadResult LoadFrom ( ExternalResourceReference resourceReference , WorksetConfiguration config )` |
+| Method | LoadFrom(ModelPath, WorksetConfiguration) | — | `public LinkLoadResult LoadFrom ( ModelPath path , WorksetConfiguration config )` |
+| Method | Reload | — | `public LinkLoadResult Reload ()` |
+| Method | RevertLocalUnloadStatus | — | `public LinkedFileStatus RevertLocalUnloadStatus ()` |
+| Method | SavePositions | — | `public bool SavePositions ( ISaveSharedCoordinatesCallback callback )` |
+| Method | Unload | — | `public void Unload ( ISaveSharedCoordinatesCallback callback )` |
+| Method | UnloadLocally | — | `public bool UnloadLocally ( ISaveSharedCoordinatesCallbackForUnloadLocally callback )` |
 | Method | UpdateFromIFC | — | `` |
-| Property | AttachmentType | 2012 | `public AttachmentType AttachmentType { get ; set ; }` |
-| Property | IsNestedLink | 2012 | `public bool IsNestedLink { get ; }` |
-| Property | LocallyUnloaded | 2012 | `public bool LocallyUnloaded { get ; }` |
-| Property | Parameter | — | `` |
-| Property | PathType | 2014 | `public PathType PathType { get ; set ; }` |
+| Method | UpdateFromIFC(Document, ExternalResourceReference, String, Boolean) | — | `public bool UpdateFromIFC ( Document document , ExternalResourceReference resourceReference , string revitLinkedFilePath , bool recreateLink )` |
+| Method | UpdateFromIFC(Document, String, String, Boolean) | — | `public bool UpdateFromIFC ( Document document , string ifcFilePath , string revitLinkedFilePath , bool recreateLink )` |
+| Property | AttachmentType | — | `public AttachmentType AttachmentType { get ; set ; }` |
+| Property | IsNestedLink | — | `public bool IsNestedLink { get ; }` |
+| Property | LocallyUnloaded | — | `public bool LocallyUnloaded { get ; }` |
+| Property | PathType | — | `public PathType PathType { get ; set ; }` |

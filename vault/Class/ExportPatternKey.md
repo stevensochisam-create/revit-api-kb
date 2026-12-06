@@ -1,20 +1,22 @@
 ---
 type: ExportPatternKey
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 6
+version: 2026
+members: 8
 tags: [revit-api, class]
 ---
 
 # ExportPatternKey
 
-`Autodesk.Revit.DB.ExportPatternKey` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.ExportPatternKey` · Revit 2026 · 8 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ExportPatternKey | — | `` |
-| Constructor | ExportPatternKey | 2014 | `public ExportPatternKey ()` |
+| Constructor | ExportPatternKey | — | `public ExportPatternKey ()` |
+| Constructor | ExportPatternKey(ExportPatternKey) | — | `public ExportPatternKey ( ExportPatternKey other )` |
+| Constructor | ExportPatternKey(FillPatternTarget, String) | — | `public ExportPatternKey ( FillPatternTarget originalFillPatternType , string originalFillPatternName )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | OriginalFillPatternName | 2014 | `public string OriginalFillPatternName { get ; set ; }` |
-| Property | OriginalFillPatternType | 2014 | `public FillPatternTarget OriginalFillPatternType { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | OriginalFillPatternName | — | `public string OriginalFillPatternName { get ; set ; }` |
+| Property | OriginalFillPatternType | — | `public FillPatternTarget OriginalFillPatternType { get ; set ; }` |

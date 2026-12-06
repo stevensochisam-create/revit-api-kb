@@ -1,24 +1,24 @@
 ---
 type: MechanicalSystem
 namespace: Autodesk.Revit.DB.Mechanical
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # MechanicalSystem
 
-`Autodesk.Revit.DB.Mechanical.MechanicalSystem` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.Mechanical.MechanicalSystem` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Create | — | `` |
-| Method | GetFlow | 2017 | `public double GetFlow ()` |
-| Method | GetStaticPressure | 2017 | `public double GetStaticPressure ()` |
-| Method | IsPressureDropServerMissing | 2014 | `public bool IsPressureDropServerMissing ()` |
-| Method | Remove | — | `` |
+| Method | Create(Document, ElementId) | — | `public static MechanicalSystem Create ( Document ADocument , ElementId typeId )` |
+| Method | Create(Document, ElementId, String) | — | `public static MechanicalSystem Create ( Document ADocument , ElementId typeId , string name )` |
+| Method | GetFlow | — | `public double GetFlow ()` |
+| Method | GetStaticPressure | — | `public double GetStaticPressure ()` |
+| Method | IsPressureDropServerMissing | — | `public bool IsPressureDropServerMissing ()` |
 | Property | BaseEquipmentConnector | — | `public Connector BaseEquipmentConnector { get ; set ; }` |
 | Property | DuctNetwork | — | `public ElementSet DuctNetwork { get ; }` |
-| Property | IsWellConnected | 2011 | `public bool IsWellConnected { get ; }` |
-| Property | Parameter | — | `` |
+| Property | IsWellConnected | — | `public bool IsWellConnected { get ; }` |
 | Property | SystemType | — | `public DuctSystemType SystemType { get ; }` |

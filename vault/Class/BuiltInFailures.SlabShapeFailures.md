@@ -1,17 +1,19 @@
 ---
 type: BuiltInFailures.SlabShapeFailures
 namespace: 
-version: 2024
-members: 10
+version: 2026
+members: 12
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.SlabShapeFailures
 
-`.BuiltInFailures.SlabShapeFailures` · Revit 2024 · 10 members
+`.BuiltInFailures.SlabShapeFailures` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
+| Property | SlabShapeCannotPasteSubpicksInOtherDoc | — | `public static FailureDefinitionId SlabShapeCannotPasteSubpicksInOtherDoc { get ; }` |
+| Property | SlabShapeCannotPasteSubpicksInvalidTarget | — | `public static FailureDefinitionId SlabShapeCannotPasteSubpicksInvalidTarget { get ; }` |
 | Property | SlabShapeEditFailed | — | `public static FailureDefinitionId SlabShapeEditFailed { get ; }` |
 | Property | SlabShapeEditFailedError | — | `public static FailureDefinitionId SlabShapeEditFailedError { get ; }` |
 | Property | SlabShapeFailedNotHorz | — | `public static FailureDefinitionId SlabShapeFailedNotHorz { get ; }` |

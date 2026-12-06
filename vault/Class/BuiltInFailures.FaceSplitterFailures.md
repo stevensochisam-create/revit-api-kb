@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.FaceSplitterFailures
 namespace: 
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.FaceSplitterFailures
 
-`.BuiltInFailures.FaceSplitterFailures` · Revit 2024 · 7 members
+`.BuiltInFailures.FaceSplitterFailures` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

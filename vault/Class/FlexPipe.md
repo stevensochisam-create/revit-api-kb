@@ -1,23 +1,24 @@
 ---
 type: FlexPipe
 namespace: Autodesk.Revit.DB.Plumbing
-version: 2024
-members: 9
+version: 2026
+members: 10
 tags: [revit-api, class]
 ---
 
 # FlexPipe
 
-`Autodesk.Revit.DB.Plumbing.FlexPipe` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.Plumbing.FlexPipe` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Create | — | `` |
-| Method | IsFlexPipeTypeId | 2014 | `public static bool IsFlexPipeTypeId ( Document document , ElementId pipeTypeId )` |
-| Method | IsPipingSystemTypeId | 2014 | `public static bool IsPipingSystemTypeId ( Document document , ElementId systemTypeId )` |
-| Property | EndTangent | 2014 | `public XYZ EndTangent { get ; set ; }` |
+| Method | Create(Document, ElementId, ElementId, ElementId, IList<XYZ>) | — | `public static FlexPipe Create ( Document document , ElementId systemTypeId , ElementId pipeTypeId , ElementId levelId , IList < XYZ > points )` |
+| Method | Create(Document, ElementId, ElementId, ElementId, XYZ, XYZ, IList<XYZ>) | — | `public static FlexPipe Create ( Document document , ElementId systemTypeId , ElementId pipeTypeId , ElementId levelId , XYZ startTangent , XYZ endTangent , IList < XYZ > points )` |
+| Method | IsFlexPipeTypeId | — | `public static bool IsFlexPipeTypeId ( Document document , ElementId pipeTypeId )` |
+| Method | IsPipingSystemTypeId | — | `public static bool IsPipingSystemTypeId ( Document document , ElementId systemTypeId )` |
+| Property | EndTangent | — | `public XYZ EndTangent { get ; set ; }` |
 | Property | FlexPipeType | — | `public FlexPipeType FlexPipeType { get ; set ; }` |
 | Property | FlowState | — | `public PipeFlowState FlowState { get ; }` |
-| Property | Parameter | — | `` |
 | Property | Points | — | `public IList < XYZ > Points { get ; set ; }` |
-| Property | StartTangent | 2014 | `public XYZ StartTangent { get ; set ; }` |
+| Property | StartTangent | — | `public XYZ StartTangent { get ; set ; }` |

@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.BendFailures
 namespace: 
-version: 2024
+version: 2026
 members: 16
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.BendFailures
 
-`.BuiltInFailures.BendFailures` · Revit 2024 · 16 members
+`.BuiltInFailures.BendFailures` · Revit 2026 · 16 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

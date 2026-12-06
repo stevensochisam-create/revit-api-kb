@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.ArrayFailures
 namespace: 
-version: 2024
+version: 2026
 members: 8
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.ArrayFailures
 
-`.BuiltInFailures.ArrayFailures` · Revit 2024 · 8 members
+`.BuiltInFailures.ArrayFailures` · Revit 2026 · 8 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

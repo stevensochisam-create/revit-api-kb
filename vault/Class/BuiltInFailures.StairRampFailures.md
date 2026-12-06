@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.StairRampFailures
 namespace: 
-version: 2024
+version: 2026
 members: 187
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.StairRampFailures
 
-`.BuiltInFailures.StairRampFailures` · Revit 2024 · 187 members
+`.BuiltInFailures.StairRampFailures` · Revit 2026 · 187 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

@@ -1,14 +1,14 @@
 ---
 type: CurveArray
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # CurveArray
 
-`Autodesk.Revit.DB.CurveArray` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.CurveArray` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

@@ -1,14 +1,14 @@
 ---
 type: ReferenceArrayArray
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # ReferenceArrayArray
 
-`Autodesk.Revit.DB.ReferenceArrayArray` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.ReferenceArrayArray` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

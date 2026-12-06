@@ -1,20 +1,20 @@
 ---
 type: WorksharingSaveAsOptions
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # WorksharingSaveAsOptions
 
-`Autodesk.Revit.DB.WorksharingSaveAsOptions` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.WorksharingSaveAsOptions` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | WorksharingSaveAsOptions | 2014 | `public WorksharingSaveAsOptions ()` |
+| Constructor | WorksharingSaveAsOptions | — | `public WorksharingSaveAsOptions ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | ClearTransmitted | 2014 | `public bool ClearTransmitted { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | OpenWorksetsDefault | 2014 | `public SimpleWorksetConfiguration OpenWorksetsDefault { get ; set ; }` |
-| Property | SaveAsCentral | 2014 | `public bool SaveAsCentral { get ; set ; }` |
+| Property | ClearTransmitted | — | `public bool ClearTransmitted { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | OpenWorksetsDefault | — | `public SimpleWorksetConfiguration OpenWorksetsDefault { get ; set ; }` |
+| Property | SaveAsCentral | — | `public bool SaveAsCentral { get ; set ; }` |

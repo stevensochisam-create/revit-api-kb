@@ -1,37 +1,41 @@
 ---
 type: CurveLoop
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 23
+version: 2026
+members: 27
 tags: [revit-api, class]
 ---
 
 # CurveLoop
 
-`Autodesk.Revit.DB.CurveLoop` · Revit 2024 · 23 members
+`Autodesk.Revit.DB.CurveLoop` · Revit 2026 · 27 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | CurveLoop | 2012 | `public CurveLoop ()` |
-| Method | Append | 2012 | `public void Append ( Curve curve )` |
-| Method | Create | 2012 | `public static CurveLoop Create ( IList < Curve > curves )` |
-| Method | CreateViaCopy | 2012 | `public static CurveLoop CreateViaCopy ( CurveLoop original )` |
+| Constructor | CurveLoop | — | `public CurveLoop ()` |
+| Method | Append | — | `public void Append ( Curve curve )` |
+| Method | Create | — | `public static CurveLoop Create ( IList < Curve > curves )` |
+| Method | CreateViaCopy | — | `public static CurveLoop CreateViaCopy ( CurveLoop original )` |
 | Method | CreateViaOffset | — | `` |
+| Method | CreateViaOffset(CurveLoop, Double, XYZ) | — | `public static CurveLoop CreateViaOffset ( CurveLoop original , double offsetDist , XYZ normal )` |
+| Method | CreateViaOffset(CurveLoop, IList<Double>, XYZ) | — | `public static CurveLoop CreateViaOffset ( CurveLoop original , IList < double > offsetDists , XYZ normal )` |
 | Method | CreateViaThicken | — | `` |
-| Method | CreateViaTransform | 2016 | `public static CurveLoop CreateViaTransform ( CurveLoop curveLoop , Transform transform )` |
+| Method | CreateViaThicken(Curve, Double, XYZ) | — | `public static CurveLoop CreateViaThicken ( Curve pCurve , double thickness , XYZ normal )` |
+| Method | CreateViaThicken(CurveLoop, Double, XYZ) | — | `public static CurveLoop CreateViaThicken ( CurveLoop curveLoop , double thickness , XYZ normal )` |
+| Method | CreateViaTransform | — | `public static CurveLoop CreateViaTransform ( CurveLoop curveLoop , Transform transform )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | Flip | 2012 | `public void Flip ()` |
+| Method | Flip | — | `public void Flip ()` |
 | Method | GetBasicIEnumerator | — | `internal virtual IEnumerator GetBasicIEnumerator ()` |
-| Method | GetCurveLoopIterator | 2013 | `public CurveLoopIterator GetCurveLoopIterator ()` |
+| Method | GetCurveLoopIterator | — | `public CurveLoopIterator GetCurveLoopIterator ()` |
 | Method | GetEnumerator | — | `public virtual IEnumerator < Curve > GetEnumerator ()` |
-| Method | GetExactLength | 2012 | `public double GetExactLength ()` |
-| Method | GetPlane | 2012 | `public Plane GetPlane ()` |
-| Method | GetRectangularHeight | 2012 | `public double GetRectangularHeight ( Plane plane )` |
-| Method | GetRectangularWidth | 2012 | `public double GetRectangularWidth ( Plane plane )` |
-| Method | HasPlane | 2013 | `public bool HasPlane ()` |
-| Method | IsCounterclockwise | 2012 | `public bool IsCounterclockwise ( XYZ normal )` |
-| Method | IsOpen | 2012 | `public bool IsOpen ()` |
-| Method | IsRectangular | 2012 | `public bool IsRectangular ( Plane plane )` |
-| Method | NumberOfCurves | 2019.1 | `public int NumberOfCurves ()` |
-| Method | Transform | 2016 | `public void Transform ( Transform transform )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | GetExactLength | — | `public double GetExactLength ()` |
+| Method | GetPlane | — | `public Plane GetPlane ()` |
+| Method | GetRectangularHeight | — | `public double GetRectangularHeight ( Plane plane )` |
+| Method | GetRectangularWidth | — | `public double GetRectangularWidth ( Plane plane )` |
+| Method | HasPlane | — | `public bool HasPlane ()` |
+| Method | IsCounterclockwise | — | `public bool IsCounterclockwise ( XYZ normal )` |
+| Method | IsOpen | — | `public bool IsOpen ()` |
+| Method | IsRectangular | — | `public bool IsRectangular ( Plane plane )` |
+| Method | NumberOfCurves | — | `public int NumberOfCurves ()` |
+| Method | Transform | — | `public void Transform ( Transform transform )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

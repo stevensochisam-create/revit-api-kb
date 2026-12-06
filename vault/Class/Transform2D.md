@@ -1,37 +1,39 @@
 ---
 type: Transform2D
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 23
+version: 2026
+members: 25
 tags: [revit-api, class]
 ---
 
 # Transform2D
 
-`Autodesk.Revit.DB.Transform2D` · Revit 2024 · 23 members
+`Autodesk.Revit.DB.Transform2D` · Revit 2026 · 25 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | Transform2D | — | `` |
-| Method | AlmostEqual | 2021 | `public bool AlmostEqual ( Transform2D right )` |
-| Method | Assign | 2021 | `public void Assign ( Transform2D from )` |
-| Method | CreateIdentity | 2021 | `public static Transform2D CreateIdentity ()` |
+| Constructor | Transform2D(Transform2D) | — | `public Transform2D ( Transform2D other )` |
+| Constructor | Transform2D(UV, UV, UV) | — | `public Transform2D ( UV uVec , UV vVec , UV origin )` |
+| Method | AlmostEqual | — | `public bool AlmostEqual ( Transform2D right )` |
+| Method | Assign | — | `public void Assign ( Transform2D from )` |
+| Method | CreateIdentity | — | `public static Transform2D CreateIdentity ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetInverse | 2021 | `public Transform2D GetInverse ()` |
-| Method | Multiply | 2021 | `public Transform2D Multiply ( Transform2D right )` |
-| Method | OfPoint | 2021 | `public UV OfPoint ( UV point )` |
-| Method | OfVector | 2021 | `public UV OfVector ( UV vector )` |
-| Method | PostScale | 2021 | `public Transform2D PostScale ( double scale )` |
-| Method | PreScale | 2021 | `public Transform2D PreScale ( double scale )` |
-| Method | SetToIdentity | 2021 | `public Transform2D SetToIdentity ()` |
-| Method | TransformUVDomainIfPossible | 2021 | `public BoundingBoxUV TransformUVDomainIfPossible ( BoundingBoxUV uvDomain )` |
-| Property | BasisU | 2021 | `public UV BasisU { get ; set ; }` |
-| Property | BasisV | 2021 | `public UV BasisV { get ; set ; }` |
-| Property | Determinant | 2021 | `public double Determinant { get ; }` |
-| Property | HasReflection | 2021 | `public bool HasReflection { get ; }` |
-| Property | IsConformal | 2021 | `public bool IsConformal { get ; }` |
-| Property | IsIdentity | 2021 | `public bool IsIdentity { get ; }` |
-| Property | IsTranslation | 2021 | `public bool IsTranslation { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Origin | 2021 | `public UV Origin { get ; set ; }` |
-| Property | Scale | 2021 | `public double Scale { get ; }` |
+| Method | GetInverse | — | `public Transform2D GetInverse ()` |
+| Method | Multiply | — | `public Transform2D Multiply ( Transform2D right )` |
+| Method | OfPoint | — | `public UV OfPoint ( UV point )` |
+| Method | OfVector | — | `public UV OfVector ( UV vector )` |
+| Method | PostScale | — | `public Transform2D PostScale ( double scale )` |
+| Method | PreScale | — | `public Transform2D PreScale ( double scale )` |
+| Method | SetToIdentity | — | `public Transform2D SetToIdentity ()` |
+| Method | TransformUVDomainIfPossible | — | `public BoundingBoxUV TransformUVDomainIfPossible ( BoundingBoxUV uvDomain )` |
+| Property | BasisU | — | `public UV BasisU { get ; set ; }` |
+| Property | BasisV | — | `public UV BasisV { get ; set ; }` |
+| Property | Determinant | — | `public double Determinant { get ; }` |
+| Property | HasReflection | — | `public bool HasReflection { get ; }` |
+| Property | IsConformal | — | `public bool IsConformal { get ; }` |
+| Property | IsIdentity | — | `public bool IsIdentity { get ; }` |
+| Property | IsTranslation | — | `public bool IsTranslation { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Origin | — | `public UV Origin { get ; set ; }` |
+| Property | Scale | — | `public double Scale { get ; }` |

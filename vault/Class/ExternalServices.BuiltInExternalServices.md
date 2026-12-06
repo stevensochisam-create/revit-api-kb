@@ -1,20 +1,21 @@
 ---
 type: ExternalServices.BuiltInExternalServices
 namespace: 
-version: 2024
-members: 48
+version: 2026
+members: 52
 tags: [revit-api, class]
 ---
 
 # ExternalServices.BuiltInExternalServices
 
-`.ExternalServices.BuiltInExternalServices` · Revit 2024 · 48 members
+`.ExternalServices.BuiltInExternalServices` · Revit 2026 · 52 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Property | ATFTranslationService | — | `public static ExternalServiceId ATFTranslationService { get ; }` |
 | Property | AXMImporterService | — | `public static ExternalServiceId AXMImporterService { get ; }` |
 | Property | AlignmentService | — | `public static ExternalServiceId AlignmentService { get ; }` |
+| Property | AnalyticalCurrentCalculationService | — | `public static ExternalServiceId AnalyticalCurrentCalculationService { get ; }` |
 | Property | CloudExternalService | — | `public static ExternalServiceId CloudExternalService { get ; }` |
 | Property | CodeCheckingParameterService | — | `public static ExternalServiceId CodeCheckingParameterService { get ; }` |
 | Property | ConnectionTypeChangedService | — | `public static ExternalServiceId ConnectionTypeChangedService { get ; }` |
@@ -41,6 +42,7 @@ tags: [revit-api, class]
 | Property | IFCEntityTreeUIService | — | `public static ExternalServiceId IFCEntityTreeUIService { get ; }` |
 | Property | IFCExporterService | — | `public static ExternalServiceId IFCExporterService { get ; }` |
 | Property | IFCImporterService | — | `public static ExternalServiceId IFCImporterService { get ; }` |
+| Property | MacroManagerUIService | — | `public static ExternalServiceId MacroManagerUIService { get ; }` |
 | Property | MemberForcesService | — | `public static ExternalServiceId MemberForcesService { get ; }` |
 | Property | ModelAccessValidationService | — | `public static ExternalServiceId ModelAccessValidationService { get ; }` |
 | Property | ModifyConnectionParametersService | — | `public static ExternalServiceId ModifyConnectionParametersService { get ; }` |
@@ -52,6 +54,7 @@ tags: [revit-api, class]
 | Property | PipeFrictionFactorService | — | `public static ExternalServiceId PipeFrictionFactorService { get ; }` |
 | Property | PipePlumbingFixtureFlowService | — | `public static ExternalServiceId PipePlumbingFixtureFlowService { get ; }` |
 | Property | PipePressureDropService | — | `public static ExternalServiceId PipePressureDropService { get ; }` |
+| Property | RebarSpliceService | — | `public static ExternalServiceId RebarSpliceService { get ; }` |
 | Property | RebarUpdateService | — | `public static ExternalServiceId RebarUpdateService { get ; }` |
 | Property | RevisionsOnSheetUIService | — | `public static ExternalServiceId RevisionsOnSheetUIService { get ; }` |
 | Property | SiteInsertService | — | `public static ExternalServiceId SiteInsertService { get ; }` |
@@ -60,3 +63,4 @@ tags: [revit-api, class]
 | Property | StructuralSectionsService | — | `public static ExternalServiceId StructuralSectionsService { get ; }` |
 | Property | TemporaryGraphicsHandlerService | — | `public static ExternalServiceId TemporaryGraphicsHandlerService { get ; }` |
 | Property | ViewSheetSetUIService | — | `public static ExternalServiceId ViewSheetSetUIService { get ; }` |
+| Property | WallPlacementPostProcessingService | — | `public static ExternalServiceId WallPlacementPostProcessingService { get ; }` |

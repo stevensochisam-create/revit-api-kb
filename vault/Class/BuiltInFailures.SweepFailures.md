@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.SweepFailures
 namespace: 
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.SweepFailures
 
-`.BuiltInFailures.SweepFailures` · Revit 2024 · 6 members
+`.BuiltInFailures.SweepFailures` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

@@ -1,17 +1,18 @@
 ---
 type: ElementLevelFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # ElementLevelFilter
 
-`Autodesk.Revit.DB.ElementLevelFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementLevelFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ElementLevelFilter | — | `` |
-| Method | PassesFilter | — | `` |
-| Property | LevelId | 2011 | `public ElementId LevelId { get ; }` |
+| Constructor | ElementLevelFilter(ElementId) | — | `public ElementLevelFilter ( ElementId levelId )` |
+| Constructor | ElementLevelFilter(ElementId, Boolean) | — | `public ElementLevelFilter ( ElementId levelId , bool inverted )` |
+| Property | LevelId | — | `public ElementId LevelId { get ; }` |

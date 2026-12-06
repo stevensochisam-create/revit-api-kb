@@ -1,23 +1,24 @@
 ---
 type: BarTypeDiameterOptions
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 9
+version: 2026
+members: 10
 tags: [revit-api, class]
 ---
 
 # BarTypeDiameterOptions
 
-`Autodesk.Revit.DB.BarTypeDiameterOptions` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.BarTypeDiameterOptions` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | BarTypeDiameterOptions | — | `` |
-| Constructor | BarTypeDiameterOptions | 2018.1 | `public BarTypeDiameterOptions ()` |
+| Constructor | BarTypeDiameterOptions | — | `public BarTypeDiameterOptions ()` |
+| Constructor | BarTypeDiameterOptions(RebarBarType) | — | `public BarTypeDiameterOptions ( RebarBarType barType )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | BarModelDiameter | 2018.1 | `public double BarModelDiameter { get ; set ; }` |
-| Property | BarNominalDiameter | 2018.1 | `public double BarNominalDiameter { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | StandardBendDiameter | 2018.1 | `public double StandardBendDiameter { get ; set ; }` |
-| Property | StandardHookBendDiameter | 2018.1 | `public double StandardHookBendDiameter { get ; set ; }` |
-| Property | StirrupTieBendDiameter | 2018.1 | `public double StirrupTieBendDiameter { get ; set ; }` |
+| Property | BarModelDiameter | — | `public double BarModelDiameter { get ; set ; }` |
+| Property | BarNominalDiameter | — | `public double BarNominalDiameter { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | StandardBendDiameter | — | `public double StandardBendDiameter { get ; set ; }` |
+| Property | StandardHookBendDiameter | — | `public double StandardHookBendDiameter { get ; set ; }` |
+| Property | StirrupTieBendDiameter | — | `public double StirrupTieBendDiameter { get ; set ; }` |

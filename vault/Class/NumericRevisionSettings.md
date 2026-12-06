@@ -1,24 +1,26 @@
 ---
 type: NumericRevisionSettings
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 10
+version: 2026
+members: 12
 tags: [revit-api, class]
 ---
 
 # NumericRevisionSettings
 
-`Autodesk.Revit.DB.NumericRevisionSettings` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.NumericRevisionSettings` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | NumericRevisionSettings | — | `` |
-| Constructor | NumericRevisionSettings | 2016 | `public NumericRevisionSettings ()` |
+| Constructor | NumericRevisionSettings | — | `public NumericRevisionSettings ()` |
+| Constructor | NumericRevisionSettings(Int32, String, String) | — | `public NumericRevisionSettings ( int startNumber , string prefix , string suffix )` |
+| Constructor | NumericRevisionSettings(NumericRevisionSettings) | — | `public NumericRevisionSettings ( NumericRevisionSettings other )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | IsEqual | 2016 | `public bool IsEqual ( NumericRevisionSettings other )` |
-| Method | IsValid | 2016 | `public bool IsValid ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | MinimumDigits | 2022 | `public int MinimumDigits { get ; set ; }` |
-| Property | Prefix | 2016 | `public string Prefix { get ; set ; }` |
-| Property | StartNumber | 2016 | `public int StartNumber { get ; set ; }` |
-| Property | Suffix | 2016 | `public string Suffix { get ; set ; }` |
+| Method | IsEqual | — | `public bool IsEqual ( NumericRevisionSettings other )` |
+| Method | IsValid | — | `public bool IsValid ()` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | MinimumDigits | — | `public int MinimumDigits { get ; set ; }` |
+| Property | Prefix | — | `public string Prefix { get ; set ; }` |
+| Property | StartNumber | — | `public int StartNumber { get ; set ; }` |
+| Property | Suffix | — | `public string Suffix { get ; set ; }` |

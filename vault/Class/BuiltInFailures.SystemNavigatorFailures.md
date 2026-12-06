@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.SystemNavigatorFailures
 namespace: 
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.SystemNavigatorFailures
 
-`.BuiltInFailures.SystemNavigatorFailures` · Revit 2024 · 2 members
+`.BuiltInFailures.SystemNavigatorFailures` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

@@ -1,14 +1,14 @@
 ---
 type: LocationPoint
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # LocationPoint
 
-`Autodesk.Revit.DB.LocationPoint` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.LocationPoint` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

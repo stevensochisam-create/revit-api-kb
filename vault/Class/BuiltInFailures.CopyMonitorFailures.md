@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.CopyMonitorFailures
 namespace: 
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.CopyMonitorFailures
 
-`.BuiltInFailures.CopyMonitorFailures` · Revit 2024 · 7 members
+`.BuiltInFailures.CopyMonitorFailures` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

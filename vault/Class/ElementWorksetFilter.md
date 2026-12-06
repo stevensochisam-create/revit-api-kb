@@ -1,17 +1,18 @@
 ---
 type: ElementWorksetFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # ElementWorksetFilter
 
-`Autodesk.Revit.DB.ElementWorksetFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementWorksetFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ElementWorksetFilter | — | `` |
-| Method | PassesFilter | — | `` |
-| Property | WorksetId | 2012 | `public WorksetId WorksetId { get ; }` |
+| Constructor | ElementWorksetFilter(WorksetId) | — | `public ElementWorksetFilter ( WorksetId worksetId )` |
+| Constructor | ElementWorksetFilter(WorksetId, Boolean) | — | `public ElementWorksetFilter ( WorksetId worksetId , bool inverted )` |
+| Property | WorksetId | — | `public WorksetId WorksetId { get ; }` |

@@ -1,14 +1,14 @@
 ---
 type: CurtainGridLine
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 11
+version: 2026
+members: 10
 tags: [revit-api, class]
 ---
 
 # CurtainGridLine
 
-`Autodesk.Revit.DB.CurtainGridLine` · Revit 2024 · 11 members
+`Autodesk.Revit.DB.CurtainGridLine` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -21,5 +21,4 @@ tags: [revit-api, class]
 | Property | FullCurve | — | `public Curve FullCurve { get ; }` |
 | Property | IsUGridLine | — | `public bool IsUGridLine { get ; }` |
 | Property | Lock | — | `public bool Lock { get ; set ; }` |
-| Property | Parameter | — | `` |
 | Property | SkippedSegmentCurves | — | `public CurveArray SkippedSegmentCurves { get ; }` |

@@ -1,31 +1,40 @@
 ---
 type: ScheduleFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 17
+version: 2026
+members: 26
 tags: [revit-api, class]
 ---
 
 # ScheduleFilter
 
-`Autodesk.Revit.DB.ScheduleFilter` · Revit 2024 · 17 members
+`Autodesk.Revit.DB.ScheduleFilter` · Revit 2026 · 26 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ScheduleFilter | — | `` |
-| Constructor | ScheduleFilter | 2013 | `public ScheduleFilter ()` |
+| Constructor | ScheduleFilter | — | `public ScheduleFilter ()` |
+| Constructor | ScheduleFilter(ScheduleFieldId, ScheduleFilterType) | — | `public ScheduleFilter ( ScheduleFieldId fieldId , ScheduleFilterType filterType )` |
+| Constructor | ScheduleFilter(ScheduleFieldId, ScheduleFilterType, Double) | — | `public ScheduleFilter ( ScheduleFieldId fieldId , ScheduleFilterType filterType , double value )` |
+| Constructor | ScheduleFilter(ScheduleFieldId, ScheduleFilterType, ElementId) | — | `public ScheduleFilter ( ScheduleFieldId fieldId , ScheduleFilterType filterType , ElementId value )` |
+| Constructor | ScheduleFilter(ScheduleFieldId, ScheduleFilterType, Int32) | — | `public ScheduleFilter ( ScheduleFieldId fieldId , ScheduleFilterType filterType , int value )` |
+| Constructor | ScheduleFilter(ScheduleFieldId, ScheduleFilterType, String) | — | `public ScheduleFilter ( ScheduleFieldId fieldId , ScheduleFilterType filterType , string value )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetDoubleValue | 2013 | `public double GetDoubleValue ()` |
-| Method | GetElementIdValue | 2013 | `public ElementId GetElementIdValue ()` |
-| Method | GetIntegerValue | 2013 | `public int GetIntegerValue ()` |
-| Method | GetStringValue | 2013 | `public string GetStringValue ()` |
-| Method | SetNullValue | 2013 | `public void SetNullValue ()` |
+| Method | GetDoubleValue | — | `public double GetDoubleValue ()` |
+| Method | GetElementIdValue | — | `public ElementId GetElementIdValue ()` |
+| Method | GetIntegerValue | — | `public int GetIntegerValue ()` |
+| Method | GetStringValue | — | `public string GetStringValue ()` |
+| Method | SetNullValue | — | `public void SetNullValue ()` |
 | Method | SetValue | — | `` |
-| Property | FieldId | 2013 | `public ScheduleFieldId FieldId { get ; set ; }` |
-| Property | FilterType | 2013 | `public ScheduleFilterType FilterType { get ; set ; }` |
-| Property | IsDoubleValue | 2013 | `public bool IsDoubleValue { get ; }` |
-| Property | IsElementIdValue | 2013 | `public bool IsElementIdValue { get ; }` |
-| Property | IsIntegerValue | 2013 | `public bool IsIntegerValue { get ; }` |
-| Property | IsNullValue | 2013 | `public bool IsNullValue { get ; }` |
-| Property | IsStringValue | 2013 | `public bool IsStringValue { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | SetValue(Double) | — | `public void SetValue ( double value )` |
+| Method | SetValue(ElementId) | — | `public void SetValue ( ElementId id )` |
+| Method | SetValue(Int32) | — | `public void SetValue ( int value )` |
+| Method | SetValue(String) | — | `public void SetValue ( string string )` |
+| Property | FieldId | — | `public ScheduleFieldId FieldId { get ; set ; }` |
+| Property | FilterType | — | `public ScheduleFilterType FilterType { get ; set ; }` |
+| Property | IsDoubleValue | — | `public bool IsDoubleValue { get ; }` |
+| Property | IsElementIdValue | — | `public bool IsElementIdValue { get ; }` |
+| Property | IsIntegerValue | — | `public bool IsIntegerValue { get ; }` |
+| Property | IsNullValue | — | `public bool IsNullValue { get ; }` |
+| Property | IsStringValue | — | `public bool IsStringValue { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

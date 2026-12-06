@@ -1,17 +1,18 @@
 ---
 type: ElementStructuralTypeFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # ElementStructuralTypeFilter
 
-`Autodesk.Revit.DB.ElementStructuralTypeFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementStructuralTypeFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ElementStructuralTypeFilter | — | `` |
-| Method | PassesFilter | — | `` |
-| Property | StructuralType | 2011 | `public StructuralType StructuralType { get ; }` |
+| Constructor | ElementStructuralTypeFilter(StructuralType) | — | `public ElementStructuralTypeFilter ( StructuralType structuralType )` |
+| Constructor | ElementStructuralTypeFilter(StructuralType, Boolean) | — | `public ElementStructuralTypeFilter ( StructuralType structuralType , bool inverted )` |
+| Property | StructuralType | — | `public StructuralType StructuralType { get ; }` |

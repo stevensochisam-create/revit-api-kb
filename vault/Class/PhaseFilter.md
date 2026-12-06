@@ -1,19 +1,18 @@
 ---
 type: PhaseFilter
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 5
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # PhaseFilter
 
-`Autodesk.Revit.DB.PhaseFilter` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.PhaseFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Create | 2013 | `public static PhaseFilter Create ( Document document , string name )` |
-| Method | GetPhaseStatusPresentation | 2013 | `public PhaseStatusPresentation GetPhaseStatusPresentation ( ElementOnPhaseStatus status )` |
-| Method | SetPhaseStatusPresentation | 2013 | `public void SetPhaseStatusPresentation ( ElementOnPhaseStatus status , PhaseStatusPresentation presentation )` |
-| Property | IsDefault | 2013 | `public bool IsDefault { get ; }` |
-| Property | Parameter | — | `` |
+| Method | Create | — | `public static PhaseFilter Create ( Document document , string name )` |
+| Method | GetPhaseStatusPresentation | — | `public PhaseStatusPresentation GetPhaseStatusPresentation ( ElementOnPhaseStatus status )` |
+| Method | SetPhaseStatusPresentation | — | `public void SetPhaseStatusPresentation ( ElementOnPhaseStatus status , PhaseStatusPresentation presentation )` |
+| Property | IsDefault | — | `public bool IsDefault { get ; }` |

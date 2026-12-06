@@ -1,14 +1,14 @@
 ---
 type: ProjectInfo
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 11
+version: 2026
+members: 10
 tags: [revit-api, class]
 ---
 
 # ProjectInfo
 
-`Autodesk.Revit.DB.ProjectInfo` · Revit 2024 · 11 members
+`Autodesk.Revit.DB.ProjectInfo` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -21,5 +21,4 @@ tags: [revit-api, class]
 | Property | Number | — | `public string Number { get ; set ; }` |
 | Property | OrganizationDescription | — | `public string OrganizationDescription { get ; set ; }` |
 | Property | OrganizationName | — | `public string OrganizationName { get ; set ; }` |
-| Property | Parameter | — | `` |
 | Property | Status | — | `public string Status { get ; set ; }` |

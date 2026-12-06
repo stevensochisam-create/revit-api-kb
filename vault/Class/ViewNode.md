@@ -1,17 +1,17 @@
 ---
 type: ViewNode
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # ViewNode
 
-`Autodesk.Revit.DB.ViewNode` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ViewNode` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetCameraInfo | 2014 | `public CameraInfo GetCameraInfo ()` |
-| Property | LevelOfDetail | 2014 | `public int LevelOfDetail { get ; set ; }` |
-| Property | ViewId | 2014 | `public ElementId ViewId { get ; }` |
+| Method | GetCameraInfo | — | `public CameraInfo GetCameraInfo ()` |
+| Property | LevelOfDetail | — | `public int LevelOfDetail { get ; set ; }` |
+| Property | ViewId | — | `public ElementId ViewId { get ; }` |

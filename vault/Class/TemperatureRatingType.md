@@ -1,14 +1,14 @@
 ---
 type: TemperatureRatingType
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
-members: 13
+version: 2026
+members: 12
 tags: [revit-api, class]
 ---
 
 # TemperatureRatingType
 
-`Autodesk.Revit.DB.Electrical.TemperatureRatingType` · Revit 2024 · 13 members
+`Autodesk.Revit.DB.Electrical.TemperatureRatingType` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -23,5 +23,4 @@ tags: [revit-api, class]
 | Property | IsInUse | — | `public bool IsInUse { get ; }` |
 | Property | MaterialType | — | `public WireMaterialType MaterialType { get ; }` |
 | Property | Name | — | `public override string Name { set ; }` |
-| Property | Parameter | — | `` |
 | Property | WireSizes | — | `public WireSizeSet WireSizes { get ; }` |

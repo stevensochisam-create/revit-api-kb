@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.WorksharingFailures
 namespace: 
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.WorksharingFailures
 
-`.BuiltInFailures.WorksharingFailures` · Revit 2024 · 4 members
+`.BuiltInFailures.WorksharingFailures` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

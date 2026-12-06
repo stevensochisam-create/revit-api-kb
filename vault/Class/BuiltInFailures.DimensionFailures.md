@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.DimensionFailures
 namespace: 
-version: 2024
+version: 2026
 members: 58
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.DimensionFailures
 
-`.BuiltInFailures.DimensionFailures` · Revit 2024 · 58 members
+`.BuiltInFailures.DimensionFailures` · Revit 2026 · 58 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

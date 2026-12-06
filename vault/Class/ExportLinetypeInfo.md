@@ -1,19 +1,21 @@
 ---
 type: ExportLinetypeInfo
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 5
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # ExportLinetypeInfo
 
-`Autodesk.Revit.DB.ExportLinetypeInfo` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.ExportLinetypeInfo` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ExportLinetypeInfo | — | `` |
-| Constructor | ExportLinetypeInfo | 2014 | `public ExportLinetypeInfo ()` |
+| Constructor | ExportLinetypeInfo | — | `public ExportLinetypeInfo ()` |
+| Constructor | ExportLinetypeInfo(ExportLinetypeInfo) | — | `public ExportLinetypeInfo ( ExportLinetypeInfo other )` |
+| Constructor | ExportLinetypeInfo(String) | — | `public ExportLinetypeInfo ( string destinationLinetypeName )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | DestinationLinetypeName | 2014 | `public string DestinationLinetypeName { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Property | DestinationLinetypeName | — | `public string DestinationLinetypeName { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

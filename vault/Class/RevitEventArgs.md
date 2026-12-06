@@ -1,14 +1,14 @@
 ---
 type: RevitEventArgs
 namespace: Autodesk.Revit.DB.Events
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # RevitEventArgs
 
-`Autodesk.Revit.DB.Events.RevitEventArgs` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.Events.RevitEventArgs` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

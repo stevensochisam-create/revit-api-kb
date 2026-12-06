@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.DuctFailures
 namespace: 
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.DuctFailures
 
-`.BuiltInFailures.DuctFailures` · Revit 2024 · 5 members
+`.BuiltInFailures.DuctFailures` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

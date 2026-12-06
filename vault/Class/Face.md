@@ -1,30 +1,37 @@
 ---
 type: Face
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 22
+version: 2026
+members: 29
 tags: [revit-api, class]
 ---
 
 # Face
 
-`Autodesk.Revit.DB.Face` · Revit 2024 · 22 members
+`Autodesk.Revit.DB.Face` · Revit 2026 · 29 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | ComputeDerivatives | — | `public Transform ComputeDerivatives ( UV point )` |
 | Method | ComputeNormal | — | `public XYZ ComputeNormal ( UV point )` |
-| Method | ComputeSecondDerivatives | 2016 | `public FaceSecondDerivatives ComputeSecondDerivatives ( UV point )` |
+| Method | ComputeSecondDerivatives | — | `public FaceSecondDerivatives ComputeSecondDerivatives ( UV point )` |
 | Method | Evaluate | — | `public XYZ Evaluate ( UV params )` |
-| Method | GetBoundingBox | 2011 | `public BoundingBoxUV GetBoundingBox ()` |
-| Method | GetEdgesAsCurveLoops | 2015 | `public IList < CurveLoop > GetEdgesAsCurveLoops ()` |
+| Method | GetBoundingBox | — | `public BoundingBoxUV GetBoundingBox ()` |
+| Method | GetEdgesAsCurveLoops | — | `public IList < CurveLoop > GetEdgesAsCurveLoops ()` |
 | Method | GetRegions | — | `public IList < Face > GetRegions ()` |
-| Method | GetSurface | 2018 | `public Surface GetSurface ()` |
+| Method | GetSurface | — | `public Surface GetSurface ()` |
 | Method | Intersect | — | `` |
+| Method | Intersect(Curve) | — | `public SetComparisonResult Intersect ( Curve curve )` |
+| Method | Intersect(Curve, IntersectionResultArray) | — | `public SetComparisonResult Intersect ( Curve curve , out IntersectionResultArray results )` |
+| Method | Intersect(Face) | — | `public FaceIntersectionFaceResult Intersect ( Face face )` |
+| Method | Intersect(Face, Curve) | — | `public FaceIntersectionFaceResult Intersect ( Face face , out Curve result )` |
 | Method | IsInside | — | `` |
+| Method | IsInside(UV) | — | `public bool IsInside ( UV point )` |
+| Method | IsInside(UV, IntersectionResult) | — | `public bool IsInside ( UV point , out IntersectionResult result )` |
 | Method | Project | — | `public IntersectionResult Project ( XYZ point )` |
 | Method | Triangulate | — | `` |
 | Method | Triangulate | — | `public Mesh Triangulate ()` |
+| Method | Triangulate(Double) | — | `public Mesh Triangulate ( double levelOfDetail )` |
 | Property | Area | — | `public double Area { get ; }` |
 | Property | EdgeLoops | — | `public EdgeArrayArray EdgeLoops { get ; }` |
 | Property | HasRegions | — | `public bool HasRegions { get ; }` |

@@ -1,14 +1,14 @@
 ---
 type: SpaceSet
 namespace: Autodesk.Revit.DB.Mechanical
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # SpaceSet
 
-`Autodesk.Revit.DB.Mechanical.SpaceSet` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.Mechanical.SpaceSet` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

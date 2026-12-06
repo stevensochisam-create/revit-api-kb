@@ -1,17 +1,17 @@
 ---
 type: RoutingCriterionBase
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # RoutingCriterionBase
 
-`Autodesk.Revit.DB.RoutingCriterionBase` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.RoutingCriterionBase` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | IsEqual | 2013 | `public bool IsEqual ( RoutingCriterionBase pOther )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | IsEqual | — | `public bool IsEqual ( RoutingCriterionBase pOther )` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

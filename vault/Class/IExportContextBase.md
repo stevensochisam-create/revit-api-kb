@@ -1,14 +1,14 @@
 ---
 type: IExportContextBase
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # IExportContextBase
 
-`Autodesk.Revit.DB.IExportContextBase` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.IExportContextBase` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

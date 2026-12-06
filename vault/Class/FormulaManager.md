@@ -1,14 +1,14 @@
 ---
 type: FormulaManager
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # FormulaManager
 
-`Autodesk.Revit.DB.FormulaManager` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.FormulaManager` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -17,4 +17,4 @@ tags: [revit-api, class]
 | Method | GetFunctions | — | `public static IList < string > GetFunctions ()` |
 | Method | GetOperators | — | `public static IList < string > GetOperators ()` |
 | Method | Validate | — | `public static string Validate ( ElementId parameterId , Document document , string formula )` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.GridFailures
 namespace: 
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.GridFailures
 
-`.BuiltInFailures.GridFailures` · Revit 2024 · 4 members
+`.BuiltInFailures.GridFailures` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

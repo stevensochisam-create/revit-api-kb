@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.SketchFailures
 namespace: 
-version: 2024
+version: 2026
 members: 165
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.SketchFailures
 
-`.BuiltInFailures.SketchFailures` · Revit 2024 · 165 members
+`.BuiltInFailures.SketchFailures` · Revit 2026 · 165 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

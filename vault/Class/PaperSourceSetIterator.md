@@ -1,14 +1,14 @@
 ---
 type: PaperSourceSetIterator
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # PaperSourceSetIterator
 
-`Autodesk.Revit.DB.PaperSourceSetIterator` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.PaperSourceSetIterator` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

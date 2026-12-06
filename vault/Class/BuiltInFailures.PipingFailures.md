@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.PipingFailures
 namespace: 
-version: 2024
+version: 2026
 members: 11
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.PipingFailures
 
-`.BuiltInFailures.PipingFailures` · Revit 2024 · 11 members
+`.BuiltInFailures.PipingFailures` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

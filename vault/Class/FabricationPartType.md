@@ -1,17 +1,16 @@
 ---
 type: FabricationPartType
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # FabricationPartType
 
-`Autodesk.Revit.DB.FabricationPartType` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.FabricationPartType` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Create | 2016 | `public static FabricationPartType Create ( Document document , FabricationServiceButton button , int condition )` |
-| Method | Lookup | 2016 | `public static ElementId Lookup ( Document document , FabricationServiceButton button , int condition )` |
-| Property | Parameter | — | `` |
+| Method | Create | — | `public static FabricationPartType Create ( Document document , FabricationServiceButton button , int condition )` |
+| Method | Lookup | — | `public static ElementId Lookup ( Document document , FabricationServiceButton button , int condition )` |

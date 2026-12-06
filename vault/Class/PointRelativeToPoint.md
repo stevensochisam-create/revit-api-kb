@@ -1,16 +1,16 @@
 ---
 type: PointRelativeToPoint
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # PointRelativeToPoint
 
-`Autodesk.Revit.DB.PointRelativeToPoint` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.PointRelativeToPoint` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetHostPointReference | 2013 | `public Reference GetHostPointReference ()` |
-| Method | SetHostPointReference | 2013 | `public void SetHostPointReference ( Reference hostPointReference )` |
+| Method | GetHostPointReference | — | `public Reference GetHostPointReference ()` |
+| Method | SetHostPointReference | — | `public void SetHostPointReference ( Reference hostPointReference )` |

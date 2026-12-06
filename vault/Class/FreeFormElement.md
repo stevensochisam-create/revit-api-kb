@@ -1,19 +1,18 @@
 ---
 type: FreeFormElement
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 5
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # FreeFormElement
 
-`Autodesk.Revit.DB.FreeFormElement` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.FreeFormElement` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | CanOffsetFace | 2014 | `public bool CanOffsetFace ( Face face )` |
-| Method | Create | 2014 | `public static FreeFormElement Create ( Document document , Solid geometry )` |
-| Method | SetFaceOffset | 2014 | `public void SetFaceOffset ( Face face , double offset )` |
-| Method | UpdateSolidGeometry | 2015 | `public void UpdateSolidGeometry ( Solid newGeometry )` |
-| Property | Parameter | — | `` |
+| Method | CanOffsetFace | — | `public bool CanOffsetFace ( Face face )` |
+| Method | Create | — | `public static FreeFormElement Create ( Document document , Solid geometry )` |
+| Method | SetFaceOffset | — | `public void SetFaceOffset ( Face face , double offset )` |
+| Method | UpdateSolidGeometry | — | `public void UpdateSolidGeometry ( Solid newGeometry )` |

@@ -1,39 +1,38 @@
 ---
 type: Zone
 namespace: Autodesk.Revit.DB.Mechanical
-version: 2024
-members: 25
+version: 2026
+members: 24
 tags: [revit-api, class]
 ---
 
 # Zone
 
-`Autodesk.Revit.DB.Mechanical.Zone` · Revit 2024 · 25 members
+`Autodesk.Revit.DB.Mechanical.Zone` · Revit 2026 · 24 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | AddSpaces | — | `public bool AddSpaces ( SpaceSet spaces )` |
-| Method | CreateAreaBasedLoad | 2023 | `public static Zone CreateAreaBasedLoad ( Document doc , string name , ElementId levelId , ElementId phaseId )` |
-| Method | GetDomainData | 2023 | `public ZoneElementDomainData GetDomainData ()` |
-| Method | RemoveSpaces | — | `public bool RemoveSpaces ( SpaceSet spaces )` |
+| Method | AddSpaces | — | `[ ObsoleteAttribute ("This method is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone object instead.")] public bool AddSpaces ( SpaceSet spaces )` |
+| Method | CreateAreaBasedLoad | — | `public static Zone CreateAreaBasedLoad ( Document doc , string name , ElementId levelId , ElementId phaseId )` |
+| Method | GetDomainData | — | `public ZoneElementDomainData GetDomainData ()` |
+| Method | RemoveSpaces | — | `[ ObsoleteAttribute ("This method is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone object instead.")] public bool RemoveSpaces ( SpaceSet spaces )` |
 | Property | Area | — | `public double Area { get ; }` |
 | Property | Boundary | — | `public CurveArray Boundary { get ; }` |
-| Property | CalculatedCoolingLoad | — | `public double CalculatedCoolingLoad { get ; }` |
-| Property | CalculatedHeatingLoad | — | `public double CalculatedHeatingLoad { get ; }` |
-| Property | CalculatedSupplyAirflow | — | `public double CalculatedSupplyAirflow { get ; }` |
-| Property | CoolingAirTemperature | — | `public double CoolingAirTemperature { get ; set ; }` |
-| Property | CoolingSetPoint | — | `public double CoolingSetPoint { get ; set ; }` |
-| Property | DehumidificationSetPoint | — | `public double DehumidificationSetPoint { get ; set ; }` |
-| Property | GrossArea | — | `public double GrossArea { get ; }` |
-| Property | GrossVolume | — | `public double GrossVolume { get ; }` |
-| Property | HeatingAirTemperature | — | `public double HeatingAirTemperature { get ; set ; }` |
-| Property | HeatingSetPoint | — | `public double HeatingSetPoint { get ; set ; }` |
-| Property | HumidificationSetPoint | — | `public double HumidificationSetPoint { get ; set ; }` |
-| Property | IsDefaultZone | — | `public bool IsDefaultZone { get ; set ; }` |
+| Property | CalculatedCoolingLoad | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone and SystemZoneData objects instead.")] public double CalculatedCoolingLoad { get` |
+| Property | CalculatedHeatingLoad | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone and SystemZoneData objects instead.")] public double CalculatedHeatingLoad { get` |
+| Property | CalculatedSupplyAirflow | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone and SystemZoneData objects instead.")] public double CalculatedSupplyAirflow { g` |
+| Property | CoolingAirTemperature | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone and SystemZoneElementType objects instead.")] public double CoolingAirTemperatur` |
+| Property | CoolingSetPoint | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone and SystemZoneElementType objects instead.")] public double CoolingSetPoint { ge` |
+| Property | DehumidificationSetPoint | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone and SystemZoneElementType objects instead.")] public double DehumidificationSetP` |
+| Property | GrossArea | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone object and their properties instead.")] public double GrossArea { get ; }` |
+| Property | GrossVolume | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone object and their properties instead.")] public double GrossVolume { get ; }` |
+| Property | HeatingAirTemperature | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone and SystemZoneElementType objects instead.")] public double HeatingAirTemperatur` |
+| Property | HeatingSetPoint | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone and SystemZoneElementType objects instead.")] public double HeatingSetPoint { ge` |
+| Property | HumidificationSetPoint | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone and SystemZoneElementType objects instead.")] public double HumidificationSetPoi` |
+| Property | IsDefaultZone | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone object and their properties instead.")] public bool IsDefaultZone { get ; set ; ` |
 | Property | Name | — | `public override string Name { set ; }` |
-| Property | Parameter | — | `` |
-| Property | Perimeter | — | `public double Perimeter { get ; }` |
+| Property | Perimeter | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone object and their properties instead.")] public double Perimeter { get ; }` |
 | Property | Phase | — | `public Phase Phase { get ; }` |
-| Property | ServiceType | — | `public ServiceType ServiceType { get ; set ; }` |
+| Property | ServiceType | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone object and their properties instead.")] public ServiceType ServiceType { get ; s` |
 | Property | Spaces | — | `public SpaceSet Spaces { get ; }` |
-| Property | Volume | — | `public double Volume { get ; }` |
+| Property | Volume | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use the GenericZone object and their properties instead.")] public double Volume { get ; }` |

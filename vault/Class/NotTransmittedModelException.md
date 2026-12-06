@@ -1,14 +1,14 @@
 ---
 type: NotTransmittedModelException
 namespace: Autodesk.Revit.Exceptions
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # NotTransmittedModelException
 
-`Autodesk.Revit.Exceptions.NotTransmittedModelException` · Revit 2024 · 1 members
+`Autodesk.Revit.Exceptions.NotTransmittedModelException` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

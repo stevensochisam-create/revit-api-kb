@@ -1,17 +1,18 @@
 ---
 type: StructuralWallUsageFilter
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 3
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # StructuralWallUsageFilter
 
-`Autodesk.Revit.DB.Structure.StructuralWallUsageFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Structure.StructuralWallUsageFilter` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | StructuralWallUsageFilter | — | `` |
-| Method | PassesFilter | — | `` |
-| Property | StructuralWallUsage | 2011 | `public StructuralWallUsage StructuralWallUsage { get ; }` |
+| Constructor | StructuralWallUsageFilter(StructuralWallUsage) | — | `public StructuralWallUsageFilter ( StructuralWallUsage structuralWallUsage )` |
+| Constructor | StructuralWallUsageFilter(StructuralWallUsage, Boolean) | — | `public StructuralWallUsageFilter ( StructuralWallUsage structuralWallUsage , bool inverted )` |
+| Property | StructuralWallUsage | — | `public StructuralWallUsage StructuralWallUsage { get ; }` |

@@ -1,14 +1,14 @@
 ---
 type: SweptBlend
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 11
+version: 2026
+members: 10
 tags: [revit-api, class]
 ---
 
 # SweptBlend
 
-`Autodesk.Revit.DB.SweptBlend` · Revit 2024 · 11 members
+`Autodesk.Revit.DB.SweptBlend` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@ tags: [revit-api, class]
 | Property | BottomProfile | — | `public CurveArrArray BottomProfile { get ; }` |
 | Property | BottomProfileSymbol | — | `public FamilySymbolProfile BottomProfileSymbol { get ; }` |
 | Property | BottomSketch | — | `public Sketch BottomSketch { get ; }` |
-| Property | Parameter | — | `` |
 | Property | PathSketch | — | `public Sketch PathSketch { get ; }` |
 | Property | SelectedPath | — | `public Curve SelectedPath { get ; }` |
 | Property | TopProfile | — | `public CurveArrArray TopProfile { get ; }` |

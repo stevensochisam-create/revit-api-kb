@@ -1,20 +1,21 @@
 ---
 type: ImagePlacementOptions
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 6
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # ImagePlacementOptions
 
-`Autodesk.Revit.DB.ImagePlacementOptions` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.ImagePlacementOptions` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ImagePlacementOptions | — | `` |
-| Constructor | ImagePlacementOptions | 2020 | `public ImagePlacementOptions ()` |
+| Constructor | ImagePlacementOptions | — | `public ImagePlacementOptions ()` |
+| Constructor | ImagePlacementOptions(XYZ, BoxPlacement) | — | `public ImagePlacementOptions ( XYZ location , BoxPlacement placementPoint )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Location | 2020 | `public XYZ Location { get ; set ; }` |
-| Property | PlacementPoint | 2020 | `public BoxPlacement PlacementPoint { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Location | — | `public XYZ Location { get ; set ; }` |
+| Property | PlacementPoint | — | `public BoxPlacement PlacementPoint { get ; set ; }` |

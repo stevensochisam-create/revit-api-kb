@@ -1,25 +1,25 @@
 ---
 type: IFCExtrusionData
 namespace: Autodesk.Revit.DB.IFC
-version: 2024
+version: 2026
 members: 11
 tags: [revit-api, class]
 ---
 
 # IFCExtrusionData
 
-`Autodesk.Revit.DB.IFC.IFCExtrusionData` · Revit 2024 · 11 members
+`Autodesk.Revit.DB.IFC.IFCExtrusionData` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | IFCExtrusionData | 2012 | `public IFCExtrusionData ()` |
-| Method | AddLoop | 2012 | `public void AddLoop ( CurveLoop pLoop )` |
-| Method | ClearLoops | 2012 | `public void ClearLoops ()` |
+| Constructor | IFCExtrusionData | — | `public IFCExtrusionData ()` |
+| Method | AddLoop | — | `public void AddLoop ( CurveLoop pLoop )` |
+| Method | ClearLoops | — | `public void ClearLoops ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetLoops | 2012 | `public IList < CurveLoop > GetLoops ()` |
-| Method | IsValid | 2012 | `public bool IsValid ()` |
-| Method | RemoveLoopAt | 2012 | `public void RemoveLoopAt ( int index )` |
-| Property | ExtrusionBasis | 2012 | `public IFCExtrusionBasis ExtrusionBasis { get ; set ; }` |
-| Property | ExtrusionDirection | 2012 | `public XYZ ExtrusionDirection { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | ScaledExtrusionLength | 2012 | `public double ScaledExtrusionLength { get ; set ; }` |
+| Method | GetLoops | — | `public IList < CurveLoop > GetLoops ()` |
+| Method | IsValid | — | `public bool IsValid ()` |
+| Method | RemoveLoopAt | — | `public void RemoveLoopAt ( int index )` |
+| Property | ExtrusionBasis | — | `public IFCExtrusionBasis ExtrusionBasis { get ; set ; }` |
+| Property | ExtrusionDirection | — | `public XYZ ExtrusionDirection { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | ScaledExtrusionLength | — | `public double ScaledExtrusionLength { get ; set ; }` |

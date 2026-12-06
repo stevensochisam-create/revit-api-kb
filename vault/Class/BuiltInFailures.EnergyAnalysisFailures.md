@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.EnergyAnalysisFailures
 namespace: 
-version: 2024
+version: 2026
 members: 28
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.EnergyAnalysisFailures
 
-`.BuiltInFailures.EnergyAnalysisFailures` · Revit 2024 · 28 members
+`.BuiltInFailures.EnergyAnalysisFailures` · Revit 2026 · 28 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

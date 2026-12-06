@@ -1,21 +1,23 @@
 ---
 type: RuledSurface
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 7
+version: 2026
+members: 9
 tags: [revit-api, class]
 ---
 
 # RuledSurface
 
-`Autodesk.Revit.DB.RuledSurface` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.RuledSurface` · Revit 2026 · 9 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Create | — | `` |
-| Method | GetFirstProfileCurve | 2017 | `public Curve GetFirstProfileCurve ()` |
-| Method | GetFirstProfilePoint | 2017 | `public XYZ GetFirstProfilePoint ()` |
-| Method | GetSecondProfileCurve | 2017 | `public Curve GetSecondProfileCurve ()` |
-| Method | GetSecondProfilePoint | 2017 | `public XYZ GetSecondProfilePoint ()` |
-| Method | HasFirstProfilePoint | 2018 | `public bool HasFirstProfilePoint ()` |
-| Method | HasSecondProfilePoint | 2018 | `public bool HasSecondProfilePoint ()` |
+| Method | Create(Curve, Curve) | — | `public static Surface Create ( Curve profileCurve1 , Curve profileCurve2 )` |
+| Method | Create(Curve, XYZ) | — | `public static Surface Create ( Curve profileCurve , XYZ point )` |
+| Method | GetFirstProfileCurve | — | `public Curve GetFirstProfileCurve ()` |
+| Method | GetFirstProfilePoint | — | `public XYZ GetFirstProfilePoint ()` |
+| Method | GetSecondProfileCurve | — | `public Curve GetSecondProfileCurve ()` |
+| Method | GetSecondProfilePoint | — | `public XYZ GetSecondProfilePoint ()` |
+| Method | HasFirstProfilePoint | — | `public bool HasFirstProfilePoint ()` |
+| Method | HasSecondProfilePoint | — | `public bool HasSecondProfilePoint ()` |

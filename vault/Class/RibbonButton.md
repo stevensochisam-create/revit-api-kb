@@ -1,14 +1,14 @@
 ---
 type: RibbonButton
 namespace: Autodesk.Revit.UI
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # RibbonButton
 
-`Autodesk.Revit.UI.RibbonButton` · Revit 2024 · 3 members
+`Autodesk.Revit.UI.RibbonButton` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

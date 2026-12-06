@@ -1,18 +1,18 @@
 ---
 type: InitialColor
 namespace: Autodesk.Revit.DB.Lighting
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # InitialColor
 
-`Autodesk.Revit.DB.Lighting.InitialColor` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.Lighting.InitialColor` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Clone | 2013 | `public InitialColor Clone ()` |
+| Method | Clone | — | `public InitialColor Clone ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | TemperatureValue | 2013 | `public double TemperatureValue { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | TemperatureValue | — | `public double TemperatureValue { get ; }` |

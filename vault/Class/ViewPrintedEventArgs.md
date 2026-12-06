@@ -1,17 +1,17 @@
 ---
 type: ViewPrintedEventArgs
 namespace: Autodesk.Revit.DB.Events
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # ViewPrintedEventArgs
 
-`Autodesk.Revit.DB.Events.ViewPrintedEventArgs` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Events.ViewPrintedEventArgs` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | Index | 2010 | `public int Index { get ; }` |
-| Property | TotalViews | 2010 | `public int TotalViews { get ; }` |
-| Property | View | 2010 | `public View View { get ; }` |
+| Property | Index | — | `public int Index { get ; }` |
+| Property | TotalViews | — | `public int TotalViews { get ; }` |
+| Property | View | — | `public View View { get ; }` |

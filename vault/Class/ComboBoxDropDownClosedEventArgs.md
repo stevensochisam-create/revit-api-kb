@@ -1,14 +1,14 @@
 ---
 type: ComboBoxDropDownClosedEventArgs
 namespace: Autodesk.Revit.UI.Events
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # ComboBoxDropDownClosedEventArgs
 
-`Autodesk.Revit.UI.Events.ComboBoxDropDownClosedEventArgs` · Revit 2024 · 1 members
+`Autodesk.Revit.UI.Events.ComboBoxDropDownClosedEventArgs` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

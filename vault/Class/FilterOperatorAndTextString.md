@@ -1,18 +1,18 @@
 ---
 type: FilterOperatorAndTextString
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # FilterOperatorAndTextString
 
-`Autodesk.Revit.DB.FilterOperatorAndTextString` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.FilterOperatorAndTextString` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | FilterOperatorStr | 2019 | `public string FilterOperatorStr { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | OperatorType | 2019 | `public ScheduleFilterType OperatorType { get ; }` |
+| Property | FilterOperatorStr | — | `public string FilterOperatorStr { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | OperatorType | — | `public ScheduleFilterType OperatorType { get ; }` |

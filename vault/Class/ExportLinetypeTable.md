@@ -1,14 +1,14 @@
 ---
 type: ExportLinetypeTable
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 15
 tags: [revit-api, class]
 ---
 
 # ExportLinetypeTable
 
-`Autodesk.Revit.DB.ExportLinetypeTable` · Revit 2024 · 15 members
+`Autodesk.Revit.DB.ExportLinetypeTable` · Revit 2026 · 15 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -25,5 +25,5 @@ tags: [revit-api, class]
 | Method | GetValues | — | `public IList < ExportLinetypeInfo > GetValues ()` |
 | Method | Remove | — | `public void Remove ( ExportLinetypeKey exportLinetypeKey )` |
 | Property | Count | — | `public int Count { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Item | 2014 | `public ExportLinetypeInfo this [ ExportLinetypeKey linetypeKey ] { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Item | — | `public ExportLinetypeInfo this [ ExportLinetypeKey linetypeKey ] { get ; set ; }` |

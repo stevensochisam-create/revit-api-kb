@@ -1,17 +1,17 @@
 ---
 type: IPipeFittingAndAccessoryPressureDropServer
 namespace: Autodesk.Revit.DB.Plumbing
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # IPipeFittingAndAccessoryPressureDropServer
 
-`Autodesk.Revit.DB.Plumbing.IPipeFittingAndAccessoryPressureDropServer` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Plumbing.IPipeFittingAndAccessoryPressureDropServer` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Calculate | 2014 | `bool Calculate ( PipeFittingAndAccessoryPressureDropData data )` |
-| Method | GetDataSchema | 2014 | `Schema GetDataSchema ()` |
-| Method | IsApplicable | 2014 | `bool IsApplicable ( PipeFittingAndAccessoryPressureDropData data )` |
+| Method | Calculate | — | `bool Calculate ( PipeFittingAndAccessoryPressureDropData data )` |
+| Method | GetDataSchema | — | `Schema GetDataSchema ()` |
+| Method | IsApplicable | — | `bool IsApplicable ( PipeFittingAndAccessoryPressureDropData data )` |

@@ -1,15 +1,15 @@
 ---
 type: FieldDomainPointsByXYZ
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # FieldDomainPointsByXYZ
 
-`Autodesk.Revit.DB.Analysis.FieldDomainPointsByXYZ` · Revit 2024 · 1 members
+`Autodesk.Revit.DB.Analysis.FieldDomainPointsByXYZ` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | FieldDomainPointsByXYZ | 2011 | `public FieldDomainPointsByXYZ ( IList < XYZ > points )` |
+| Constructor | FieldDomainPointsByXYZ | — | `public FieldDomainPointsByXYZ ( IList < XYZ > points )` |

@@ -1,24 +1,25 @@
 ---
 type: DuctFittingAndAccessoryData
 namespace: Autodesk.Revit.DB.Mechanical
-version: 2024
-members: 10
+version: 2026
+members: 11
 tags: [revit-api, class]
 ---
 
 # DuctFittingAndAccessoryData
 
-`Autodesk.Revit.DB.Mechanical.DuctFittingAndAccessoryData` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.Mechanical.DuctFittingAndAccessoryData` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetAllConnectorData | 2014 | `public IList < DuctFittingAndAccessoryConnectorData > GetAllConnectorData ()` |
-| Method | GetEntity | 2014 | `public Entity GetEntity ()` |
-| Method | GetFamilyInstanceId | 2014 | `public ElementId GetFamilyInstanceId ()` |
-| Property | AirViscosity | 2014 | `public double AirViscosity { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Origin | 2014 | `public XYZ Origin { get ; }` |
-| Property | PartType | 2014 | `public PartType PartType { get ; }` |
-| Property | ServerGUID | 2014 | `public Guid ServerGUID { get ; }` |
-| Property | SystemClassification | 2014 | `public MEPSystemClassification SystemClassification { get ; }` |
+| Method | GetAllConnectorData | — | `public IList < DuctFittingAndAccessoryConnectorData > GetAllConnectorData ()` |
+| Method | GetEntity | — | `public Entity GetEntity ()` |
+| Method | GetFamilyInstanceId | — | `public ElementId GetFamilyInstanceId ()` |
+| Property | Density | — | `public double Density { get ; }` |
+| Property | DynamicViscosity | — | `public double DynamicViscosity { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Origin | — | `public XYZ Origin { get ; }` |
+| Property | PartType | — | `public PartType PartType { get ; }` |
+| Property | ServerGUID | — | `public Guid ServerGUID { get ; }` |
+| Property | SystemClassification | — | `public MEPSystemClassification SystemClassification { get ; }` |

@@ -1,22 +1,24 @@
 ---
 type: GeometryInstance
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 8
+version: 2026
+members: 10
 tags: [revit-api, class]
 ---
 
 # GeometryInstance
 
-`Autodesk.Revit.DB.GeometryInstance` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.GeometryInstance` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetDocument | 2023 | `public Document GetDocument ()` |
+| Method | GetDocument | — | `public Document GetDocument ()` |
 | Method | GetInstanceGeometry | — | `` |
 | Method | GetInstanceGeometry | — | `public GeometryElement GetInstanceGeometry ()` |
+| Method | GetInstanceGeometry(Transform) | — | `public GeometryElement GetInstanceGeometry ( Transform transform )` |
 | Method | GetSymbolGeometry | — | `` |
 | Method | GetSymbolGeometry | — | `public GeometryElement GetSymbolGeometry ()` |
-| Method | GetSymbolGeometryId | 2023 | `public SymbolGeometryId GetSymbolGeometryId ()` |
+| Method | GetSymbolGeometry(Transform) | — | `public GeometryElement GetSymbolGeometry ( Transform transform )` |
+| Method | GetSymbolGeometryId | — | `public SymbolGeometryId GetSymbolGeometryId ()` |
 | Property | SymbolGeometry | — | `public GeometryElement SymbolGeometry { get ; }` |
 | Property | Transform | — | `public Transform Transform { get ; }` |

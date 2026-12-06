@@ -1,17 +1,16 @@
 ---
 type: StairsLandingType
 namespace: Autodesk.Revit.DB.Architecture
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # StairsLandingType
 
-`Autodesk.Revit.DB.Architecture.StairsLandingType` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Architecture.StairsLandingType` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | IsMonolithic | 2013 | `public bool IsMonolithic { get ; }` |
-| Property | Parameter | — | `` |
-| Property | Thickness | 2013 | `public double Thickness { get ; set ; }` |
+| Property | IsMonolithic | — | `public bool IsMonolithic { get ; }` |
+| Property | Thickness | — | `public double Thickness { get ; set ; }` |

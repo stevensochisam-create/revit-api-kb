@@ -1,14 +1,14 @@
 ---
 type: HostedSweep
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 14
+version: 2026
+members: 13
 tags: [revit-api, class]
 ---
 
 # HostedSweep
 
-`Autodesk.Revit.DB.HostedSweep` · Revit 2024 · 14 members
+`Autodesk.Revit.DB.HostedSweep` · Revit 2026 · 13 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -22,7 +22,6 @@ tags: [revit-api, class]
 | Property | HorizontalFlipped | — | `public bool HorizontalFlipped { get ; }` |
 | Property | HorizontalOffset | — | `public double HorizontalOffset { get ; set ; }` |
 | Property | Length | — | `public double Length { get ; }` |
-| Property | Parameter | — | `` |
 | Property | ReferenceCurve | — | `public Curve this [ Reference targetRef ] { get ; }` |
 | Property | VerticalFlipped | — | `public bool VerticalFlipped { get ; }` |
 | Property | VerticalOffset | — | `public double VerticalOffset { get ; set ; }` |

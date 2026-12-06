@@ -1,15 +1,15 @@
 ---
 type: ViewsExportedByContextEventArgs
 namespace: Autodesk.Revit.DB.Events
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # ViewsExportedByContextEventArgs
 
-`Autodesk.Revit.DB.Events.ViewsExportedByContextEventArgs` · Revit 2024 · 1 members
+`Autodesk.Revit.DB.Events.ViewsExportedByContextEventArgs` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetViewIds | 2021 | `public IList < ElementId > GetViewIds ()` |
+| Method | GetViewIds | — | `public IList < ElementId > GetViewIds ()` |

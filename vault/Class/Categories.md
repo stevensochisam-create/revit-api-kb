@@ -1,14 +1,14 @@
 ---
 type: Categories
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 9
+version: 2026
+members: 11
 tags: [revit-api, class]
 ---
 
 # Categories
 
-`Autodesk.Revit.DB.Categories` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.Categories` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -20,4 +20,6 @@ tags: [revit-api, class]
 | Method | ReverseIterator | — | `public override CategoryNameMapIterator ReverseIterator ()` |
 | Property | IsEmpty | — | `public override bool IsEmpty { get ; }` |
 | Property | Item | — | `` |
+| Property | Item(BuiltInCategory) | — | `public virtual Category this [ BuiltInCategory categoryId ] { get ; }` |
+| Property | Item(String) | — | `public override Category this [ string name ] { get ; set ; }` |
 | Property | Size | — | `public override int Size { get ; }` |

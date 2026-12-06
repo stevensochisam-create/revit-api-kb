@@ -1,16 +1,17 @@
 ---
 type: SKPImportOptions
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 2
+version: 2026
+members: 3
 tags: [revit-api, class]
 ---
 
 # SKPImportOptions
 
-`Autodesk.Revit.DB.SKPImportOptions` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.SKPImportOptions` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | SKPImportOptions | — | `` |
-| Constructor | SKPImportOptions | 2014 | `public SKPImportOptions ()` |
+| Constructor | SKPImportOptions | — | `public SKPImportOptions ()` |
+| Constructor | SKPImportOptions(SKPImportOptions) | — | `public SKPImportOptions ( SKPImportOptions option )` |

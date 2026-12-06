@@ -1,23 +1,23 @@
 ---
 type: Transform
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 24
 tags: [revit-api, class]
 ---
 
 # Transform
 
-`Autodesk.Revit.DB.Transform` · Revit 2024 · 24 members
+`Autodesk.Revit.DB.Transform` · Revit 2026 · 24 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | Transform | — | `public Transform ( Transform source )` |
 | Method | AlmostEqual | — | `public bool AlmostEqual ( Transform right )` |
-| Method | CreateReflection | 2014 | `public static Transform CreateReflection ( Plane plane )` |
-| Method | CreateRotation | 2014 | `public static Transform CreateRotation ( XYZ axis , double angle )` |
-| Method | CreateRotationAtPoint | 2014 | `public static Transform CreateRotationAtPoint ( XYZ axis , double angle , XYZ origin )` |
-| Method | CreateTranslation | 2014 | `public static Transform CreateTranslation ( XYZ vector )` |
+| Method | CreateReflection | — | `public static Transform CreateReflection ( Plane plane )` |
+| Method | CreateRotation | — | `public static Transform CreateRotation ( XYZ axis , double angle )` |
+| Method | CreateRotationAtPoint | — | `public static Transform CreateRotationAtPoint ( XYZ axis , double angle , XYZ origin )` |
+| Method | CreateTranslation | — | `public static Transform CreateTranslation ( XYZ vector )` |
 | Method | Multiply | — | `public Transform Multiply ( Transform right )` |
 | Method | OfPoint | — | `public XYZ OfPoint ( XYZ point )` |
 | Method | OfVector | — | `public XYZ OfVector ( XYZ vec )` |

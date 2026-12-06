@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.SlantedColumnFailures
 namespace: 
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.SlantedColumnFailures
 
-`.BuiltInFailures.SlantedColumnFailures` · Revit 2024 · 3 members
+`.BuiltInFailures.SlantedColumnFailures` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

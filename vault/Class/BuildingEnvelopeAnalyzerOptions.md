@@ -1,20 +1,20 @@
 ---
 type: BuildingEnvelopeAnalyzerOptions
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # BuildingEnvelopeAnalyzerOptions
 
-`Autodesk.Revit.DB.Analysis.BuildingEnvelopeAnalyzerOptions` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.Analysis.BuildingEnvelopeAnalyzerOptions` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | BuildingEnvelopeAnalyzerOptions | 2015 | `public BuildingEnvelopeAnalyzerOptions ()` |
+| Constructor | BuildingEnvelopeAnalyzerOptions | — | `public BuildingEnvelopeAnalyzerOptions ()` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | AnalyzeEnclosedSpaceVolumes | 2015 | `public bool AnalyzeEnclosedSpaceVolumes { get ; set ; }` |
-| Property | GridCellSize | 2015 | `public double GridCellSize { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | OptimizeGridCellSize | 2015 | `public bool OptimizeGridCellSize { get ; set ; }` |
+| Property | AnalyzeEnclosedSpaceVolumes | — | `public bool AnalyzeEnclosedSpaceVolumes { get ; set ; }` |
+| Property | GridCellSize | — | `public double GridCellSize { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | OptimizeGridCellSize | — | `public bool OptimizeGridCellSize { get ; set ; }` |

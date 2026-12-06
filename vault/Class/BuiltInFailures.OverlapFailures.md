@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.OverlapFailures
 namespace: 
-version: 2024
+version: 2026
 members: 21
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.OverlapFailures
 
-`.BuiltInFailures.OverlapFailures` · Revit 2024 · 21 members
+`.BuiltInFailures.OverlapFailures` · Revit 2026 · 21 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

@@ -1,14 +1,14 @@
 ---
 type: PointOnEdge
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # PointOnEdge
 
-`Autodesk.Revit.DB.PointOnEdge` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.PointOnEdge` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

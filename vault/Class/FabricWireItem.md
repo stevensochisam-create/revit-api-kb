@@ -1,21 +1,21 @@
 ---
 type: FabricWireItem
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # FabricWireItem
 
-`Autodesk.Revit.DB.Structure.FabricWireItem` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.Structure.FabricWireItem` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Create | 2018 | `public static FabricWireItem Create ( double distance , double wireLength , ElementId wireType , double wireOffset )` |
+| Method | Create | — | `public static FabricWireItem Create ( double distance , double wireLength , ElementId wireType , double wireOffset )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | Distance | 2017 | `public double Distance { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | OffsetAlongWire | 2018 | `public double OffsetAlongWire { get ; set ; }` |
-| Property | WireLength | 2017 | `public double WireLength { get ; set ; }` |
-| Property | WireType | 2017 | `public ElementId WireType { get ; set ; }` |
+| Property | Distance | — | `public double Distance { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | OffsetAlongWire | — | `public double OffsetAlongWire { get ; set ; }` |
+| Property | WireLength | — | `public double WireLength { get ; set ; }` |
+| Property | WireType | — | `public ElementId WireType { get ; set ; }` |

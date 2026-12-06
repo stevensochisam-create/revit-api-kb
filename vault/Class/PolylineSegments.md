@@ -1,23 +1,23 @@
 ---
 type: PolylineSegments
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 9
 tags: [revit-api, class]
 ---
 
 # PolylineSegments
 
-`Autodesk.Revit.DB.PolylineSegments` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.PolylineSegments` · Revit 2026 · 9 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetVertices | 2016 | `public IList < XYZ > GetVertices ()` |
-| Property | EndLocalParameter | 2016 | `public double EndLocalParameter { get ; }` |
-| Property | EndParameter | 2016 | `public double EndParameter { get ; }` |
-| Property | IsFilled | 2016 | `public bool IsFilled { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | LineProperties | 2016 | `public LineProperties LineProperties { get ; }` |
-| Property | StartLocalParameter | 2016 | `public double StartLocalParameter { get ; }` |
-| Property | StartParameter | 2016 | `public double StartParameter { get ; }` |
+| Method | GetVertices | — | `public IList < XYZ > GetVertices ()` |
+| Property | EndLocalParameter | — | `public double EndLocalParameter { get ; }` |
+| Property | EndParameter | — | `public double EndParameter { get ; }` |
+| Property | IsFilled | — | `public bool IsFilled { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | LineProperties | — | `public LineProperties LineProperties { get ; }` |
+| Property | StartLocalParameter | — | `public double StartLocalParameter { get ; }` |
+| Property | StartParameter | — | `public double StartParameter { get ; }` |

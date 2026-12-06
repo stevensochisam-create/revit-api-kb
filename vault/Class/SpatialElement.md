@@ -1,24 +1,25 @@
 ---
 type: SpatialElement
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 10
+version: 2026
+members: 11
 tags: [revit-api, class]
 ---
 
 # SpatialElement
 
-`Autodesk.Revit.DB.SpatialElement` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.SpatialElement` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetBoundarySegments | 2012 | `public IList < IList < BoundarySegment >> GetBoundarySegments ( SpatialElementBoundaryOptions options )` |
-| Method | GetSpatialElementDomainData | 2023 | `public SpatialElementDomainData GetSpatialElementDomainData ()` |
+| Method | GetBoundarySegments | — | `public IList < IList < BoundarySegment >> GetBoundarySegments ( SpatialElementBoundaryOptions options )` |
+| Method | GetDefaultLocation | — | `public XYZ GetDefaultLocation ()` |
+| Method | GetSpatialElementDomainData | — | `public SpatialElementDomainData GetSpatialElementDomainData ()` |
+| Method | Recenter | — | `public void Recenter ()` |
 | Property | Area | — | `public double Area { get ; }` |
 | Property | Level | — | `public Level Level { get ; }` |
 | Property | Location | — | `public override Location Location { get ; }` |
 | Property | Name | — | `public override string Name { set ; }` |
 | Property | Number | — | `public string Number { get ; set ; }` |
-| Property | Parameter | — | `` |
 | Property | Perimeter | — | `public double Perimeter { get ; }` |
-| Property | SpatialElementType | 2023 | `public SpatialElementType SpatialElementType { get ; }` |
+| Property | SpatialElementType | — | `public SpatialElementType SpatialElementType { get ; }` |

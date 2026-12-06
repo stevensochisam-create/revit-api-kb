@@ -1,14 +1,14 @@
 ---
 type: ParameterSet
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # ParameterSet
 
-`Autodesk.Revit.DB.ParameterSet` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.ParameterSet` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

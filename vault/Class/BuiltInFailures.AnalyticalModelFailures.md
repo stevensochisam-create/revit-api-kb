@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.AnalyticalModelFailures
 namespace: 
-version: 2024
-members: 41
+version: 2026
+members: 42
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.AnalyticalModelFailures
 
-`.BuiltInFailures.AnalyticalModelFailures` · Revit 2024 · 41 members
+`.BuiltInFailures.AnalyticalModelFailures` · Revit 2026 · 42 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -40,6 +40,7 @@ tags: [revit-api, class]
 | Property | CannotMakeAnalyticalGeometry | — | `public static FailureDefinitionId CannotMakeAnalyticalGeometry { get ; }` |
 | Property | CannotSlantAnalyticalWallError | — | `public static FailureDefinitionId CannotSlantAnalyticalWallError { get ; }` |
 | Property | ContextualAnalyticalModelModeNotEnabled | — | `public static FailureDefinitionId ContextualAnalyticalModelModeNotEnabled { get ; }` |
+| Property | EnterPositiveValueLessThan | — | `public static FailureDefinitionId EnterPositiveValueLessThan { get ; }` |
 | Property | HighestAssociatedLevelBelowLowestAssociatedLevel | — | `public static FailureDefinitionId HighestAssociatedLevelBelowLowestAssociatedLevel { get ; }` |
 | Property | LoadsMayBeNotUpToDate | — | `public static FailureDefinitionId LoadsMayBeNotUpToDate { get ; }` |
 | Property | LowestAssociatedLevelAboveHighestAssociatedLevel | — | `public static FailureDefinitionId LowestAssociatedLevelAboveHighestAssociatedLevel { get ; }` |

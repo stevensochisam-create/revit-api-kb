@@ -1,18 +1,21 @@
 ---
 type: Form
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 41
+version: 2026
+members: 45
 tags: [revit-api, class]
 ---
 
 # Form
 
-`Autodesk.Revit.DB.Form` · Revit 2024 · 41 members
+`Autodesk.Revit.DB.Form` · Revit 2026 · 45 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | AddEdge | — | `` |
+| Method | AddEdge(Reference, Double, Reference, Double) | — | `public void AddEdge ( Reference startEdgeReference , double startParam , Reference endEdgeReference , double endParam )` |
+| Method | AddEdge(Reference, Reference) | — | `public void AddEdge ( Reference startPointReference , Reference endPointReference )` |
+| Method | AddEdge(Reference, XYZ) | — | `public void AddEdge ( Reference faceReference , XYZ point )` |
 | Method | AddProfile | — | `public int AddProfile ( Reference edgeReference , double param )` |
 | Method | CanManipulateProfile | — | `public bool CanManipulateProfile ( int profileIndex )` |
 | Method | CanManipulateSubElement | — | `public bool CanManipulateSubElement ( Reference subElementReference )` |
@@ -37,6 +40,8 @@ tags: [revit-api, class]
 | Method | MoveProfile | — | `public void MoveProfile ( int profileIndex , XYZ offset )` |
 | Method | MoveSubElement | — | `public void MoveSubElement ( Reference subElementReference , XYZ offset )` |
 | Method | Rehost | — | `` |
+| Method | Rehost(Reference, XYZ) | — | `public void Rehost ( Reference hostRef , XYZ location )` |
+| Method | Rehost(SketchPlane, XYZ) | — | `public void Rehost ( SketchPlane sketchPlane , XYZ location )` |
 | Method | RotateProfile | — | `public void RotateProfile ( int profileIndex , Line axis , double angle )` |
 | Method | RotateSubElement | — | `public void RotateSubElement ( Reference subElementReference , Line axis , double angle )` |
 | Method | ScaleProfile | — | `public void ScaleProfile ( int profileIndex , double factor , XYZ origin )` |
@@ -47,7 +52,6 @@ tags: [revit-api, class]
 | Property | HasOneOrMoreReferenceProfiles | — | `public bool HasOneOrMoreReferenceProfiles { get ; }` |
 | Property | HasOpenGeometry | — | `public bool HasOpenGeometry { get ; }` |
 | Property | IsInXRayMode | — | `public bool IsInXRayMode { get ; set ; }` |
-| Property | Parameter | — | `` |
 | Property | PathCurveCount | — | `public int PathCurveCount { get ; }` |
 | Property | PathCurveReference | — | `public Reference this [ int curveIndex ] { get ; }` |
 | Property | ProfileCount | — | `public int ProfileCount { get ; }` |

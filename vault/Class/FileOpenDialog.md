@@ -1,16 +1,16 @@
 ---
 type: FileOpenDialog
 namespace: Autodesk.Revit.UI
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # FileOpenDialog
 
-`Autodesk.Revit.UI.FileOpenDialog` · Revit 2024 · 2 members
+`Autodesk.Revit.UI.FileOpenDialog` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | FileOpenDialog | 2017 | `public FileOpenDialog ( string filter )` |
-| Property | ShowPreview | 2017 | `public bool ShowPreview { get ; set ; }` |
+| Constructor | FileOpenDialog | — | `public FileOpenDialog ( string filter )` |
+| Property | ShowPreview | — | `public bool ShowPreview { get ; set ; }` |

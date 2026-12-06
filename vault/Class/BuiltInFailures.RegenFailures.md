@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.RegenFailures
 namespace: 
-version: 2024
+version: 2026
 members: 22
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.RegenFailures
 
-`.BuiltInFailures.RegenFailures` · Revit 2024 · 22 members
+`.BuiltInFailures.RegenFailures` · Revit 2026 · 22 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

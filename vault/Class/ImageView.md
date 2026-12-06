@@ -1,18 +1,16 @@
 ---
 type: ImageView
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 4
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # ImageView
 
-`Autodesk.Revit.DB.ImageView` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.ImageView` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | Create | 2020 | `public static ImageView Create ( Document document , ImageTypeOptions options )` |
-| Method | Print | — | `` |
+| Method | Create | — | `public static ImageView Create ( Document document , ImageTypeOptions options )` |
 | Property | ImageInstanceId | — | `public ElementId ImageInstanceId { get ; }` |
-| Property | Parameter | — | `` |

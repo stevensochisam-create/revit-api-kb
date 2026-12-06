@@ -1,21 +1,22 @@
 ---
 type: ScheduleSheetInstance
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 7
+version: 2026
+members: 8
 tags: [revit-api, class]
 ---
 
 # ScheduleSheetInstance
 
-`Autodesk.Revit.DB.ScheduleSheetInstance` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.ScheduleSheetInstance` · Revit 2026 · 8 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Create | — | `` |
-| Property | IsTitleblockRevisionSchedule | 2013 | `public bool IsTitleblockRevisionSchedule { get ; }` |
-| Property | Parameter | — | `` |
-| Property | Point | 2013 | `public XYZ Point { get ; set ; }` |
-| Property | Rotation | 2013 | `public ViewportRotation Rotation { get ; set ; }` |
-| Property | ScheduleId | 2013 | `public ElementId ScheduleId { get ; }` |
-| Property | SegmentIndex | 2022.1 | `public int SegmentIndex { get ; set ; }` |
+| Method | Create(Document, ElementId, ElementId, XYZ) | — | `public static ScheduleSheetInstance Create ( Document document , ElementId viewSheetId , ElementId scheduleId , XYZ origin )` |
+| Method | Create(Document, ElementId, ElementId, XYZ, Int32) | — | `public static ScheduleSheetInstance Create ( Document document , ElementId viewSheetId , ElementId scheduleId , XYZ origin , int segmentIndex )` |
+| Property | IsTitleblockRevisionSchedule | — | `public bool IsTitleblockRevisionSchedule { get ; }` |
+| Property | Point | — | `public XYZ Point { get ; set ; }` |
+| Property | Rotation | — | `public ViewportRotation Rotation { get ; set ; }` |
+| Property | ScheduleId | — | `public ElementId ScheduleId { get ; }` |
+| Property | SegmentIndex | — | `public int SegmentIndex { get ; set ; }` |

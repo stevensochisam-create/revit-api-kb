@@ -1,16 +1,18 @@
 ---
 type: InitialLuminousIntensity
 namespace: Autodesk.Revit.DB.Lighting
-version: 2024
-members: 2
+version: 2026
+members: 4
 tags: [revit-api, class]
 ---
 
 # InitialLuminousIntensity
 
-`Autodesk.Revit.DB.Lighting.InitialLuminousIntensity` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.Lighting.InitialLuminousIntensity` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | InitialLuminousIntensity | — | `` |
-| Property | Luminosity | 2013 | `public double Luminosity { get ; set ; }` |
+| Constructor | InitialLuminousIntensity(Double) | — | `public InitialLuminousIntensity ( double luminosity )` |
+| Constructor | InitialLuminousIntensity(InitialLuminousIntensity) | — | `public InitialLuminousIntensity ( InitialLuminousIntensity other )` |
+| Property | Luminosity | — | `public double Luminosity { get ; set ; }` |

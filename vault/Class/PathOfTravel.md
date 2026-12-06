@@ -1,34 +1,41 @@
 ---
 type: PathOfTravel
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 20
+version: 2026
+members: 27
 tags: [revit-api, class]
 ---
 
 # PathOfTravel
 
-`Autodesk.Revit.DB.Analysis.PathOfTravel` · Revit 2024 · 20 members
+`Autodesk.Revit.DB.Analysis.PathOfTravel` · Revit 2026 · 27 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Create | — | `` |
+| Method | Create(View, XYZ, XYZ) | — | `public static PathOfTravel Create ( View DBView , XYZ pathStart , XYZ pathEnd )` |
+| Method | Create(View, XYZ, XYZ, PathOfTravelCalculationStatus) | — | `public static PathOfTravel Create ( View DBView , XYZ pathStart , XYZ pathEnd , out PathOfTravelCalculationStatus resultStatus )` |
 | Method | CreateMapped | — | `` |
+| Method | CreateMapped(View, IList<XYZ>, IList<XYZ>) | — | `public static IList < PathOfTravel > CreateMapped ( View DBView , IList < XYZ > pathStarts , IList < XYZ > pathEnds )` |
+| Method | CreateMapped(View, IList<XYZ>, IList<XYZ>, IList<PathOfTravelCalculationStatus>) | — | `public static IList < PathOfTravel > CreateMapped ( View DBView , IList < XYZ > pathStarts , IList < XYZ > pathEnds , out IList < PathOfTravelCalculationStatus > resultStatus )` |
 | Method | CreateMultiple | — | `` |
-| Method | FindEndsOfShortestPaths | 2020.2 | `public static IList < XYZ > FindEndsOfShortestPaths ( View DBView , IList < XYZ > destinationPoints , IList < XYZ > startPoints )` |
-| Method | FindShortestPaths | 2021 | `public static IList < IList < XYZ >> FindShortestPaths ( View DBView , IList < XYZ > destinationPoints , IList < XYZ > startPoints )` |
-| Method | FindStartsOfLongestPathsFromRooms | 2020.2 | `public static IList < XYZ > FindStartsOfLongestPathsFromRooms ( View DBView , IList < XYZ > destinationPoints )` |
-| Method | GetCurves | 2020 | `public IList < Curve > GetCurves ()` |
-| Method | GetWaypoints | 2020.2 | `public IList < XYZ > GetWaypoints ()` |
-| Method | InsertWaypoint | 2020.2 | `public void InsertWaypoint ( XYZ waypoint , int index )` |
-| Method | IsInRevealObstaclesMode | 2020.1 | `public static bool IsInRevealObstaclesMode ( View DBView )` |
-| Method | RemoveWaypoint | 2020.2 | `public void RemoveWaypoint ( int index )` |
-| Method | SetRevealObstaclesMode | 2020.1 | `public static PathOfTravelCalculationStatus SetRevealObstaclesMode ( View DBView , bool newState )` |
-| Method | SetWaypoint | 2020.2 | `public void SetWaypoint ( XYZ waypoint , int index )` |
-| Method | Update | 2020 | `public PathOfTravelCalculationStatus Update ()` |
+| Method | CreateMultiple(View, IList<XYZ>, IList<XYZ>) | — | `public static IList < PathOfTravel > CreateMultiple ( View DBView , IList < XYZ > pathStarts , IList < XYZ > pathEnds )` |
+| Method | CreateMultiple(View, IList<XYZ>, IList<XYZ>, IList<PathOfTravelCalculationStatus>) | — | `public static IList < PathOfTravel > CreateMultiple ( View DBView , IList < XYZ > pathStarts , IList < XYZ > pathEnds , out IList < PathOfTravelCalculationStatus > resultStatus )` |
+| Method | FindEndsOfShortestPaths | — | `public static IList < XYZ > FindEndsOfShortestPaths ( View DBView , IList < XYZ > destinationPoints , IList < XYZ > startPoints )` |
+| Method | FindShortestPaths | — | `public static IList < IList < XYZ >> FindShortestPaths ( View DBView , IList < XYZ > destinationPoints , IList < XYZ > startPoints )` |
+| Method | FindStartsOfLongestPathsFromRooms | — | `public static IList < XYZ > FindStartsOfLongestPathsFromRooms ( View DBView , IList < XYZ > destinationPoints )` |
+| Method | GetCurves | — | `public IList < Curve > GetCurves ()` |
+| Method | GetWaypoints | — | `public IList < XYZ > GetWaypoints ()` |
+| Method | InsertWaypoint | — | `public void InsertWaypoint ( XYZ waypoint , int index )` |
+| Method | IsInRevealObstaclesMode | — | `public static bool IsInRevealObstaclesMode ( View DBView )` |
+| Method | RemoveWaypoint | — | `public void RemoveWaypoint ( int index )` |
+| Method | SetRevealObstaclesMode | — | `public static PathOfTravelCalculationStatus SetRevealObstaclesMode ( View DBView , bool newState )` |
+| Method | SetWaypoint | — | `public void SetWaypoint ( XYZ waypoint , int index )` |
+| Method | Update | — | `public PathOfTravelCalculationStatus Update ()` |
 | Method | UpdateMultiple | — | `` |
-| Property | LineStyle | 2020 | `public ElementId LineStyle { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | PathEnd | 2020 | `public XYZ PathEnd { get ; set ; }` |
-| Property | PathMidpoint | 2020 | `public XYZ PathMidpoint { get ; }` |
-| Property | PathStart | 2020 | `public XYZ PathStart { get ; set ; }` |
+| Method | UpdateMultiple(Document, IList<ElementId>) | — | `public static int UpdateMultiple ( Document adoc , IList < ElementId > elementsToUpdate )` |
+| Method | UpdateMultiple(Document, IList<ElementId>, IList<PathOfTravelCalculationStatus>) | — | `public static int UpdateMultiple ( Document adoc , IList < ElementId > elementsToUpdate , out IList < PathOfTravelCalculationStatus > resultStatus )` |
+| Property | LineStyle | — | `public ElementId LineStyle { get ; set ; }` |
+| Property | PathEnd | — | `public XYZ PathEnd { get ; set ; }` |
+| Property | PathMidpoint | — | `public XYZ PathMidpoint { get ; }` |
+| Property | PathStart | — | `public XYZ PathStart { get ; set ; }` |

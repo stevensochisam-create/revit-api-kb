@@ -1,14 +1,14 @@
 ---
 type: WireTypeSet
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # WireTypeSet
 
-`Autodesk.Revit.DB.Electrical.WireTypeSet` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.Electrical.WireTypeSet` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

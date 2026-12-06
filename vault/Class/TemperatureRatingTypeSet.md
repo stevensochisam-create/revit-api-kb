@@ -1,14 +1,14 @@
 ---
 type: TemperatureRatingTypeSet
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # TemperatureRatingTypeSet
 
-`Autodesk.Revit.DB.Electrical.TemperatureRatingTypeSet` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.Electrical.TemperatureRatingTypeSet` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

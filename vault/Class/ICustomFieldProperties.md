@@ -1,15 +1,15 @@
 ---
 type: ICustomFieldProperties
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 1
 tags: [revit-api, class]
 ---
 
 # ICustomFieldProperties
 
-`Autodesk.Revit.DB.ICustomFieldProperties` · Revit 2024 · 1 members
+`Autodesk.Revit.DB.ICustomFieldProperties` · Revit 2026 · 1 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | AreEqualTo | 2024 | `bool AreEqualTo ( ICustomFieldProperties otherProperties )` |
+| Method | AreEqualTo | — | `bool AreEqualTo ( ICustomFieldProperties otherProperties )` |

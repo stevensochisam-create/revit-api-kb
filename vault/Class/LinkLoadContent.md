@@ -1,17 +1,17 @@
 ---
 type: LinkLoadContent
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # LinkLoadContent
 
-`Autodesk.Revit.DB.LinkLoadContent` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.LinkLoadContent` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetLinkDataPath | 2015 | `public ModelPath GetLinkDataPath ()` |
-| Method | GetLinkLoadResult | 2015 | `public LinkLoadResult GetLinkLoadResult ()` |
-| Method | SetLinkDataPath | 2015 | `public void SetLinkDataPath ( ModelPath linkPath )` |
+| Method | GetLinkDataPath | — | `public ModelPath GetLinkDataPath ()` |
+| Method | GetLinkLoadResult | — | `public LinkLoadResult GetLinkLoadResult ()` |
+| Method | SetLinkDataPath | — | `public void SetLinkDataPath ( ModelPath linkPath )` |

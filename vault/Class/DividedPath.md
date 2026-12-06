@@ -1,47 +1,48 @@
 ---
 type: DividedPath
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 33
+version: 2026
+members: 34
 tags: [revit-api, class]
 ---
 
 # DividedPath
 
-`Autodesk.Revit.DB.DividedPath` · Revit 2024 · 33 members
+`Autodesk.Revit.DB.DividedPath` · Revit 2026 · 34 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | AreCurveReferencesConnected | 2013 | `public static bool AreCurveReferencesConnected ( Document document , IList < Reference > curveReferences )` |
+| Method | AreCurveReferencesConnected | — | `public static bool AreCurveReferencesConnected ( Document document , IList < Reference > curveReferences )` |
 | Method | Create | — | `` |
-| Method | Flip | 2013 | `public void Flip ()` |
-| Method | GetIntersectingElements | 2013 | `public ICollection < ElementId > GetIntersectingElements ()` |
-| Method | IsCurveReferenceValid | 2013 | `public static bool IsCurveReferenceValid ( Document document , Reference curveReference )` |
-| Method | IsIntersectorValidForCreation | 2013 | `public static bool IsIntersectorValidForCreation ( Document document , ElementId intersector )` |
-| Method | IsIntersectorValidForDividedPath | 2013 | `public bool IsIntersectorValidForDividedPath ( ElementId intersector )` |
-| Method | IsValidBeginningIndent | 2013 | `public bool IsValidBeginningIndent ( double beginningIndent )` |
-| Method | IsValidEndIndent | 2013 | `public bool IsValidEndIndent ( double endIndent )` |
-| Method | IsValidFixedNumberOfPoints | 2013 | `public static bool IsValidFixedNumberOfPoints ( int fixedNumberOfPoints )` |
-| Method | IsValidMeasurementType | 2013 | `public bool IsValidMeasurementType ( DividedPathMeasurementType measurementType )` |
-| Method | IsValidSpacingRuleJustification | 2013 | `public bool IsValidSpacingRuleJustification ( SpacingRuleJustification justification )` |
-| Method | IsValidSpacingRuleLayout | 2013 | `public bool IsValidSpacingRuleLayout ( SpacingRuleLayout layout )` |
-| Method | SeparateReferencesIntoConnectedReferences | 2013 | `public static IList < IList < Reference >> SeparateReferencesIntoConnectedReferences ( Document document , IList < Reference > curveReferences )` |
-| Method | SetIntersectingElements | 2013 | `public void SetIntersectingElements ( ICollection < ElementId > intersectors )` |
-| Property | BeginningIndent | 2013 | `public double BeginningIndent { get ; set ; }` |
-| Property | DisplayNodeNumbers | 2013 | `public bool DisplayNodeNumbers { get ; set ; }` |
-| Property | DisplayNodes | 2013 | `public bool DisplayNodes { get ; set ; }` |
-| Property | DisplayReferenceCurves | 2013 | `public bool DisplayReferenceCurves { get ; set ; }` |
-| Property | Distance | 2013 | `public double Distance { get ; set ; }` |
-| Property | EndIndent | 2013 | `public double EndIndent { get ; set ; }` |
-| Property | FixedNumberOfPoints | 2013 | `public int FixedNumberOfPoints { get ; set ; }` |
-| Property | Flipped | 2013 | `public bool Flipped { get ; }` |
-| Property | IsClosedLoop | 2013 | `public bool IsClosedLoop { get ; }` |
-| Property | IsCyclical | 2013 | `public bool IsCyclical { get ; }` |
-| Property | MaximumDistance | 2013 | `public double MaximumDistance { get ; set ; }` |
-| Property | MeasurementType | 2013 | `public DividedPathMeasurementType MeasurementType { get ; set ; }` |
-| Property | MinimumDistance | 2013 | `public double MinimumDistance { get ; set ; }` |
-| Property | NumberOfPoints | 2013 | `public int NumberOfPoints { get ; }` |
-| Property | Parameter | — | `` |
-| Property | SpacingRuleJustification | 2013 | `public SpacingRuleJustification SpacingRuleJustification { get ; set ; }` |
-| Property | SpacingRuleLayout | 2013 | `public SpacingRuleLayout SpacingRuleLayout { get ; set ; }` |
-| Property | TotalPathLength | 2013 | `public double TotalPathLength { get ; }` |
+| Method | Create(Document, IList<Reference>) | — | `public static DividedPath Create ( Document document , IList < Reference > curveReferences )` |
+| Method | Create(Document, IList<Reference>, ICollection<ElementId>) | — | `public static DividedPath Create ( Document document , IList < Reference > curveReferences , ICollection < ElementId > intersectors )` |
+| Method | Flip | — | `public void Flip ()` |
+| Method | GetIntersectingElements | — | `public ICollection < ElementId > GetIntersectingElements ()` |
+| Method | IsCurveReferenceValid | — | `public static bool IsCurveReferenceValid ( Document document , Reference curveReference )` |
+| Method | IsIntersectorValidForCreation | — | `public static bool IsIntersectorValidForCreation ( Document document , ElementId intersector )` |
+| Method | IsIntersectorValidForDividedPath | — | `public bool IsIntersectorValidForDividedPath ( ElementId intersector )` |
+| Method | IsValidBeginningIndent | — | `public bool IsValidBeginningIndent ( double beginningIndent )` |
+| Method | IsValidEndIndent | — | `public bool IsValidEndIndent ( double endIndent )` |
+| Method | IsValidFixedNumberOfPoints | — | `public static bool IsValidFixedNumberOfPoints ( int fixedNumberOfPoints )` |
+| Method | IsValidMeasurementType | — | `public bool IsValidMeasurementType ( DividedPathMeasurementType measurementType )` |
+| Method | IsValidSpacingRuleJustification | — | `public bool IsValidSpacingRuleJustification ( SpacingRuleJustification justification )` |
+| Method | IsValidSpacingRuleLayout | — | `public bool IsValidSpacingRuleLayout ( SpacingRuleLayout layout )` |
+| Method | SeparateReferencesIntoConnectedReferences | — | `public static IList < IList < Reference >> SeparateReferencesIntoConnectedReferences ( Document document , IList < Reference > curveReferences )` |
+| Method | SetIntersectingElements | — | `public void SetIntersectingElements ( ICollection < ElementId > intersectors )` |
+| Property | BeginningIndent | — | `public double BeginningIndent { get ; set ; }` |
+| Property | DisplayNodeNumbers | — | `public bool DisplayNodeNumbers { get ; set ; }` |
+| Property | DisplayNodes | — | `public bool DisplayNodes { get ; set ; }` |
+| Property | DisplayReferenceCurves | — | `public bool DisplayReferenceCurves { get ; set ; }` |
+| Property | Distance | — | `public double Distance { get ; set ; }` |
+| Property | EndIndent | — | `public double EndIndent { get ; set ; }` |
+| Property | FixedNumberOfPoints | — | `public int FixedNumberOfPoints { get ; set ; }` |
+| Property | Flipped | — | `public bool Flipped { get ; }` |
+| Property | IsClosedLoop | — | `public bool IsClosedLoop { get ; }` |
+| Property | IsCyclical | — | `public bool IsCyclical { get ; }` |
+| Property | MaximumDistance | — | `public double MaximumDistance { get ; set ; }` |
+| Property | MeasurementType | — | `public DividedPathMeasurementType MeasurementType { get ; set ; }` |
+| Property | MinimumDistance | — | `public double MinimumDistance { get ; set ; }` |
+| Property | NumberOfPoints | — | `public int NumberOfPoints { get ; }` |
+| Property | SpacingRuleJustification | — | `public SpacingRuleJustification SpacingRuleJustification { get ; set ; }` |
+| Property | SpacingRuleLayout | — | `public SpacingRuleLayout SpacingRuleLayout { get ; set ; }` |
+| Property | TotalPathLength | — | `public double TotalPathLength { get ; }` |

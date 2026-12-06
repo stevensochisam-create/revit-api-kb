@@ -1,21 +1,22 @@
 ---
 type: MEPNetworkSegmentId
 namespace: Autodesk.Revit.DB.Analysis
-version: 2024
-members: 7
+version: 2026
+members: 8
 tags: [revit-api, class]
 ---
 
 # MEPNetworkSegmentId
 
-`Autodesk.Revit.DB.Analysis.MEPNetworkSegmentId` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.Analysis.MEPNetworkSegmentId` · Revit 2026 · 8 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | MEPNetworkSegmentId | — | `` |
-| Constructor | MEPNetworkSegmentId | 2024 | `public MEPNetworkSegmentId ()` |
+| Constructor | MEPNetworkSegmentId | — | `public MEPNetworkSegmentId ()` |
+| Constructor | MEPNetworkSegmentId(ElementId, Int32) | — | `public MEPNetworkSegmentId ( ElementId idElem , int segment )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | IsValid | 2024 | `public bool IsValid ()` |
-| Property | ElementId | 2024 | `public ElementId ElementId { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | SegmentId | 2024 | `public int SegmentId { get ; set ; }` |
+| Method | IsValid | — | `public bool IsValid ()` |
+| Property | ElementId | — | `public ElementId ElementId { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | SegmentId | — | `public int SegmentId { get ; set ; }` |

@@ -1,22 +1,25 @@
 ---
 type: PointCloudColorSettings
 namespace: Autodesk.Revit.DB.PointClouds
-version: 2024
-members: 8
+version: 2026
+members: 11
 tags: [revit-api, class]
 ---
 
 # PointCloudColorSettings
 
-`Autodesk.Revit.DB.PointClouds.PointCloudColorSettings` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.PointClouds.PointCloudColorSettings` · Revit 2026 · 11 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | PointCloudColorSettings | — | `` |
-| Constructor | PointCloudColorSettings | 2014 | `public PointCloudColorSettings ()` |
-| Method | Assign | 2014 | `public void Assign ( PointCloudColorSettings other )` |
+| Constructor | PointCloudColorSettings | — | `public PointCloudColorSettings ()` |
+| Constructor | PointCloudColorSettings(Color, Color) | — | `public PointCloudColorSettings ( Color color1 , Color color2 )` |
+| Constructor | PointCloudColorSettings(PointCloudColorMode) | — | `public PointCloudColorSettings ( PointCloudColorMode mode )` |
+| Constructor | PointCloudColorSettings(PointCloudColorSettings) | — | `public PointCloudColorSettings ( PointCloudColorSettings other )` |
+| Method | Assign | — | `public void Assign ( PointCloudColorSettings other )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | IsEqual | 2014 | `public bool IsEqual ( PointCloudColorSettings other )` |
-| Property | Color1 | 2014 | `public Color Color1 { get ; }` |
-| Property | Color2 | 2014 | `public Color Color2 { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Method | IsEqual | — | `public bool IsEqual ( PointCloudColorSettings other )` |
+| Property | Color1 | — | `public Color Color1 { get ; }` |
+| Property | Color2 | — | `public Color Color2 { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

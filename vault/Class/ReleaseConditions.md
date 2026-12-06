@@ -1,24 +1,26 @@
 ---
 type: ReleaseConditions
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 10
+version: 2026
+members: 12
 tags: [revit-api, class]
 ---
 
 # ReleaseConditions
 
-`Autodesk.Revit.DB.Structure.ReleaseConditions` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.Structure.ReleaseConditions` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ReleaseConditions | — | `` |
+| Constructor | ReleaseConditions(Boolean) | — | `public ReleaseConditions ( bool start )` |
+| Constructor | ReleaseConditions(Boolean, Boolean, Boolean, Boolean, Boolean, Boolean, Boolean) | — | `public ReleaseConditions ( bool start , bool fx , bool fy , bool fz , bool mx , bool my , bool mz )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | Fx | 2023 | `public bool Fx { get ; set ; }` |
-| Property | Fy | 2023 | `public bool Fy { get ; set ; }` |
-| Property | Fz | 2023 | `public bool Fz { get ; set ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Mx | 2023 | `public bool Mx { get ; set ; }` |
-| Property | My | 2023 | `public bool My { get ; set ; }` |
-| Property | Mz | 2023 | `public bool Mz { get ; set ; }` |
-| Property | Start | 2023 | `public bool Start { get ; set ; }` |
+| Property | Fx | — | `public bool Fx { get ; set ; }` |
+| Property | Fy | — | `public bool Fy { get ; set ; }` |
+| Property | Fz | — | `public bool Fz { get ; set ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Mx | — | `public bool Mx { get ; set ; }` |
+| Property | My | — | `public bool My { get ; set ; }` |
+| Property | Mz | — | `public bool Mz { get ; set ; }` |
+| Property | Start | — | `public bool Start { get ; set ; }` |

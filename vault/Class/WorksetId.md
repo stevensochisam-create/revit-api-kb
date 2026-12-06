@@ -1,14 +1,14 @@
 ---
 type: WorksetId
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # WorksetId
 
-`Autodesk.Revit.DB.WorksetId` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.WorksetId` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

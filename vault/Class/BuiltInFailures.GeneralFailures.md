@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.GeneralFailures
 namespace: 
-version: 2024
+version: 2026
 members: 42
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.GeneralFailures
 
-`.BuiltInFailures.GeneralFailures` · Revit 2024 · 42 members
+`.BuiltInFailures.GeneralFailures` · Revit 2026 · 42 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

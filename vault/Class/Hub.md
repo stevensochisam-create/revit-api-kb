@@ -1,18 +1,18 @@
 ---
 type: Hub
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # Hub
 
-`Autodesk.Revit.DB.Structure.Hub` · Revit 2024 · 4 members
+`Autodesk.Revit.DB.Structure.Hub` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetHubConnectorManager | 2012 | `public ConnectorManager GetHubConnectorManager ()` |
-| Method | GetOrigin | 2012 | `public XYZ GetOrigin ()` |
-| Method | HasOrigin | 2012 | `public bool HasOrigin ()` |
-| Property | Parameter | — | `` |
+| Method | GetHubConnectorManager | — | `public ConnectorManager GetHubConnectorManager ()` |
+| Method | GetOrigin | — | `public XYZ GetOrigin ()` |
+| Method | GetPointId | — | `public ElementId GetPointId ()` |
+| Method | HasOrigin | — | `public bool HasOrigin ()` |

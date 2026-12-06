@@ -1,14 +1,14 @@
 ---
 type: Space
 namespace: Autodesk.Revit.DB.Mechanical
-version: 2024
-members: 55
+version: 2026
+members: 54
 tags: [revit-api, class]
 ---
 
 # Space
 
-`Autodesk.Revit.DB.Mechanical.Space` · Revit 2024 · 55 members
+`Autodesk.Revit.DB.Mechanical.Space` · Revit 2026 · 54 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -52,7 +52,6 @@ tags: [revit-api, class]
 | Property | OutdoorAirPerArea | — | `public double OutdoorAirPerArea { get ; }` |
 | Property | OutdoorAirPerPerson | — | `public double OutdoorAirPerPerson { get ; }` |
 | Property | OutdoorAirflow | — | `public double OutdoorAirflow { get ; }` |
-| Property | Parameter | — | `` |
 | Property | Plenum | — | `public bool Plenum { get ; }` |
 | Property | PowerLoadUnit | — | `public BaseLoadOn PowerLoadUnit { get ; set ; }` |
 | Property | ReturnAirflow | — | `public ReturnAirflowType ReturnAirflow { get ; set ; }` |

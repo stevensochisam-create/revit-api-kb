@@ -1,14 +1,14 @@
 ---
 type: PlanCircuitSet
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 10
 tags: [revit-api, class]
 ---
 
 # PlanCircuitSet
 
-`Autodesk.Revit.DB.PlanCircuitSet` · Revit 2024 · 10 members
+`Autodesk.Revit.DB.PlanCircuitSet` · Revit 2026 · 10 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

@@ -1,33 +1,33 @@
 ---
 type: StructuralSettings
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
+version: 2026
 members: 19
 tags: [revit-api, class]
 ---
 
 # StructuralSettings
 
-`Autodesk.Revit.DB.Structure.StructuralSettings` · Revit 2024 · 19 members
+`Autodesk.Revit.DB.Structure.StructuralSettings` · Revit 2026 · 19 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetLoadForceVectorReprLine | 2024 | `public XYZ GetLoadForceVectorReprLine ( LoadType loadType , XYZ forceVector )` |
-| Method | GetStructuralSettings | 2011 | `public static StructuralSettings GetStructuralSettings ( Document doc )` |
-| Method | SetValuesForLoadsDisplayScaling | 2024 | `public void SetValuesForLoadsDisplayScaling ( double minimumLoadValue , double minimumForceLineLength , double maximumLoadValue , double maximumForceLineLength )` |
-| Property | BoundaryConditionAreaAndLineSymbolSpacing | 2011 | `public double BoundaryConditionAreaAndLineSymbolSpacing { get ; set ; }` |
-| Property | BoundaryConditionFamilySymbolFixed | 2011 | `public ElementId BoundaryConditionFamilySymbolFixed { get ; set ; }` |
-| Property | BoundaryConditionFamilySymbolPinned | 2011 | `public ElementId BoundaryConditionFamilySymbolPinned { get ; set ; }` |
-| Property | BoundaryConditionFamilySymbolRoller | 2011 | `public ElementId BoundaryConditionFamilySymbolRoller { get ; set ; }` |
-| Property | BoundaryConditionFamilySymbolUserDefined | 2011 | `public ElementId BoundaryConditionFamilySymbolUserDefined { get ; set ; }` |
-| Property | BraceAboveSymbol | 2011 | `public ElementId BraceAboveSymbol { get ; set ; }` |
-| Property | BraceBelowSymbol | 2011 | `public ElementId BraceBelowSymbol { get ; set ; }` |
-| Property | BraceParallelLineOffset | 2011 | `public double BraceParallelLineOffset { get ; set ; }` |
-| Property | KickerBraceSymbol | 2011 | `public ElementId KickerBraceSymbol { get ; set ; }` |
-| Property | Parameter | — | `` |
-| Property | ShowBraceAbove | 2011 | `public bool ShowBraceAbove { get ; set ; }` |
-| Property | ShowBraceBelow | 2011 | `public bool ShowBraceBelow { get ; set ; }` |
-| Property | SymbolicCutbackForBeamAndTruss | 2011 | `public double SymbolicCutbackForBeamAndTruss { get ; set ; }` |
-| Property | SymbolicCutbackForBrace | 2011 | `public double SymbolicCutbackForBrace { get ; set ; }` |
-| Property | SymbolicCutbackForColumn | 2011 | `public double SymbolicCutbackForColumn { get ; set ; }` |
-| Property | UseLoadsDisplayScaling | 2024 | `public bool UseLoadsDisplayScaling { get ; set ; }` |
+| Method | GetLoadForceVectorReprLine | — | `public XYZ GetLoadForceVectorReprLine ( LoadType loadType , XYZ forceVector )` |
+| Method | GetStructuralSettings | — | `public static StructuralSettings GetStructuralSettings ( Document doc )` |
+| Method | SetValuesForLoadsDisplayScaling | — | `public void SetValuesForLoadsDisplayScaling ( double minimumLoadValue , double minimumForceLineLength , double maximumLoadValue , double maximumForceLineLength )` |
+| Property | BoundaryConditionAreaAndLineSymbolSpacing | — | `public double BoundaryConditionAreaAndLineSymbolSpacing { get ; set ; }` |
+| Property | BoundaryConditionFamilySymbolFixed | — | `public ElementId BoundaryConditionFamilySymbolFixed { get ; set ; }` |
+| Property | BoundaryConditionFamilySymbolPinned | — | `public ElementId BoundaryConditionFamilySymbolPinned { get ; set ; }` |
+| Property | BoundaryConditionFamilySymbolRoller | — | `public ElementId BoundaryConditionFamilySymbolRoller { get ; set ; }` |
+| Property | BoundaryConditionFamilySymbolUserDefined | — | `public ElementId BoundaryConditionFamilySymbolUserDefined { get ; set ; }` |
+| Property | BoundarySetbackDisabledForSteelElements | — | `public bool BoundarySetbackDisabledForSteelElements { get ; set ; }` |
+| Property | BraceAboveSymbol | — | `public ElementId BraceAboveSymbol { get ; set ; }` |
+| Property | BraceBelowSymbol | — | `public ElementId BraceBelowSymbol { get ; set ; }` |
+| Property | BraceParallelLineOffset | — | `public double BraceParallelLineOffset { get ; set ; }` |
+| Property | KickerBraceSymbol | — | `public ElementId KickerBraceSymbol { get ; set ; }` |
+| Property | ShowBraceAbove | — | `public bool ShowBraceAbove { get ; set ; }` |
+| Property | ShowBraceBelow | — | `public bool ShowBraceBelow { get ; set ; }` |
+| Property | SymbolicCutbackForBeamAndTruss | — | `public double SymbolicCutbackForBeamAndTruss { get ; set ; }` |
+| Property | SymbolicCutbackForBrace | — | `public double SymbolicCutbackForBrace { get ; set ; }` |
+| Property | SymbolicCutbackForColumn | — | `public double SymbolicCutbackForColumn { get ; set ; }` |
+| Property | UseLoadsDisplayScaling | — | `public bool UseLoadsDisplayScaling { get ; set ; }` |

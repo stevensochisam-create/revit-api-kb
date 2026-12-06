@@ -1,22 +1,21 @@
 ---
 type: FabricationServiceSettings
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 8
+version: 2026
+members: 7
 tags: [revit-api, class]
 ---
 
 # FabricationServiceSettings
 
-`Autodesk.Revit.DB.FabricationServiceSettings` · Revit 2024 · 8 members
+`Autodesk.Revit.DB.FabricationServiceSettings` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetFabricationServiceSettings | 2024 | `public static FabricationServiceSettings GetFabricationServiceSettings ( Document doc )` |
-| Method | GetFluidTemperature | 2024 | `public double GetFluidTemperature ( FabricationService service )` |
-| Method | GetFluidType | 2024 | `public ElementId GetFluidType ( FabricationService service )` |
-| Method | HasValidFluidSetting | 2024 | `public bool HasValidFluidSetting ( FabricationService service )` |
-| Method | RemoveFluidSetting | 2024 | `public void RemoveFluidSetting ( FabricationService service )` |
-| Method | SetFluidTypeAndTemperature | 2024 | `public void SetFluidTypeAndTemperature ( FabricationService service , ElementId fluidId , double temperature )` |
-| Property | AirFluidType | 2024 | `public static ElementId AirFluidType { get ; }` |
-| Property | Parameter | — | `` |
+| Method | GetFabricationServiceSettings | — | `public static FabricationServiceSettings GetFabricationServiceSettings ( Document doc )` |
+| Method | GetFluidTemperature | — | `public double GetFluidTemperature ( FabricationService service )` |
+| Method | GetFluidType | — | `public ElementId GetFluidType ( FabricationService service )` |
+| Method | HasValidFluidSetting | — | `public bool HasValidFluidSetting ( FabricationService service )` |
+| Method | RemoveFluidSetting | — | `public void RemoveFluidSetting ( FabricationService service )` |
+| Method | SetFluidTypeAndTemperature | — | `public void SetFluidTypeAndTemperature ( FabricationService service , ElementId fluidId , double temperature )` |
+| Property | AirFluidType | — | `public static ElementId AirFluidType { get ; }` |

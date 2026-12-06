@@ -1,17 +1,17 @@
 ---
 type: FaceDetailNode
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # FaceDetailNode
 
-`Autodesk.Revit.DB.FaceDetailNode` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.FaceDetailNode` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetInstanceTransform | 2020 | `public Transform GetInstanceTransform ()` |
-| Method | GetLinkTransform | 2020 | `public Transform GetLinkTransform ()` |
-| Property | LineProperties | 2020 | `public LineProperties LineProperties { get ; }` |
+| Method | GetInstanceTransform | — | `public Transform GetInstanceTransform ()` |
+| Method | GetLinkTransform | — | `public Transform GetLinkTransform ()` |
+| Property | LineProperties | — | `public LineProperties LineProperties { get ; }` |

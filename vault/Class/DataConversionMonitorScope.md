@@ -1,17 +1,17 @@
 ---
 type: DataConversionMonitorScope
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # DataConversionMonitorScope
 
-`Autodesk.Revit.DB.DataConversionMonitorScope` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.DataConversionMonitorScope` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Constructor | DataConversionMonitorScope | 2016 | `public DataConversionMonitorScope ( IDataConversionMonitor IDCM )` |
+| Constructor | DataConversionMonitorScope | — | `public DataConversionMonitorScope ( IDataConversionMonitor IDCM )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |

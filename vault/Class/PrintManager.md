@@ -1,14 +1,14 @@
 ---
 type: PrintManager
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 17
+version: 2026
+members: 18
 tags: [revit-api, class]
 ---
 
 # PrintManager
 
-`Autodesk.Revit.DB.PrintManager` · Revit 2024 · 17 members
+`Autodesk.Revit.DB.PrintManager` · Revit 2026 · 18 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ tags: [revit-api, class]
 | Method | SelectNewPrintDriver | — | `public void SelectNewPrintDriver ( string strPrinterName )` |
 | Method | SubmitPrint | — | `` |
 | Method | SubmitPrint | — | `public bool SubmitPrint ()` |
+| Method | SubmitPrint(View) | — | `public bool SubmitPrint ( View view )` |
 | Property | Collate | — | `public bool Collate { get ; set ; }` |
 | Property | CombinedFile | — | `public bool CombinedFile { get ; set ; }` |
 | Property | CopyNumber | — | `public int CopyNumber { get ; set ; }` |

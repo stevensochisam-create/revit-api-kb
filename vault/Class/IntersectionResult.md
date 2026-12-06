@@ -1,21 +1,21 @@
 ---
 type: IntersectionResult
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 7
 tags: [revit-api, class]
 ---
 
 # IntersectionResult
 
-`Autodesk.Revit.DB.IntersectionResult` · Revit 2024 · 7 members
+`Autodesk.Revit.DB.IntersectionResult` · Revit 2026 · 7 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | IntersectionResult | — | `public IntersectionResult ()` |
-| Property | Distance | — | `public double Distance { get ; internal set ; }` |
-| Property | EdgeObject | — | `public Edge EdgeObject { get ; internal set ; }` |
-| Property | EdgeParameter | — | `public double EdgeParameter { get ; internal set ; }` |
-| Property | Parameter | — | `public double Parameter { get ; internal set ; }` |
-| Property | UVPoint | — | `public UV UVPoint { get ; internal set ; }` |
-| Property | XYZPoint | — | `public XYZ XYZPoint { get ; internal set ; }` |
+| Property | Distance | — | `public double Distance { get ; }` |
+| Property | EdgeObject | — | `public Edge EdgeObject { get ; }` |
+| Property | EdgeParameter | — | `public double EdgeParameter { get ; }` |
+| Property | Parameter | — | `public double Parameter { get ; }` |
+| Property | UVPoint | — | `public UV UVPoint { get ; }` |
+| Property | XYZPoint | — | `public XYZ XYZPoint { get ; }` |

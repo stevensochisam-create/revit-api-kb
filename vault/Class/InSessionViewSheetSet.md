@@ -1,14 +1,14 @@
 ---
 type: InSessionViewSheetSet
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 6
 tags: [revit-api, class]
 ---
 
 # InSessionViewSheetSet
 
-`Autodesk.Revit.DB.InSessionViewSheetSet` · Revit 2024 · 6 members
+`Autodesk.Revit.DB.InSessionViewSheetSet` · Revit 2026 · 6 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

@@ -1,23 +1,26 @@
 ---
 type: FilledRegion
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 9
+version: 2026
+members: 12
 tags: [revit-api, class]
 ---
 
 # FilledRegion
 
-`Autodesk.Revit.DB.FilledRegion` · Revit 2024 · 9 members
+`Autodesk.Revit.DB.FilledRegion` · Revit 2026 · 12 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | Create | — | `` |
+| Method | Create(Document, ElementId, ElementId, IList<CurveLoop>) | — | `public static FilledRegion Create ( Document document , ElementId typeId , ElementId viewId , IList < CurveLoop > boundaries )` |
+| Method | Create(Document, ElementId, SketchPlane, IList<CurveLoop>) | — | `public static FilledRegion Create ( Document document , ElementId typeId , SketchPlane sketchPlane , IList < CurveLoop > boundaries )` |
 | Method | CreateMaskingRegion | — | `` |
-| Method | GetBoundaries | 2013 | `public IList < CurveLoop > GetBoundaries ()` |
-| Method | GetValidLineStyleIdsForFilledRegion | 2013 | `public static IList < ElementId > GetValidLineStyleIdsForFilledRegion ( Document document )` |
-| Method | IsValidFilledRegionTypeId | 2013 | `public static bool IsValidFilledRegionTypeId ( Document document , ElementId typeId )` |
-| Method | IsValidLineStyleIdForFilledRegion | 2013 | `public static bool IsValidLineStyleIdForFilledRegion ( Document document , ElementId lineStyleId )` |
-| Method | SetLineStyleId | 2013 | `public void SetLineStyleId ( ElementId lineStyleId )` |
-| Property | IsMasking | 2012 | `public bool IsMasking { get ; }` |
-| Property | Parameter | — | `` |
+| Method | CreateMaskingRegion(Document, ElementId, IList<CurveLoop>) | — | `public static FilledRegion CreateMaskingRegion ( Document document , ElementId viewId , IList < CurveLoop > boundaries )` |
+| Method | CreateMaskingRegion(Document, SketchPlane, IList<CurveLoop>) | — | `public static FilledRegion CreateMaskingRegion ( Document document , SketchPlane sketchPlane , IList < CurveLoop > boundaries )` |
+| Method | GetBoundaries | — | `public IList < CurveLoop > GetBoundaries ()` |
+| Method | GetValidLineStyleIdsForFilledRegion | — | `public static IList < ElementId > GetValidLineStyleIdsForFilledRegion ( Document document )` |
+| Method | IsValidFilledRegionTypeId | — | `public static bool IsValidFilledRegionTypeId ( Document document , ElementId typeId )` |
+| Method | IsValidLineStyleIdForFilledRegion | — | `public static bool IsValidLineStyleIdForFilledRegion ( Document document , ElementId lineStyleId )` |
+| Method | SetLineStyleId | — | `public void SetLineStyleId ( ElementId lineStyleId )` |
+| Property | IsMasking | — | `public bool IsMasking { get ; }` |

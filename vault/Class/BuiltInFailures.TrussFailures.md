@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.TrussFailures
 namespace: 
-version: 2024
+version: 2026
 members: 13
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.TrussFailures
 
-`.BuiltInFailures.TrussFailures` · Revit 2024 · 13 members
+`.BuiltInFailures.TrussFailures` · Revit 2026 · 13 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

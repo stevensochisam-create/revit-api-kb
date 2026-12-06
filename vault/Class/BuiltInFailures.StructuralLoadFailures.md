@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.StructuralLoadFailures
 namespace: 
-version: 2024
+version: 2026
 members: 4
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.StructuralLoadFailures
 
-`.BuiltInFailures.StructuralLoadFailures` · Revit 2024 · 4 members
+`.BuiltInFailures.StructuralLoadFailures` · Revit 2026 · 4 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

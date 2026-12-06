@@ -1,17 +1,19 @@
 ---
 type: InitialIlluminanceIntensity
 namespace: Autodesk.Revit.DB.Lighting
-version: 2024
-members: 3
+version: 2026
+members: 5
 tags: [revit-api, class]
 ---
 
 # InitialIlluminanceIntensity
 
-`Autodesk.Revit.DB.Lighting.InitialIlluminanceIntensity` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Lighting.InitialIlluminanceIntensity` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | InitialIlluminanceIntensity | — | `` |
-| Property | Distance | 2013 | `public double Distance { get ; set ; }` |
-| Property | Illuminance | 2013 | `public double Illuminance { get ; set ; }` |
+| Constructor | InitialIlluminanceIntensity(Double, Double) | — | `public InitialIlluminanceIntensity ( double distance , double illuminance )` |
+| Constructor | InitialIlluminanceIntensity(InitialIlluminanceIntensity) | — | `public InitialIlluminanceIntensity ( InitialIlluminanceIntensity other )` |
+| Property | Distance | — | `public double Distance { get ; set ; }` |
+| Property | Illuminance | — | `public double Illuminance { get ; set ; }` |

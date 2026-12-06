@@ -1,14 +1,14 @@
 ---
 type: BuiltInFailures.DividedPathFailures
 namespace: 
-version: 2024
+version: 2026
 members: 9
 tags: [revit-api, class]
 ---
 
 # BuiltInFailures.DividedPathFailures
 
-`.BuiltInFailures.DividedPathFailures` · Revit 2024 · 9 members
+`.BuiltInFailures.DividedPathFailures` · Revit 2026 · 9 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

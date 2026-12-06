@@ -1,16 +1,16 @@
 ---
 type: IndexStreamLine
 namespace: Autodesk.Revit.DB.DirectContext3D
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # IndexStreamLine
 
-`Autodesk.Revit.DB.DirectContext3D.IndexStreamLine` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.DirectContext3D.IndexStreamLine` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | AddLine | 2017 | `public void AddLine ( IndexLine line )` |
-| Method | AddLines | 2017 | `public void AddLines ( IList < IndexLine > lines )` |
+| Method | AddLine | — | `public void AddLine ( IndexLine line )` |
+| Method | AddLines | — | `public void AddLines ( IList < IndexLine > lines )` |

@@ -1,17 +1,16 @@
 ---
 type: StructuralConnectionSettings
 namespace: Autodesk.Revit.DB.Structure
-version: 2024
-members: 3
+version: 2026
+members: 2
 tags: [revit-api, class]
 ---
 
 # StructuralConnectionSettings
 
-`Autodesk.Revit.DB.Structure.StructuralConnectionSettings` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.Structure.StructuralConnectionSettings` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | GetStructuralConnectionSettings | 2017 | `public static StructuralConnectionSettings GetStructuralConnectionSettings ( Document document )` |
-| Property | IncludeWarningControls | 2017 | `public bool IncludeWarningControls { get ; set ; }` |
-| Property | Parameter | — | `` |
+| Method | GetStructuralConnectionSettings | — | `public static StructuralConnectionSettings GetStructuralConnectionSettings ( Document document )` |
+| Property | IncludeWarningControls | — | `public bool IncludeWarningControls { get ; set ; }` |

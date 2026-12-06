@@ -1,74 +1,81 @@
 ---
 type: ElectricalSystem
 namespace: Autodesk.Revit.DB.Electrical
-version: 2024
-members: 60
+version: 2026
+members: 67
 tags: [revit-api, class]
 ---
 
 # ElectricalSystem
 
-`Autodesk.Revit.DB.Electrical.ElectricalSystem` · Revit 2024 · 60 members
+`Autodesk.Revit.DB.Electrical.ElectricalSystem` · Revit 2026 · 67 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Method | AddToCircuit | — | `public bool AddToCircuit ( ElementSet components )` |
 | Method | Create | — | `` |
-| Method | DisconnectPanel | 2011 | `public void DisconnectPanel ()` |
-| Method | GetCircuitPath | 2018 | `public IList < XYZ > GetCircuitPath ()` |
-| Method | IsCircuitPathValid | 2018 | `public bool IsCircuitPathValid ( IList < XYZ > nodes )` |
+| Method | Create(Connector, ElectricalSystemType) | — | `public static ElectricalSystem Create ( Connector connector , ElectricalSystemType elecSysType )` |
+| Method | Create(Document, IList<ElementId>, ElectricalSystemType) | — | `public static ElectricalSystem Create ( Document document , IList < ElementId > electComponents , ElectricalSystemType elecSysType )` |
+| Method | DisconnectPanel | — | `public void DisconnectPanel ()` |
+| Method | GetCircuitPath | — | `public IList < XYZ > GetCircuitPath ()` |
+| Method | IsCircuitPathValid | — | `public bool IsCircuitPathValid ( IList < XYZ > nodes )` |
 | Method | NewWires | — | `public WireSet NewWires ( View view , WiringType wiringType )` |
-| Method | Remove | — | `` |
 | Method | RemoveFromCircuit | — | `public void RemoveFromCircuit ( ElementSet components )` |
-| Method | SelectPanel | 2011 | `public void SelectPanel ( FamilyInstance panel )` |
-| Method | SetCircuitPath | 2018 | `public void SetCircuitPath ( IList < XYZ > nodes )` |
-| Property | ApparentCurrent | 2011 | `public double ApparentCurrent { get ; }` |
-| Property | ApparentCurrentPhaseA | 2011 | `public double ApparentCurrentPhaseA { get ; }` |
-| Property | ApparentCurrentPhaseB | 2011 | `public double ApparentCurrentPhaseB { get ; }` |
-| Property | ApparentCurrentPhaseC | 2011 | `public double ApparentCurrentPhaseC { get ; }` |
-| Property | ApparentLoad | 2011 | `public double ApparentLoad { get ; }` |
-| Property | ApparentLoadPhaseA | 2011 | `public double ApparentLoadPhaseA { get ; }` |
-| Property | ApparentLoadPhaseB | 2011 | `public double ApparentLoadPhaseB { get ; }` |
-| Property | ApparentLoadPhaseC | 2011 | `public double ApparentLoadPhaseC { get ; }` |
-| Property | BalancedLoad | 2011 | `public bool BalancedLoad { get ; }` |
-| Property | CircuitConnectionType | 2020 | `public CircuitConnectionType CircuitConnectionType { get ; set ; }` |
-| Property | CircuitNamingIndex | 2021 | `public int CircuitNamingIndex { get ; }` |
-| Property | CircuitNumber | 2011 | `public string CircuitNumber { get ; }` |
-| Property | CircuitPathMode | 2018 | `public ElectricalCircuitPathMode CircuitPathMode { get ; set ; }` |
-| Property | CircuitType | 2011 | `public CircuitType CircuitType { get ; }` |
-| Property | Frame | 2021 | `public double Frame { get ; set ; }` |
-| Property | GroundConductorsNumber | 2011 | `public int GroundConductorsNumber { get ; }` |
-| Property | HasCustomCircuitPath | 2018 | `public bool HasCustomCircuitPath { get ; }` |
-| Property | HasPathOffset | 2018 | `public bool HasPathOffset { get ; }` |
-| Property | HotConductorsNumber | 2011 | `public int HotConductorsNumber { get ; }` |
-| Property | IsBasePanelFeedThroughLugsOccupied | 2020 | `public bool IsBasePanelFeedThroughLugsOccupied { get ; }` |
-| Property | Length | 2011 | `public double Length { get ; }` |
-| Property | LoadClassificationAbbreviations | 2021 | `public string LoadClassificationAbbreviations { get ; }` |
-| Property | LoadClassifications | 2011 | `public string LoadClassifications { get ; }` |
-| Property | LoadName | 2011 | `public string LoadName { get ; set ; }` |
-| Property | NeutralConductorsNumber | 2011 | `public int NeutralConductorsNumber { get ; set ; }` |
-| Property | PanelName | 2011 | `public string PanelName { get ; }` |
-| Property | Parameter | — | `` |
-| Property | PathOffset | 2018 | `public double PathOffset { get ; set ; }` |
-| Property | PhaseLabel | 2021 | `public string PhaseLabel { get ; }` |
-| Property | PolesNumber | 2011 | `public int PolesNumber { get ; }` |
-| Property | PowerFactor | 2011 | `public double PowerFactor { get ; }` |
-| Property | PowerFactorState | 2011 | `public PowerFactorStateType PowerFactorState { get ; }` |
-| Property | Rating | 2011 | `public double Rating { get ; set ; }` |
-| Property | RunsNumber | 2011 | `public int RunsNumber { get ; }` |
-| Property | SlotIndex | 2021 | `public string SlotIndex { get ; }` |
-| Property | StartSlot | 2011 | `public int StartSlot { get ; }` |
-| Property | SystemType | 2011 | `public ElectricalSystemType SystemType { get ; }` |
-| Property | TrueCurrent | 2011 | `public double TrueCurrent { get ; }` |
-| Property | TrueCurrentPhaseA | 2011 | `public double TrueCurrentPhaseA { get ; }` |
-| Property | TrueCurrentPhaseB | 2011 | `public double TrueCurrentPhaseB { get ; }` |
-| Property | TrueCurrentPhaseC | 2011 | `public double TrueCurrentPhaseC { get ; }` |
-| Property | TrueLoad | 2011 | `public double TrueLoad { get ; set ; }` |
-| Property | TrueLoadPhaseA | 2011 | `public double TrueLoadPhaseA { get ; }` |
-| Property | TrueLoadPhaseB | 2011 | `public double TrueLoadPhaseB { get ; }` |
-| Property | TrueLoadPhaseC | 2011 | `public double TrueLoadPhaseC { get ; }` |
-| Property | Voltage | 2011 | `public double Voltage { get ; }` |
-| Property | VoltageDrop | 2011 | `public double VoltageDrop { get ; }` |
-| Property | Ways | 2021 | `public int Ways { get ; }` |
-| Property | WireSizeString | 2011 | `public string WireSizeString { get ; }` |
-| Property | WireType | 2011 | `public WireType WireType { get ; set ; }` |
+| Method | SelectPanel | — | `public void SelectPanel ( FamilyInstance panel )` |
+| Method | SetCircuitPath | — | `public void SetCircuitPath ( IList < XYZ > nodes )` |
+| Property | ApparentCurrent | — | `public double ApparentCurrent { get ; }` |
+| Property | ApparentCurrentPhaseA | — | `public double ApparentCurrentPhaseA { get ; }` |
+| Property | ApparentCurrentPhaseB | — | `public double ApparentCurrentPhaseB { get ; }` |
+| Property | ApparentCurrentPhaseC | — | `public double ApparentCurrentPhaseC { get ; }` |
+| Property | ApparentLoad | — | `public double ApparentLoad { get ; }` |
+| Property | ApparentLoadPhaseA | — | `public double ApparentLoadPhaseA { get ; }` |
+| Property | ApparentLoadPhaseB | — | `public double ApparentLoadPhaseB { get ; }` |
+| Property | ApparentLoadPhaseC | — | `public double ApparentLoadPhaseC { get ; }` |
+| Property | BalancedLoad | — | `public bool BalancedLoad { get ; }` |
+| Property | CableSize | — | `public ElementId CableSize { get ; set ; }` |
+| Property | CableType | — | `public ElementId CableType { get ; set ; }` |
+| Property | CircuitConnectionType | — | `public CircuitConnectionType CircuitConnectionType { get ; set ; }` |
+| Property | CircuitNamingIndex | — | `public int CircuitNamingIndex { get ; }` |
+| Property | CircuitNumber | — | `public string CircuitNumber { get ; }` |
+| Property | CircuitPathMode | — | `public ElectricalCircuitPathMode CircuitPathMode { get ; set ; }` |
+| Property | CircuitType | — | `public CircuitType CircuitType { get ; }` |
+| Property | Frame | — | `public double Frame { get ; set ; }` |
+| Property | GroundConductorSize | — | `public ElementId GroundConductorSize { get ; }` |
+| Property | GroundConductorsNumber | — | `public int GroundConductorsNumber { get ; }` |
+| Property | HasCustomCircuitPath | — | `public bool HasCustomCircuitPath { get ; }` |
+| Property | HasPathOffset | — | `public bool HasPathOffset { get ; }` |
+| Property | HotConductorSize | — | `public ElementId HotConductorSize { get ; }` |
+| Property | HotConductorsNumber | — | `public int HotConductorsNumber { get ; }` |
+| Property | IsBasePanelFeedThroughLugsOccupied | — | `public bool IsBasePanelFeedThroughLugsOccupied { get ; }` |
+| Property | Length | — | `public double Length { get ; }` |
+| Property | LoadClassificationAbbreviations | — | `public string LoadClassificationAbbreviations { get ; }` |
+| Property | LoadClassifications | — | `public string LoadClassifications { get ; }` |
+| Property | LoadName | — | `public string LoadName { get ; set ; }` |
+| Property | NeutralConductorSize | — | `public ElementId NeutralConductorSize { get ; }` |
+| Property | NeutralConductorsNumber | — | `public int NeutralConductorsNumber { get ; }` |
+| Property | OtherConductorSize | — | `public ElementId OtherConductorSize { get ; }` |
+| Property | OtherConductorsNumber | — | `public int OtherConductorsNumber { get ; }` |
+| Property | PanelName | — | `public string PanelName { get ; }` |
+| Property | PathOffset | — | `public double PathOffset { get ; set ; }` |
+| Property | PhaseLabel | — | `public string PhaseLabel { get ; }` |
+| Property | PolesNumber | — | `public int PolesNumber { get ; }` |
+| Property | PowerFactor | — | `public double PowerFactor { get ; }` |
+| Property | PowerFactorState | — | `public PowerFactorStateType PowerFactorState { get ; }` |
+| Property | Rating | — | `public double Rating { get ; set ; }` |
+| Property | RunsNumber | — | `public int RunsNumber { get ; }` |
+| Property | SlotIndex | — | `public string SlotIndex { get ; }` |
+| Property | StartSlot | — | `public int StartSlot { get ; }` |
+| Property | SystemType | — | `public ElectricalSystemType SystemType { get ; }` |
+| Property | TrueCurrent | — | `public double TrueCurrent { get ; }` |
+| Property | TrueCurrentPhaseA | — | `public double TrueCurrentPhaseA { get ; }` |
+| Property | TrueCurrentPhaseB | — | `public double TrueCurrentPhaseB { get ; }` |
+| Property | TrueCurrentPhaseC | — | `public double TrueCurrentPhaseC { get ; }` |
+| Property | TrueLoad | — | `public double TrueLoad { get ; set ; }` |
+| Property | TrueLoadPhaseA | — | `public double TrueLoadPhaseA { get ; }` |
+| Property | TrueLoadPhaseB | — | `public double TrueLoadPhaseB { get ; }` |
+| Property | TrueLoadPhaseC | — | `public double TrueLoadPhaseC { get ; }` |
+| Property | Voltage | — | `public double Voltage { get ; }` |
+| Property | VoltageDrop | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. There is no replacement for this property because Revit no longer supports this.")] public double VoltageDr` |
+| Property | Ways | — | `public int Ways { get ; }` |
+| Property | WireSizeString | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use CableSize instead. CableSize will be set on ElectricalSystem properly during document upgrade.")` |
+| Property | WireType | — | `[ ObsoleteAttribute ("This property is deprecated in Revit 2026 and may be removed in a future version of Revit. Please use CableType instead. CableType will be set on ElectricalSystem properly during document upgrade.")` |

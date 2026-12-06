@@ -1,16 +1,17 @@
 ---
 type: FileExportedEventArgs
 namespace: Autodesk.Revit.DB.Events
-version: 2024
-members: 2
+version: 2026
+members: 3
 tags: [revit-api, class]
 ---
 
 # FileExportedEventArgs
 
-`Autodesk.Revit.DB.Events.FileExportedEventArgs` · Revit 2024 · 2 members
+`Autodesk.Revit.DB.Events.FileExportedEventArgs` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Property | Format | 2010 | `public ImportExportFileFormat Format { get ; }` |
-| Property | Path | 2010 | `public string Path { get ; }` |
+| Property | BackgroundOperation | — | `public bool BackgroundOperation { get ; }` |
+| Property | Format | — | `public ImportExportFileFormat Format { get ; }` |
+| Property | Path | — | `public string Path { get ; }` |

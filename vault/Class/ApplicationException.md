@@ -1,14 +1,14 @@
 ---
 type: ApplicationException
 namespace: Autodesk.Revit.Exceptions
-version: 2024
+version: 2026
 members: 2
 tags: [revit-api, class]
 ---
 
 # ApplicationException
 
-`Autodesk.Revit.Exceptions.ApplicationException` · Revit 2024 · 2 members
+`Autodesk.Revit.Exceptions.ApplicationException` · Revit 2026 · 2 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

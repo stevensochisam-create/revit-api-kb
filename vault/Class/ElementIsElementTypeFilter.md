@@ -1,17 +1,17 @@
 ---
 type: ElementIsElementTypeFilter
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 3
 tags: [revit-api, class]
 ---
 
 # ElementIsElementTypeFilter
 
-`Autodesk.Revit.DB.ElementIsElementTypeFilter` · Revit 2024 · 3 members
+`Autodesk.Revit.DB.ElementIsElementTypeFilter` · Revit 2026 · 3 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
 | Constructor | ElementIsElementTypeFilter | — | `` |
-| Constructor | ElementIsElementTypeFilter | 2011 | `public ElementIsElementTypeFilter ()` |
-| Method | PassesFilter | — | `` |
+| Constructor | ElementIsElementTypeFilter | — | `public ElementIsElementTypeFilter ()` |
+| Constructor | ElementIsElementTypeFilter(Boolean) | — | `public ElementIsElementTypeFilter ( bool inverted )` |

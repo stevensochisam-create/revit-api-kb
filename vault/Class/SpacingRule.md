@@ -1,14 +1,14 @@
 ---
 type: SpacingRule
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 13
 tags: [revit-api, class]
 ---
 
 # SpacingRule
 
-`Autodesk.Revit.DB.SpacingRule` · Revit 2024 · 13 members
+`Autodesk.Revit.DB.SpacingRule` · Revit 2026 · 13 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |

@@ -1,31 +1,31 @@
 ---
 type: ExternalService
 namespace: Autodesk.Revit.DB.ExternalService
-version: 2024
+version: 2026
 members: 17
 tags: [revit-api, class]
 ---
 
 # ExternalService
 
-`Autodesk.Revit.DB.ExternalService.ExternalService` · Revit 2024 · 17 members
+`Autodesk.Revit.DB.ExternalService.ExternalService` · Revit 2026 · 17 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
-| Method | AddServer | 2013 | `public void AddServer ( IExternalServer server )` |
+| Method | AddServer | — | `public void AddServer ( IExternalServer server )` |
 | Method | Dispose | — | `public void Dispose ()` |
-| Method | GetDefaultServerId | 2013 | `public Guid GetDefaultServerId ()` |
-| Method | GetOptions | 2014 | `public ExternalServiceOptions GetOptions ()` |
-| Method | GetPublicAccessKey | 2014 | `public Guid GetPublicAccessKey ()` |
-| Method | GetRegisteredServerIds | 2013 | `public IList < Guid > GetRegisteredServerIds ()` |
-| Method | GetServer | 2013 | `public IExternalServer GetServer ( Guid serverId )` |
-| Method | IsRegisteredServerId | 2013 | `public bool IsRegisteredServerId ( Guid serverId )` |
-| Method | RemoveServer | 2013 | `public void RemoveServer ( Guid serverId )` |
-| Property | Description | 2013 | `public string Description { get ; }` |
-| Property | IsSerializable | 2013 | `public bool IsSerializable { get ; }` |
-| Property | IsValidObject | 2014 | `public bool IsValidObject { get ; }` |
-| Property | Name | 2013 | `public string Name { get ; }` |
-| Property | NumberOfServers | 2013 | `public int NumberOfServers { get ; }` |
-| Property | ServiceId | 2013 | `public ExternalServiceId ServiceId { get ; }` |
-| Property | SupportActivation | 2024 | `public bool SupportActivation { get ; }` |
-| Property | VendorId | 2013 | `public string VendorId { get ; }` |
+| Method | GetDefaultServerId | — | `public Guid GetDefaultServerId ()` |
+| Method | GetOptions | — | `public ExternalServiceOptions GetOptions ()` |
+| Method | GetPublicAccessKey | — | `public Guid GetPublicAccessKey ()` |
+| Method | GetRegisteredServerIds | — | `public IList < Guid > GetRegisteredServerIds ()` |
+| Method | GetServer | — | `public IExternalServer GetServer ( Guid serverId )` |
+| Method | IsRegisteredServerId | — | `public bool IsRegisteredServerId ( Guid serverId )` |
+| Method | RemoveServer | — | `public void RemoveServer ( Guid serverId )` |
+| Property | Description | — | `public string Description { get ; }` |
+| Property | IsSerializable | — | `public bool IsSerializable { get ; }` |
+| Property | IsValidObject | — | `public bool IsValidObject { get ; }` |
+| Property | Name | — | `public string Name { get ; }` |
+| Property | NumberOfServers | — | `public int NumberOfServers { get ; }` |
+| Property | ServiceId | — | `public ExternalServiceId ServiceId { get ; }` |
+| Property | SupportActivation | — | `public bool SupportActivation { get ; }` |
+| Property | VendorId | — | `public string VendorId { get ; }` |

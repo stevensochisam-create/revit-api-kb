@@ -1,14 +1,14 @@
 ---
 type: ParameterTypeId
 namespace: Autodesk.Revit.DB
-version: 2024
-members: 3543
+version: 2026
+members: 3699
 tags: [revit-api, class]
 ---
 
 # ParameterTypeId
 
-`Autodesk.Revit.DB.ParameterTypeId` · Revit 2024 · 3543 members
+`Autodesk.Revit.DB.ParameterTypeId` · Revit 2026 · 3699 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -33,6 +33,7 @@ tags: [revit-api, class]
 | Property | AllModelTypeImage | — | `public static ForgeTypeId AllModelTypeImage { get ; }` |
 | Property | AllModelUrl | — | `public static ForgeTypeId AllModelUrl { get ; }` |
 | Property | AllowAutoEmbed | — | `public static ForgeTypeId AllowAutoEmbed { get ; }` |
+| Property | AllowMultipleSelection | — | `public static ForgeTypeId AllowMultipleSelection { get ; }` |
 | Property | AlternateUnits | — | `public static ForgeTypeId AlternateUnits { get ; }` |
 | Property | AlternateUnitsPrefix | — | `public static ForgeTypeId AlternateUnitsPrefix { get ; }` |
 | Property | AlternateUnitsSuffix | — | `public static ForgeTypeId AlternateUnitsSuffix { get ; }` |
@@ -85,6 +86,7 @@ tags: [revit-api, class]
 | Property | AnalyticalModelFloorAlignmentMethod | — | `public static ForgeTypeId AnalyticalModelFloorAlignmentMethod { get ; }` |
 | Property | AnalyticalModelFloorProjection | — | `public static ForgeTypeId AnalyticalModelFloorProjection { get ; }` |
 | Property | AnalyticalModelFoundationsMark | — | `public static ForgeTypeId AnalyticalModelFoundationsMark { get ; }` |
+| Property | AnalyticalModelHeightParam | — | `public static ForgeTypeId AnalyticalModelHeightParam { get ; }` |
 | Property | AnalyticalModelLength | — | `public static ForgeTypeId AnalyticalModelLength { get ; }` |
 | Property | AnalyticalModelManuallyAdjusted | — | `public static ForgeTypeId AnalyticalModelManuallyAdjusted { get ; }` |
 | Property | AnalyticalModelNodesMark | — | `public static ForgeTypeId AnalyticalModelNodesMark { get ; }` |
@@ -107,7 +109,9 @@ tags: [revit-api, class]
 | Property | AnalyticalModelWallBaseProjection | — | `public static ForgeTypeId AnalyticalModelWallBaseProjection { get ; }` |
 | Property | AnalyticalModelWallProjection | — | `public static ForgeTypeId AnalyticalModelWallProjection { get ; }` |
 | Property | AnalyticalModelWallTopProjection | — | `public static ForgeTypeId AnalyticalModelWallTopProjection { get ; }` |
+| Property | AnalyticalNodeCanBeHosted | — | `public static ForgeTypeId AnalyticalNodeCanBeHosted { get ; }` |
 | Property | AnalyticalNodeConnectionStatus | — | `public static ForgeTypeId AnalyticalNodeConnectionStatus { get ; }` |
+| Property | AnalyticalNodeType | — | `public static ForgeTypeId AnalyticalNodeType { get ; }` |
 | Property | AnalyticalPanelThickness | — | `public static ForgeTypeId AnalyticalPanelThickness { get ; }` |
 | Property | AnalyticalRoughness | — | `public static ForgeTypeId AnalyticalRoughness { get ; }` |
 | Property | AnalyticalSolarHeatGainCoefficient | — | `public static ForgeTypeId AnalyticalSolarHeatGainCoefficient { get ; }` |
@@ -121,12 +125,21 @@ tags: [revit-api, class]
 | Property | AnyPatternIdParam | — | `public static ForgeTypeId AnyPatternIdParam { get ; }` |
 | Property | AnyPatternIdParamNoNo | — | `public static ForgeTypeId AnyPatternIdParamNoNo { get ; }` |
 | Property | ArcCenterMark | — | `public static ForgeTypeId ArcCenterMark { get ; }` |
+| Property | ArcElemFixKeepConcentric | — | `public static ForgeTypeId ArcElemFixKeepConcentric { get ; }` |
 | Property | ArcLeaderParam | — | `public static ForgeTypeId ArcLeaderParam { get ; }` |
 | Property | ArcWallCntrMrkVisible | — | `public static ForgeTypeId ArcWallCntrMrkVisible { get ; }` |
 | Property | AreaSchemeId | — | `public static ForgeTypeId AreaSchemeId { get ; }` |
 | Property | AreaSchemeName | — | `public static ForgeTypeId AreaSchemeName { get ; }` |
 | Property | AreaType | — | `public static ForgeTypeId AreaType { get ; }` |
 | Property | AreaTypeText | — | `public static ForgeTypeId AreaTypeText { get ; }` |
+| Property | ArrayElementsAppendToEnd | — | `public static ForgeTypeId ArrayElementsAppendToEnd { get ; }` |
+| Property | ArrayGroupAndAssociate | — | `public static ForgeTypeId ArrayGroupAndAssociate { get ; }` |
+| Property | ArrayInstanceParameter | — | `public static ForgeTypeId ArrayInstanceParameter { get ; }` |
+| Property | ArrayLabel | — | `public static ForgeTypeId ArrayLabel { get ; }` |
+| Property | ArrayMoveTo | — | `public static ForgeTypeId ArrayMoveTo { get ; }` |
+| Property | ArrayNumber | — | `public static ForgeTypeId ArrayNumber { get ; }` |
+| Property | ArrayTypeIndex | — | `public static ForgeTypeId ArrayTypeIndex { get ; }` |
+| Property | ArrayTypeParameter | — | `public static ForgeTypeId ArrayTypeParameter { get ; }` |
 | Property | ArrowCentered | — | `public static ForgeTypeId ArrowCentered { get ; }` |
 | Property | ArrowClosed | — | `public static ForgeTypeId ArrowClosed { get ; }` |
 | Property | ArrowFilled | — | `public static ForgeTypeId ArrowFilled { get ; }` |
@@ -134,6 +147,8 @@ tags: [revit-api, class]
 | Property | ArrowType | — | `public static ForgeTypeId ArrowType { get ; }` |
 | Property | ArrowheadEndAtRiser | — | `public static ForgeTypeId ArrowheadEndAtRiser { get ; }` |
 | Property | ArrowheadType | — | `public static ForgeTypeId ArrowheadType { get ; }` |
+| Property | AssemblyCode | — | `public static ForgeTypeId AssemblyCode { get ; }` |
+| Property | AssemblyDescription | — | `public static ForgeTypeId AssemblyDescription { get ; }` |
 | Property | AssemblyName | — | `public static ForgeTypeId AssemblyName { get ; }` |
 | Property | AssemblyNamingCategory | — | `public static ForgeTypeId AssemblyNamingCategory { get ; }` |
 | Property | AssemblyPrecastFreeze | — | `public static ForgeTypeId AssemblyPrecastFreeze { get ; }` |
@@ -175,12 +190,13 @@ tags: [revit-api, class]
 | Property | BeamVJustificationOtherValue | — | `public static ForgeTypeId BeamVJustificationOtherValue { get ; }` |
 | Property | BendingDetailAngularDimensionTextPosition | — | `public static ForgeTypeId BendingDetailAngularDimensionTextPosition { get ; }` |
 | Property | BendingDetailDetailLevel | — | `public static ForgeTypeId BendingDetailDetailLevel { get ; }` |
-| Property | BendingDetailRepesentationFor3dBars | — | `public static ForgeTypeId BendingDetailRepesentationFor3dBars { get ; }` |
-| Property | BendingDetailSegmenetRepesentation | — | `public static ForgeTypeId BendingDetailSegmenetRepesentation { get ; }` |
+| Property | BendingDetailRepresentationFor3dBars | — | `public static ForgeTypeId BendingDetailRepresentationFor3dBars { get ; }` |
 | Property | BendingDetailSegmentLengthDimensionTextPosition | — | `public static ForgeTypeId BendingDetailSegmentLengthDimensionTextPosition { get ; }` |
+| Property | BendingDetailSegmentRepresentation | — | `public static ForgeTypeId BendingDetailSegmentRepresentation { get ; }` |
 | Property | BendingDetailTypeAngularDimensionOffset | — | `public static ForgeTypeId BendingDetailTypeAngularDimensionOffset { get ; }` |
 | Property | BendingDetailTypeAngularDimensionTypeId | — | `public static ForgeTypeId BendingDetailTypeAngularDimensionTypeId { get ; }` |
 | Property | BendingDetailTypeAngularDimensionsEnabled | — | `public static ForgeTypeId BendingDetailTypeAngularDimensionsEnabled { get ; }` |
+| Property | BendingDetailTypeAngularDimensionsForCranksEnabled | — | `public static ForgeTypeId BendingDetailTypeAngularDimensionsForCranksEnabled { get ; }` |
 | Property | BendingDetailTypeAngularDimensionsForHooksEnabled | — | `public static ForgeTypeId BendingDetailTypeAngularDimensionsForHooksEnabled { get ; }` |
 | Property | BendingDetailTypeAngularDimensionsMeasurement | — | `public static ForgeTypeId BendingDetailTypeAngularDimensionsMeasurement { get ; }` |
 | Property | BendingDetailTypeBendDiameterDimensionsEnabled | — | `public static ForgeTypeId BendingDetailTypeBendDiameterDimensionsEnabled { get ; }` |
@@ -189,6 +205,8 @@ tags: [revit-api, class]
 | Property | BendingDetailTypeDiameterDimensionTypeId | — | `public static ForgeTypeId BendingDetailTypeDiameterDimensionTypeId { get ; }` |
 | Property | BendingDetailTypeOrthogonalAndOverallDimesionsEnabled | — | `public static ForgeTypeId BendingDetailTypeOrthogonalAndOverallDimesionsEnabled { get ; }` |
 | Property | BendingDetailTypeRadialDimensionTypeId | — | `public static ForgeTypeId BendingDetailTypeRadialDimensionTypeId { get ; }` |
+| Property | BendingDetailTypeSchematicHeight | — | `public static ForgeTypeId BendingDetailTypeSchematicHeight { get ; }` |
+| Property | BendingDetailTypeSchematicWidth | — | `public static ForgeTypeId BendingDetailTypeSchematicWidth { get ; }` |
 | Property | BendingDetailTypeSegmentLengthDimensionTypeId | — | `public static ForgeTypeId BendingDetailTypeSegmentLengthDimensionTypeId { get ; }` |
 | Property | BendingDetailTypeSegmentLengthDimensionsEnabled | — | `public static ForgeTypeId BendingDetailTypeSegmentLengthDimensionsEnabled { get ; }` |
 | Property | BendingDetailTypeSegmentLengthDimensionsForHooksEnabled | — | `public static ForgeTypeId BendingDetailTypeSegmentLengthDimensionsForHooksEnabled { get ; }` |
@@ -197,10 +215,13 @@ tags: [revit-api, class]
 | Property | BendingDetailTypeSegmentLengthsForArcsDisplayOption | — | `public static ForgeTypeId BendingDetailTypeSegmentLengthsForArcsDisplayOption { get ; }` |
 | Property | BendingDetailTypeShowAngularDimensionsFor | — | `public static ForgeTypeId BendingDetailTypeShowAngularDimensionsFor { get ; }` |
 | Property | BendingDetailTypeShowBarBendingUsing | — | `public static ForgeTypeId BendingDetailTypeShowBarBendingUsing { get ; }` |
+| Property | BendingDetailTypeTagTypeId | — | `public static ForgeTypeId BendingDetailTypeTagTypeId { get ; }` |
 | Property | BendingDetailVaryingRebarDimension | — | `public static ForgeTypeId BendingDetailVaryingRebarDimension { get ; }` |
+| Property | BendingdetailPosition | — | `public static ForgeTypeId BendingdetailPosition { get ; }` |
 | Property | BentFabricParamBendDirection | — | `public static ForgeTypeId BentFabricParamBendDirection { get ; }` |
 | Property | BentFabricParamLongitudinalCutLength | — | `public static ForgeTypeId BentFabricParamLongitudinalCutLength { get ; }` |
 | Property | BentFabricParamStraightWiresLocation | — | `public static ForgeTypeId BentFabricParamStraightWiresLocation { get ; }` |
+| Property | BlendDepthParam | — | `public static ForgeTypeId BlendDepthParam { get ; }` |
 | Property | BlendEndParam | — | `public static ForgeTypeId BlendEndParam { get ; }` |
 | Property | BlendStartParam | — | `public static ForgeTypeId BlendStartParam { get ; }` |
 | Property | BoundaryAreaRestraintX | — | `public static ForgeTypeId BoundaryAreaRestraintX { get ; }` |
@@ -274,6 +295,8 @@ tags: [revit-api, class]
 | Property | CircuitPhaseParam | — | `public static ForgeTypeId CircuitPhaseParam { get ; }` |
 | Property | CircuitWaysParam | — | `public static ForgeTypeId CircuitWaysParam { get ; }` |
 | Property | CircularFramingDiameter | — | `public static ForgeTypeId CircularFramingDiameter { get ; }` |
+| Property | ClassificationCode | — | `public static ForgeTypeId ClassificationCode { get ; }` |
+| Property | ClassificationDescription | — | `public static ForgeTypeId ClassificationDescription { get ; }` |
 | Property | ClearCover | — | `public static ForgeTypeId ClearCover { get ; }` |
 | Property | ClearCoverBottom | — | `public static ForgeTypeId ClearCoverBottom { get ; }` |
 | Property | ClearCoverExterior | — | `public static ForgeTypeId ClearCoverExterior { get ; }` |
@@ -315,7 +338,6 @@ tags: [revit-api, class]
 | Property | ConnectorUtilityParam | — | `public static ForgeTypeId ConnectorUtilityParam { get ; }` |
 | Property | ConnectorVisibleSize | — | `public static ForgeTypeId ConnectorVisibleSize { get ; }` |
 | Property | ConnectorWidth | — | `public static ForgeTypeId ConnectorWidth { get ; }` |
-| Property | ConstraintFixedOffset | — | `public static ForgeTypeId ConstraintFixedOffset { get ; }` |
 | Property | ConstructionIsSchematic | — | `public static ForgeTypeId ConstructionIsSchematic { get ; }` |
 | Property | ConstructionName | — | `public static ForgeTypeId ConstructionName { get ; }` |
 | Property | ContinuousFootingBearingWidth | — | `public static ForgeTypeId ContinuousFootingBearingWidth { get ; }` |
@@ -365,6 +387,7 @@ tags: [revit-api, class]
 | Property | CouplerWidth | — | `public static ForgeTypeId CouplerWidth { get ; }` |
 | Property | CoverTypeLength | — | `public static ForgeTypeId CoverTypeLength { get ; }` |
 | Property | CoverTypeName | — | `public static ForgeTypeId CoverTypeName { get ; }` |
+| Property | CreateChain | — | `public static ForgeTypeId CreateChain { get ; }` |
 | Property | CurtainGridBaseOrientation | — | `public static ForgeTypeId CurtainGridBaseOrientation { get ; }` |
 | Property | CurtainVersionParam | — | `public static ForgeTypeId CurtainVersionParam { get ; }` |
 | Property | CurtainWallPanelHostId | — | `public static ForgeTypeId CurtainWallPanelHostId { get ; }` |
@@ -464,10 +487,6 @@ tags: [revit-api, class]
 | Property | DatumPlaneDefinesWallClosure | — | `public static ForgeTypeId DatumPlaneDefinesWallClosure { get ; }` |
 | Property | DatumText | — | `public static ForgeTypeId DatumText { get ; }` |
 | Property | DatumVolumeOfInterest | — | `public static ForgeTypeId DatumVolumeOfInterest { get ; }` |
-| Property | DebugtabDataboundcontrolsdemoBoolean | — | `public static ForgeTypeId DebugtabDataboundcontrolsdemoBoolean { get ; }` |
-| Property | DebugtabDataboundcontrolsdemoDouble | — | `public static ForgeTypeId DebugtabDataboundcontrolsdemoDouble { get ; }` |
-| Property | DebugtabDataboundcontrolsdemoEnum | — | `public static ForgeTypeId DebugtabDataboundcontrolsdemoEnum { get ; }` |
-| Property | DebugtabDataboundcontrolsdemoInteger | — | `public static ForgeTypeId DebugtabDataboundcontrolsdemoInteger { get ; }` |
 | Property | DecalAttributes | — | `public static ForgeTypeId DecalAttributes { get ; }` |
 | Property | DecalHeight | — | `public static ForgeTypeId DecalHeight { get ; }` |
 | Property | DecalLockProportions | — | `public static ForgeTypeId DecalLockProportions { get ; }` |
@@ -494,6 +513,7 @@ tags: [revit-api, class]
 | Property | DimLabel | — | `public static ForgeTypeId DimLabel { get ; }` |
 | Property | DimLabelGpShow | — | `public static ForgeTypeId DimLabelGpShow { get ; }` |
 | Property | DimLabelIsInstance | — | `public static ForgeTypeId DimLabelIsInstance { get ; }` |
+| Property | DimLabelIsType | — | `public static ForgeTypeId DimLabelIsType { get ; }` |
 | Property | DimLeader | — | `public static ForgeTypeId DimLeader { get ; }` |
 | Property | DimLeaderArrowhead | — | `public static ForgeTypeId DimLeaderArrowhead { get ; }` |
 | Property | DimLeaderDisplayCondition | — | `public static ForgeTypeId DimLeaderDisplayCondition { get ; }` |
@@ -623,6 +643,7 @@ tags: [revit-api, class]
 | Property | DpartShapeModified | — | `public static ForgeTypeId DpartShapeModified { get ; }` |
 | Property | DpartVolumeComputed | — | `public static ForgeTypeId DpartVolumeComputed { get ; }` |
 | Property | DrawForEachRun | — | `public static ForgeTypeId DrawForEachRun { get ; }` |
+| Property | DuctInsulationThickness | — | `public static ForgeTypeId DuctInsulationThickness { get ; }` |
 | Property | DuctRoughness | — | `public static ForgeTypeId DuctRoughness { get ; }` |
 | Property | DuctTerminalEngagementLength | — | `public static ForgeTypeId DuctTerminalEngagementLength { get ; }` |
 | Property | EdgeLinework | — | `public static ForgeTypeId EdgeLinework { get ; }` |
@@ -657,6 +678,7 @@ tags: [revit-api, class]
 | Property | ElevWidth | — | `public static ForgeTypeId ElevWidth { get ; }` |
 | Property | ElevatnTag | — | `public static ForgeTypeId ElevatnTag { get ; }` |
 | Property | EllipseFocusMrkVisible | — | `public static ForgeTypeId EllipseFocusMrkVisible { get ; }` |
+| Property | EllipseModificationKeepsRatio | — | `public static ForgeTypeId EllipseModificationKeepsRatio { get ; }` |
 | Property | EllipseXParam | — | `public static ForgeTypeId EllipseXParam { get ; }` |
 | Property | EllipseYParam | — | `public static ForgeTypeId EllipseYParam { get ; }` |
 | Property | EndExtension | — | `public static ForgeTypeId EndExtension { get ; }` |
@@ -669,6 +691,7 @@ tags: [revit-api, class]
 | Property | EnergyAnalysisAdvancedOptions | — | `public static ForgeTypeId EnergyAnalysisAdvancedOptions { get ; }` |
 | Property | EnergyAnalysisBuildingOperatingSchedule | — | `public static ForgeTypeId EnergyAnalysisBuildingOperatingSchedule { get ; }` |
 | Property | EnergyAnalysisConceptualConstruction | — | `public static ForgeTypeId EnergyAnalysisConceptualConstruction { get ; }` |
+| Property | EnergyAnalysisConstructionJson | — | `public static ForgeTypeId EnergyAnalysisConstructionJson { get ; }` |
 | Property | EnergyAnalysisCreateAnalyticalModel | — | `public static ForgeTypeId EnergyAnalysisCreateAnalyticalModel { get ; }` |
 | Property | EnergyAnalysisCurrentViewOnly | — | `public static ForgeTypeId EnergyAnalysisCurrentViewOnly { get ; }` |
 | Property | EnergyAnalysisGlazingIsShaded | — | `public static ForgeTypeId EnergyAnalysisGlazingIsShaded { get ; }` |
@@ -686,14 +709,22 @@ tags: [revit-api, class]
 | Property | EnergyAnalysisSillHeight | — | `public static ForgeTypeId EnergyAnalysisSillHeight { get ; }` |
 | Property | EnergyAnalysisSkylightWidth | — | `public static ForgeTypeId EnergyAnalysisSkylightWidth { get ; }` |
 | Property | EnergyAnalysisSpaceBoundingParam | — | `public static ForgeTypeId EnergyAnalysisSpaceBoundingParam { get ; }` |
+| Property | EnergyAnalysisSpaceJson | — | `public static ForgeTypeId EnergyAnalysisSpaceJson { get ; }` |
 | Property | EnergyAnalysisVerticalVoidThreshold | — | `public static ForgeTypeId EnergyAnalysisVerticalVoidThreshold { get ; }` |
+| Property | EnergyAnalysisWindowTypeJson | — | `public static ForgeTypeId EnergyAnalysisWindowTypeJson { get ; }` |
+| Property | EnergyAnalysisZoneDataJson | — | `public static ForgeTypeId EnergyAnalysisZoneDataJson { get ; }` |
 | Property | EqualityFormula | — | `public static ForgeTypeId EqualityFormula { get ; }` |
 | Property | EqualityTextForAngularDim | — | `public static ForgeTypeId EqualityTextForAngularDim { get ; }` |
 | Property | EqualityTextForContinuousLinearDim | — | `public static ForgeTypeId EqualityTextForContinuousLinearDim { get ; }` |
 | Property | EqualityWitnessDisplay | — | `public static ForgeTypeId EqualityWitnessDisplay { get ; }` |
+| Property | ExcavationElementFamilyAndType | — | `public static ForgeTypeId ExcavationElementFamilyAndType { get ; }` |
+| Property | ExcavationElementId | — | `public static ForgeTypeId ExcavationElementId { get ; }` |
+| Property | ExcavationVolume | — | `public static ForgeTypeId ExcavationVolume { get ; }` |
+| Property | ExcavationVolumeOnToposolid | — | `public static ForgeTypeId ExcavationVolumeOnToposolid { get ; }` |
 | Property | ExchangeEntityId | — | `public static ForgeTypeId ExchangeEntityId { get ; }` |
 | Property | ExchangeId | — | `public static ForgeTypeId ExchangeId { get ; }` |
 | Property | ExtrusionAutoParams | — | `public static ForgeTypeId ExtrusionAutoParams { get ; }` |
+| Property | ExtrusionDepthParam | — | `public static ForgeTypeId ExtrusionDepthParam { get ; }` |
 | Property | ExtrusionEndParam | — | `public static ForgeTypeId ExtrusionEndParam { get ; }` |
 | Property | ExtrusionLength | — | `public static ForgeTypeId ExtrusionLength { get ; }` |
 | Property | ExtrusionStartParam | — | `public static ForgeTypeId ExtrusionStartParam { get ; }` |
@@ -724,6 +755,7 @@ tags: [revit-api, class]
 | Property | FabricParamSpanTagComponentReference | — | `public static ForgeTypeId FabricParamSpanTagComponentReference { get ; }` |
 | Property | FabricParamTagView | — | `public static ForgeTypeId FabricParamTagView { get ; }` |
 | Property | FabricParamTotalSheetMass | — | `public static ForgeTypeId FabricParamTotalSheetMass { get ; }` |
+| Property | FabricParamWiresAtCover | — | `public static ForgeTypeId FabricParamWiresAtCover { get ; }` |
 | Property | FabricSheetDefaultMajorLapspliceLength | — | `public static ForgeTypeId FabricSheetDefaultMajorLapspliceLength { get ; }` |
 | Property | FabricSheetDefaultMinorLapspliceLength | — | `public static ForgeTypeId FabricSheetDefaultMinorLapspliceLength { get ; }` |
 | Property | FabricSheetLength | — | `public static ForgeTypeId FabricSheetLength { get ; }` |
@@ -768,6 +800,7 @@ tags: [revit-api, class]
 | Property | FabricationInsulationSpecificationAbbreviation | — | `public static ForgeTypeId FabricationInsulationSpecificationAbbreviation { get ; }` |
 | Property | FabricationLevelParam | — | `public static ForgeTypeId FabricationLevelParam { get ; }` |
 | Property | FabricationMaterialAbbreviation | — | `public static ForgeTypeId FabricationMaterialAbbreviation { get ; }` |
+| Property | FabricationMaterialGauge | — | `public static ForgeTypeId FabricationMaterialGauge { get ; }` |
 | Property | FabricationOffsetParam | — | `public static ForgeTypeId FabricationOffsetParam { get ; }` |
 | Property | FabricationPartAlias | — | `public static ForgeTypeId FabricationPartAlias { get ; }` |
 | Property | FabricationPartAngle | — | `public static ForgeTypeId FabricationPartAngle { get ; }` |
@@ -865,6 +898,7 @@ tags: [revit-api, class]
 | Property | FamilyLevelParam | — | `public static ForgeTypeId FamilyLevelParam { get ; }` |
 | Property | FamilyLineLengthParam | — | `public static ForgeTypeId FamilyLineLengthParam { get ; }` |
 | Property | FamilyNamePseudoParam | — | `public static ForgeTypeId FamilyNamePseudoParam { get ; }` |
+| Property | FamilyNestingBehavior | — | `public static ForgeTypeId FamilyNestingBehavior { get ; }` |
 | Property | FamilyRenderingType | — | `public static ForgeTypeId FamilyRenderingType { get ; }` |
 | Property | FamilyRfaPathPseudoParam | — | `public static ForgeTypeId FamilyRfaPathPseudoParam { get ; }` |
 | Property | FamilyRotateTextWithComponent | — | `public static ForgeTypeId FamilyRotateTextWithComponent { get ; }` |
@@ -882,6 +916,7 @@ tags: [revit-api, class]
 | Property | FamilyTopLevelParam | — | `public static ForgeTypeId FamilyTopLevelParam { get ; }` |
 | Property | FamilyUsagePseudoParam | — | `public static ForgeTypeId FamilyUsagePseudoParam { get ; }` |
 | Property | FamilyUsePrecutShape | — | `public static ForgeTypeId FamilyUsePrecutShape { get ; }` |
+| Property | FamilyUsingMultiple | — | `public static ForgeTypeId FamilyUsingMultiple { get ; }` |
 | Property | FamilyWidthParam | — | `public static ForgeTypeId FamilyWidthParam { get ; }` |
 | Property | FamilyWindowInsetParam | — | `public static ForgeTypeId FamilyWindowInsetParam { get ; }` |
 | Property | FamilyWorkPlaneBased | — | `public static ForgeTypeId FamilyWorkPlaneBased { get ; }` |
@@ -1007,6 +1042,7 @@ tags: [revit-api, class]
 | Property | HostPerimeterComputed | — | `public static ForgeTypeId HostPerimeterComputed { get ; }` |
 | Property | HostSseCurvedEdgeConditionParam | — | `public static ForgeTypeId HostSseCurvedEdgeConditionParam { get ; }` |
 | Property | HostVolumeComputed | — | `public static ForgeTypeId HostVolumeComputed { get ; }` |
+| Property | Hosted | — | `public static ForgeTypeId Hosted { get ; }` |
 | Property | IconIndexParam | — | `public static ForgeTypeId IconIndexParam { get ; }` |
 | Property | IdParam | — | `public static ForgeTypeId IdParam { get ; }` |
 | Property | IfcApplicationName | — | `public static ForgeTypeId IfcApplicationName { get ; }` |
@@ -1019,6 +1055,7 @@ tags: [revit-api, class]
 | Property | IfcExportPredefinedtype | — | `public static ForgeTypeId IfcExportPredefinedtype { get ; }` |
 | Property | IfcExportPredefinedtypeType | — | `public static ForgeTypeId IfcExportPredefinedtypeType { get ; }` |
 | Property | IfcGuid | — | `public static ForgeTypeId IfcGuid { get ; }` |
+| Property | IfcImportMaterialName | — | `public static ForgeTypeId IfcImportMaterialName { get ; }` |
 | Property | IfcOrganization | — | `public static ForgeTypeId IfcOrganization { get ; }` |
 | Property | IfcProjectGuid | — | `public static ForgeTypeId IfcProjectGuid { get ; }` |
 | Property | IfcSiteGuid | — | `public static ForgeTypeId IfcSiteGuid { get ; }` |
@@ -1040,6 +1077,7 @@ tags: [revit-api, class]
 | Property | ImportInstanceScale | — | `public static ForgeTypeId ImportInstanceScale { get ; }` |
 | Property | ImportScale | — | `public static ForgeTypeId ImportScale { get ; }` |
 | Property | ImportSymbolName | — | `public static ForgeTypeId ImportSymbolName { get ; }` |
+| Property | IndividualExcavationVolume | — | `public static ForgeTypeId IndividualExcavationVolume { get ; }` |
 | Property | InfrastructureAlignmentDescription | — | `public static ForgeTypeId InfrastructureAlignmentDescription { get ; }` |
 | Property | InfrastructureAlignmentDisplayedEndStation | — | `public static ForgeTypeId InfrastructureAlignmentDisplayedEndStation { get ; }` |
 | Property | InfrastructureAlignmentDisplayedStartStation | — | `public static ForgeTypeId InfrastructureAlignmentDisplayedStartStation { get ; }` |
@@ -1063,6 +1101,7 @@ tags: [revit-api, class]
 | Property | InteriorTickDisplay | — | `public static ForgeTypeId InteriorTickDisplay { get ; }` |
 | Property | IsVisibleParam | — | `public static ForgeTypeId IsVisibleParam { get ; }` |
 | Property | JoinStrengthOrder | — | `public static ForgeTypeId JoinStrengthOrder { get ; }` |
+| Property | JointGapParam | — | `public static ForgeTypeId JointGapParam { get ; }` |
 | Property | JoistSystemClearSpacingParam | — | `public static ForgeTypeId JoistSystemClearSpacingParam { get ; }` |
 | Property | JoistSystemElemTagNewMembersView | — | `public static ForgeTypeId JoistSystemElemTagNewMembersView { get ; }` |
 | Property | JoistSystemFixedSpacingParam | — | `public static ForgeTypeId JoistSystemFixedSpacingParam { get ; }` |
@@ -1099,11 +1138,14 @@ tags: [revit-api, class]
 | Property | LayerTypeMaterials | — | `public static ForgeTypeId LayerTypeMaterials { get ; }` |
 | Property | LayerTypeThickness | — | `public static ForgeTypeId LayerTypeThickness { get ; }` |
 | Property | LayoutnodeCurvetypeParam | — | `public static ForgeTypeId LayoutnodeCurvetypeParam { get ; }` |
+| Property | LeaderAngle | — | `public static ForgeTypeId LeaderAngle { get ; }` |
 | Property | LeaderArrowWidth | — | `public static ForgeTypeId LeaderArrowWidth { get ; }` |
 | Property | LeaderArrowhead | — | `public static ForgeTypeId LeaderArrowhead { get ; }` |
 | Property | LeaderLeftAttachment | — | `public static ForgeTypeId LeaderLeftAttachment { get ; }` |
+| Property | LeaderLength | — | `public static ForgeTypeId LeaderLength { get ; }` |
 | Property | LeaderLine | — | `public static ForgeTypeId LeaderLine { get ; }` |
 | Property | LeaderOffsetSheet | — | `public static ForgeTypeId LeaderOffsetSheet { get ; }` |
+| Property | LeaderOrientation | — | `public static ForgeTypeId LeaderOrientation { get ; }` |
 | Property | LeaderRightAttachment | — | `public static ForgeTypeId LeaderRightAttachment { get ; }` |
 | Property | LegendComponent | — | `public static ForgeTypeId LegendComponent { get ; }` |
 | Property | LegendComponentDetailLevel | — | `public static ForgeTypeId LegendComponentDetailLevel { get ; }` |
@@ -1207,6 +1249,7 @@ tags: [revit-api, class]
 | Property | LowestAssociatedLevel | — | `public static ForgeTypeId LowestAssociatedLevel { get ; }` |
 | Property | LvMullionLeg1 | — | `public static ForgeTypeId LvMullionLeg1 { get ; }` |
 | Property | LvMullionLeg2 | — | `public static ForgeTypeId LvMullionLeg2 { get ; }` |
+| Property | MakeSurfaceFromClosedLoops | — | `public static ForgeTypeId MakeSurfaceFromClosedLoops { get ; }` |
 | Property | MarkupsCreated | — | `public static ForgeTypeId MarkupsCreated { get ; }` |
 | Property | MarkupsCreator | — | `public static ForgeTypeId MarkupsCreator { get ; }` |
 | Property | MarkupsHistory | — | `public static ForgeTypeId MarkupsHistory { get ; }` |
@@ -1271,12 +1314,17 @@ tags: [revit-api, class]
 | Property | MepAirloopHeatexchangerType | — | `public static ForgeTypeId MepAirloopHeatexchangerType { get ; }` |
 | Property | MepAirloopPreheatCoiltype | — | `public static ForgeTypeId MepAirloopPreheatCoiltype { get ; }` |
 | Property | MepAnalyticalCriticalpathParam | — | `public static ForgeTypeId MepAnalyticalCriticalpathParam { get ; }` |
+| Property | MepAnalyticalCriticalsequence | — | `public static ForgeTypeId MepAnalyticalCriticalsequence { get ; }` |
+| Property | MepAnalyticalElecApparentPowerRating | — | `public static ForgeTypeId MepAnalyticalElecApparentPowerRating { get ; }` |
 | Property | MepAnalyticalElecCurrent | — | `public static ForgeTypeId MepAnalyticalElecCurrent { get ; }` |
 | Property | MepAnalyticalElecCurrentRating | — | `public static ForgeTypeId MepAnalyticalElecCurrentRating { get ; }` |
 | Property | MepAnalyticalElecVoltage | — | `public static ForgeTypeId MepAnalyticalElecVoltage { get ; }` |
 | Property | MepAnalyticalEquipmentName | — | `public static ForgeTypeId MepAnalyticalEquipmentName { get ; }` |
+| Property | MepAnalyticalHeadersegment | — | `public static ForgeTypeId MepAnalyticalHeadersegment { get ; }` |
+| Property | MepAnalyticalHydraulicloop | — | `public static ForgeTypeId MepAnalyticalHydraulicloop { get ; }` |
 | Property | MepAnalyticalLoopBoundaryParam | — | `public static ForgeTypeId MepAnalyticalLoopBoundaryParam { get ; }` |
 | Property | MepAnalyticalLoopName | — | `public static ForgeTypeId MepAnalyticalLoopName { get ; }` |
+| Property | MepAnalyticalNetwork | — | `public static ForgeTypeId MepAnalyticalNetwork { get ; }` |
 | Property | MepAnalyticalPipeDesignflow | — | `public static ForgeTypeId MepAnalyticalPipeDesignflow { get ; }` |
 | Property | MepChilledWaterLoop | — | `public static ForgeTypeId MepChilledWaterLoop { get ; }` |
 | Property | MepCondenserWaterLoop | — | `public static ForgeTypeId MepCondenserWaterLoop { get ; }` |
@@ -1287,6 +1335,7 @@ tags: [revit-api, class]
 | Property | MepEquipmentClassification | — | `public static ForgeTypeId MepEquipmentClassification { get ; }` |
 | Property | MepHeatingCoilType | — | `public static ForgeTypeId MepHeatingCoilType { get ; }` |
 | Property | MepHeatingHotwaterLoop | — | `public static ForgeTypeId MepHeatingHotwaterLoop { get ; }` |
+| Property | MepHorizontailOffset | — | `public static ForgeTypeId MepHorizontailOffset { get ; }` |
 | Property | MepIgnoreFlowAnalysis | — | `public static ForgeTypeId MepIgnoreFlowAnalysis { get ; }` |
 | Property | MepLowerBottomElevation | — | `public static ForgeTypeId MepLowerBottomElevation { get ; }` |
 | Property | MepLowerBottomElevationIncludeInsulation | — | `public static ForgeTypeId MepLowerBottomElevationIncludeInsulation { get ; }` |
@@ -1301,6 +1350,12 @@ tags: [revit-api, class]
 | Property | MepProfileTypeParam | — | `public static ForgeTypeId MepProfileTypeParam { get ; }` |
 | Property | MepReheatCoilType | — | `public static ForgeTypeId MepReheatCoilType { get ; }` |
 | Property | MepReheatHotwaterLoop | — | `public static ForgeTypeId MepReheatHotwaterLoop { get ; }` |
+| Property | MepSegmentElementTypename | — | `public static ForgeTypeId MepSegmentElementTypename { get ; }` |
+| Property | MepSegmentFamilyname | — | `public static ForgeTypeId MepSegmentFamilyname { get ; }` |
+| Property | MepSegmentFlowCharacteristic | — | `public static ForgeTypeId MepSegmentFlowCharacteristic { get ; }` |
+| Property | MepSegmentLength | — | `public static ForgeTypeId MepSegmentLength { get ; }` |
+| Property | MepSegmentOverride | — | `public static ForgeTypeId MepSegmentOverride { get ; }` |
+| Property | MepSegmentSystemorservice | — | `public static ForgeTypeId MepSegmentSystemorservice { get ; }` |
 | Property | MepSpotBottomElevation | — | `public static ForgeTypeId MepSpotBottomElevation { get ; }` |
 | Property | MepSpotBottomElevationIncludeInsulation | — | `public static ForgeTypeId MepSpotBottomElevationIncludeInsulation { get ; }` |
 | Property | MepSpotCenterlineElevation | — | `public static ForgeTypeId MepSpotCenterlineElevation { get ; }` |
@@ -1322,11 +1377,15 @@ tags: [revit-api, class]
 | Property | MepZoneEquipmentDrawVentilation | — | `public static ForgeTypeId MepZoneEquipmentDrawVentilation { get ; }` |
 | Property | MepZoneEquipmentType | — | `public static ForgeTypeId MepZoneEquipmentType { get ; }` |
 | Property | MepZoneHotwaterLoop | — | `public static ForgeTypeId MepZoneHotwaterLoop { get ; }` |
+| Property | MirrorCopy | — | `public static ForgeTypeId MirrorCopy { get ; }` |
 | Property | ModelCategoryIdParam | — | `public static ForgeTypeId ModelCategoryIdParam { get ; }` |
 | Property | ModelGraphicsStyle | — | `public static ForgeTypeId ModelGraphicsStyle { get ; }` |
 | Property | ModelGraphicsStyleAnonDraft | — | `public static ForgeTypeId ModelGraphicsStyleAnonDraft { get ; }` |
 | Property | ModelOrSymbolic | — | `public static ForgeTypeId ModelOrSymbolic { get ; }` |
 | Property | ModelTextSize | — | `public static ForgeTypeId ModelTextSize { get ; }` |
+| Property | MoveConstrain | — | `public static ForgeTypeId MoveConstrain { get ; }` |
+| Property | MoveDisjoin | — | `public static ForgeTypeId MoveDisjoin { get ; }` |
+| Property | MoveMultiple | — | `public static ForgeTypeId MoveMultiple { get ; }` |
 | Property | MovesWithGridParam | — | `public static ForgeTypeId MovesWithGridParam { get ; }` |
 | Property | MullionAngle | — | `public static ForgeTypeId MullionAngle { get ; }` |
 | Property | MullionCornerType | — | `public static ForgeTypeId MullionCornerType { get ; }` |
@@ -1358,8 +1417,6 @@ tags: [revit-api, class]
 | Property | ObjectStyleMaterialIdParam | — | `public static ForgeTypeId ObjectStyleMaterialIdParam { get ; }` |
 | Property | OffsetFromReferenceBase | — | `public static ForgeTypeId OffsetFromReferenceBase { get ; }` |
 | Property | OffsetfacesShowShapeHandles | — | `public static ForgeTypeId OffsetfacesShowShapeHandles { get ; }` |
-| Property | OmniclassCode | — | `public static ForgeTypeId OmniclassCode { get ; }` |
-| Property | OmniclassDescription | — | `public static ForgeTypeId OmniclassDescription { get ; }` |
 | Property | OptionName | — | `public static ForgeTypeId OptionName { get ; }` |
 | Property | OptionSetId | — | `public static ForgeTypeId OptionSetId { get ; }` |
 | Property | OptionSetName | — | `public static ForgeTypeId OptionSetName { get ; }` |
@@ -1369,6 +1426,7 @@ tags: [revit-api, class]
 | Property | OvalFramingHeight | — | `public static ForgeTypeId OvalFramingHeight { get ; }` |
 | Property | OvalFramingWidth | — | `public static ForgeTypeId OvalFramingWidth { get ; }` |
 | Property | PaddingLength | — | `public static ForgeTypeId PaddingLength { get ; }` |
+| Property | PanelId | — | `public static ForgeTypeId PanelId { get ; }` |
 | Property | PanelScheduleName | — | `public static ForgeTypeId PanelScheduleName { get ; }` |
 | Property | PartMakerDivisionProfileOffset | — | `public static ForgeTypeId PartMakerDivisionProfileOffset { get ; }` |
 | Property | PartMakerSplitterProfile | — | `public static ForgeTypeId PartMakerSplitterProfile { get ; }` |
@@ -1486,6 +1544,7 @@ tags: [revit-api, class]
 | Property | PhyMaterialParamYoungModn1 | — | `public static ForgeTypeId PhyMaterialParamYoungModn1 { get ; }` |
 | Property | PhyMaterialParamYoungModn2 | — | `public static ForgeTypeId PhyMaterialParamYoungModn2 { get ; }` |
 | Property | PhyMaterialProperties | — | `public static ForgeTypeId PhyMaterialProperties { get ; }` |
+| Property | PipeInsulationThickness | — | `public static ForgeTypeId PipeInsulationThickness { get ; }` |
 | Property | PipeRoughness | — | `public static ForgeTypeId PipeRoughness { get ; }` |
 | Property | PipeVelocityPressure | — | `public static ForgeTypeId PipeVelocityPressure { get ; }` |
 | Property | PipingConnectionType | — | `public static ForgeTypeId PipingConnectionType { get ; }` |
@@ -1504,6 +1563,8 @@ tags: [revit-api, class]
 | Property | PlanViewRange | — | `public static ForgeTypeId PlanViewRange { get ; }` |
 | Property | PlanViewTopClipHeight | — | `public static ForgeTypeId PlanViewTopClipHeight { get ; }` |
 | Property | PlanViewViewDir | — | `public static ForgeTypeId PlanViewViewDir { get ; }` |
+| Property | PlaneSelectionParam | — | `public static ForgeTypeId PlaneSelectionParam { get ; }` |
+| Property | PlaneShowParam | — | `public static ForgeTypeId PlaneShowParam { get ; }` |
 | Property | PlumbingFixturesCwConnection | — | `public static ForgeTypeId PlumbingFixturesCwConnection { get ; }` |
 | Property | PlumbingFixturesDrain | — | `public static ForgeTypeId PlumbingFixturesDrain { get ; }` |
 | Property | PlumbingFixturesHwConnection | — | `public static ForgeTypeId PlumbingFixturesHwConnection { get ; }` |
@@ -1586,6 +1647,7 @@ tags: [revit-api, class]
 | Property | ProjectRevisionSequenceNum | — | `public static ForgeTypeId ProjectRevisionSequenceNum { get ; }` |
 | Property | ProjectStatus | — | `public static ForgeTypeId ProjectStatus { get ; }` |
 | Property | ProjectedSurfaceArea | — | `public static ForgeTypeId ProjectedSurfaceArea { get ; }` |
+| Property | ProjectionType | — | `public static ForgeTypeId ProjectionType { get ; }` |
 | Property | PropertyArea | — | `public static ForgeTypeId PropertyArea { get ; }` |
 | Property | PropertyAreaOpen | — | `public static ForgeTypeId PropertyAreaOpen { get ; }` |
 | Property | PropertyAreaUnits | — | `public static ForgeTypeId PropertyAreaUnits { get ; }` |
@@ -1706,6 +1768,7 @@ tags: [revit-api, class]
 | Property | RbsCurvetypeMultishapeTransitionRectovalParam | — | `public static ForgeTypeId RbsCurvetypeMultishapeTransitionRectovalParam { get ; }` |
 | Property | RbsCurvetypePreferredBranchParam | — | `public static ForgeTypeId RbsCurvetypePreferredBranchParam { get ; }` |
 | Property | RbsDistributionsysConfigParam | — | `public static ForgeTypeId RbsDistributionsysConfigParam { get ; }` |
+| Property | RbsDistributionsysHlPhaseParam | — | `public static ForgeTypeId RbsDistributionsysHlPhaseParam { get ; }` |
 | Property | RbsDistributionsysNumwiresParam | — | `public static ForgeTypeId RbsDistributionsysNumwiresParam { get ; }` |
 | Property | RbsDistributionsysPhaseParam | — | `public static ForgeTypeId RbsDistributionsysPhaseParam { get ; }` |
 | Property | RbsDistributionsysVlgParam | — | `public static ForgeTypeId RbsDistributionsysVlgParam { get ; }` |
@@ -1732,7 +1795,10 @@ tags: [revit-api, class]
 | Property | RbsDuctTypeParam | — | `public static ForgeTypeId RbsDuctTypeParam { get ; }` |
 | Property | RbsElecAmbientTemperature | — | `public static ForgeTypeId RbsElecAmbientTemperature { get ; }` |
 | Property | RbsElecAnalyticalArea | — | `public static ForgeTypeId RbsElecAnalyticalArea { get ; }` |
+| Property | RbsElecAnalyticalConnectedPhase | — | `public static ForgeTypeId RbsElecAnalyticalConnectedPhase { get ; }` |
+| Property | RbsElecAnalyticalDownstreamConnectedPhases | — | `public static ForgeTypeId RbsElecAnalyticalDownstreamConnectedPhases { get ; }` |
 | Property | RbsElecAnalyticalFeederLength | — | `public static ForgeTypeId RbsElecAnalyticalFeederLength { get ; }` |
+| Property | RbsElecAnalyticalHighLegPhase | — | `public static ForgeTypeId RbsElecAnalyticalHighLegPhase { get ; }` |
 | Property | RbsElecAnalyticalLevelId | — | `public static ForgeTypeId RbsElecAnalyticalLevelId { get ; }` |
 | Property | RbsElecAnalyticalLoadDensity | — | `public static ForgeTypeId RbsElecAnalyticalLoadDensity { get ; }` |
 | Property | RbsElecAnalyticalLoadNameParam | — | `public static ForgeTypeId RbsElecAnalyticalLoadNameParam { get ; }` |
@@ -1741,6 +1807,8 @@ tags: [revit-api, class]
 | Property | RbsElecAnalyticalLoadSetOnTotal | — | `public static ForgeTypeId RbsElecAnalyticalLoadSetOnTotal { get ; }` |
 | Property | RbsElecAnalyticalLoadTypeParam | — | `public static ForgeTypeId RbsElecAnalyticalLoadTypeParam { get ; }` |
 | Property | RbsElecAnalyticalLoadsInSet | — | `public static ForgeTypeId RbsElecAnalyticalLoadsInSet { get ; }` |
+| Property | RbsElecAnalyticalNumphases | — | `public static ForgeTypeId RbsElecAnalyticalNumphases { get ; }` |
+| Property | RbsElecAnalyticalSecondaryHighLegPhase | — | `public static ForgeTypeId RbsElecAnalyticalSecondaryHighLegPhase { get ; }` |
 | Property | RbsElecAnalyticalTotalCoincidentLoad | — | `public static ForgeTypeId RbsElecAnalyticalTotalCoincidentLoad { get ; }` |
 | Property | RbsElecApparentCurrentParam | — | `public static ForgeTypeId RbsElecApparentCurrentParam { get ; }` |
 | Property | RbsElecApparentCurrentPhaseaParam | — | `public static ForgeTypeId RbsElecApparentCurrentPhaseaParam { get ; }` |
@@ -1756,16 +1824,23 @@ tags: [revit-api, class]
 | Property | RbsElecApparentPowerDensity | — | `public static ForgeTypeId RbsElecApparentPowerDensity { get ; }` |
 | Property | RbsElecBalancedLoad | — | `public static ForgeTypeId RbsElecBalancedLoad { get ; }` |
 | Property | RbsElecCalcCoefficientUtilization | — | `public static ForgeTypeId RbsElecCalcCoefficientUtilization { get ; }` |
+| Property | RbsElecCircuitCableSizeParam | — | `public static ForgeTypeId RbsElecCircuitCableSizeParam { get ; }` |
+| Property | RbsElecCircuitCableTypeParam | — | `public static ForgeTypeId RbsElecCircuitCableTypeParam { get ; }` |
 | Property | RbsElecCircuitConnectionTypeParam | — | `public static ForgeTypeId RbsElecCircuitConnectionTypeParam { get ; }` |
+| Property | RbsElecCircuitCoreTypeParam | — | `public static ForgeTypeId RbsElecCircuitCoreTypeParam { get ; }` |
 | Property | RbsElecCircuitFrameParam | — | `public static ForgeTypeId RbsElecCircuitFrameParam { get ; }` |
+| Property | RbsElecCircuitGroundConductorSizeParam | — | `public static ForgeTypeId RbsElecCircuitGroundConductorSizeParam { get ; }` |
+| Property | RbsElecCircuitHotConductorSizeParam | — | `public static ForgeTypeId RbsElecCircuitHotConductorSizeParam { get ; }` |
 | Property | RbsElecCircuitLengthParam | — | `public static ForgeTypeId RbsElecCircuitLengthParam { get ; }` |
 | Property | RbsElecCircuitName | — | `public static ForgeTypeId RbsElecCircuitName { get ; }` |
 | Property | RbsElecCircuitNaming | — | `public static ForgeTypeId RbsElecCircuitNaming { get ; }` |
 | Property | RbsElecCircuitNamingIndex | — | `public static ForgeTypeId RbsElecCircuitNamingIndex { get ; }` |
+| Property | RbsElecCircuitNeutralConductorSizeParam | — | `public static ForgeTypeId RbsElecCircuitNeutralConductorSizeParam { get ; }` |
 | Property | RbsElecCircuitNotesParam | — | `public static ForgeTypeId RbsElecCircuitNotesParam { get ; }` |
 | Property | RbsElecCircuitNumber | — | `public static ForgeTypeId RbsElecCircuitNumber { get ; }` |
 | Property | RbsElecCircuitNumberOfElementsParam | — | `public static ForgeTypeId RbsElecCircuitNumberOfElementsParam { get ; }` |
 | Property | RbsElecCircuitNumberingType | — | `public static ForgeTypeId RbsElecCircuitNumberingType { get ; }` |
+| Property | RbsElecCircuitOtherConductorSizeParam | — | `public static ForgeTypeId RbsElecCircuitOtherConductorSizeParam { get ; }` |
 | Property | RbsElecCircuitPanelParam | — | `public static ForgeTypeId RbsElecCircuitPanelParam { get ; }` |
 | Property | RbsElecCircuitPathModeParam | — | `public static ForgeTypeId RbsElecCircuitPathModeParam { get ; }` |
 | Property | RbsElecCircuitPathOffsetParam | — | `public static ForgeTypeId RbsElecCircuitPathOffsetParam { get ; }` |
@@ -1774,13 +1849,21 @@ tags: [revit-api, class]
 | Property | RbsElecCircuitRatingParam | — | `public static ForgeTypeId RbsElecCircuitRatingParam { get ; }` |
 | Property | RbsElecCircuitSlotIndex | — | `public static ForgeTypeId RbsElecCircuitSlotIndex { get ; }` |
 | Property | RbsElecCircuitStartSlot | — | `public static ForgeTypeId RbsElecCircuitStartSlot { get ; }` |
+| Property | RbsElecCircuitState | — | `public static ForgeTypeId RbsElecCircuitState { get ; }` |
 | Property | RbsElecCircuitType | — | `public static ForgeTypeId RbsElecCircuitType { get ; }` |
 | Property | RbsElecCircuitWireNumGroundsParam | — | `public static ForgeTypeId RbsElecCircuitWireNumGroundsParam { get ; }` |
 | Property | RbsElecCircuitWireNumHotsParam | — | `public static ForgeTypeId RbsElecCircuitWireNumHotsParam { get ; }` |
 | Property | RbsElecCircuitWireNumNeutralsParam | — | `public static ForgeTypeId RbsElecCircuitWireNumNeutralsParam { get ; }` |
+| Property | RbsElecCircuitWireNumOthersParam | — | `public static ForgeTypeId RbsElecCircuitWireNumOthersParam { get ; }` |
 | Property | RbsElecCircuitWireNumRunsParam | — | `public static ForgeTypeId RbsElecCircuitWireNumRunsParam { get ; }` |
 | Property | RbsElecCircuitWireSizeParam | — | `public static ForgeTypeId RbsElecCircuitWireSizeParam { get ; }` |
 | Property | RbsElecCircuitWireTypeParam | — | `public static ForgeTypeId RbsElecCircuitWireTypeParam { get ; }` |
+| Property | RbsElecDemandCurrentPhasea | — | `public static ForgeTypeId RbsElecDemandCurrentPhasea { get ; }` |
+| Property | RbsElecDemandCurrentPhaseb | — | `public static ForgeTypeId RbsElecDemandCurrentPhaseb { get ; }` |
+| Property | RbsElecDemandCurrentPhasec | — | `public static ForgeTypeId RbsElecDemandCurrentPhasec { get ; }` |
+| Property | RbsElecDemandLoadPhasea | — | `public static ForgeTypeId RbsElecDemandLoadPhasea { get ; }` |
+| Property | RbsElecDemandLoadPhaseb | — | `public static ForgeTypeId RbsElecDemandLoadPhaseb { get ; }` |
+| Property | RbsElecDemandLoadPhasec | — | `public static ForgeTypeId RbsElecDemandLoadPhasec { get ; }` |
 | Property | RbsElecDemandfactorDemandloadParam | — | `public static ForgeTypeId RbsElecDemandfactorDemandloadParam { get ; }` |
 | Property | RbsElecDemandfactorLoadParam | — | `public static ForgeTypeId RbsElecDemandfactorLoadParam { get ; }` |
 | Property | RbsElecDemandfactorLoadclassificationParam | — | `public static ForgeTypeId RbsElecDemandfactorLoadclassificationParam { get ; }` |
@@ -1800,6 +1883,7 @@ tags: [revit-api, class]
 | Property | RbsElecLoadsummaryDemandLoadParam | — | `public static ForgeTypeId RbsElecLoadsummaryDemandLoadParam { get ; }` |
 | Property | RbsElecLoadsummaryLoadclassificationParam | — | `public static ForgeTypeId RbsElecLoadsummaryLoadclassificationParam { get ; }` |
 | Property | RbsElecMains | — | `public static ForgeTypeId RbsElecMains { get ; }` |
+| Property | RbsElecMaxCircuitsDataPanel | — | `public static ForgeTypeId RbsElecMaxCircuitsDataPanel { get ; }` |
 | Property | RbsElecMaxPoleBreakers | — | `public static ForgeTypeId RbsElecMaxPoleBreakers { get ; }` |
 | Property | RbsElecModifications | — | `public static ForgeTypeId RbsElecModifications { get ; }` |
 | Property | RbsElecMounting | — | `public static ForgeTypeId RbsElecMounting { get ; }` |
@@ -2085,20 +2169,27 @@ tags: [revit-api, class]
 | Property | RbsWireNumConductorsParam | — | `public static ForgeTypeId RbsWireNumConductorsParam { get ; }` |
 | Property | RbsWireTemperatureRatingParam | — | `public static ForgeTypeId RbsWireTemperatureRatingParam { get ; }` |
 | Property | RebarAlignmentOptions | — | `public static ForgeTypeId RebarAlignmentOptions { get ; }` |
+| Property | RebarBarCrankLengths | — | `public static ForgeTypeId RebarBarCrankLengths { get ; }` |
 | Property | RebarBarDeformationType | — | `public static ForgeTypeId RebarBarDeformationType { get ; }` |
 | Property | RebarBarDiameter | — | `public static ForgeTypeId RebarBarDiameter { get ; }` |
 | Property | RebarBarHookLengths | — | `public static ForgeTypeId RebarBarHookLengths { get ; }` |
 | Property | RebarBarMaximumBendRadius | — | `public static ForgeTypeId RebarBarMaximumBendRadius { get ; }` |
+| Property | RebarBarSpliceLengths | — | `public static ForgeTypeId RebarBarSpliceLengths { get ; }` |
 | Property | RebarBarStirrupBendDiameter | — | `public static ForgeTypeId RebarBarStirrupBendDiameter { get ; }` |
 | Property | RebarBarStyle | — | `public static ForgeTypeId RebarBarStyle { get ; }` |
+| Property | RebarConstraintsStatus | — | `public static ForgeTypeId RebarConstraintsStatus { get ; }` |
 | Property | RebarContainerBarType | — | `public static ForgeTypeId RebarContainerBarType { get ; }` |
+| Property | RebarCrankAtEndType | — | `public static ForgeTypeId RebarCrankAtEndType { get ; }` |
+| Property | RebarCrankAtStartType | — | `public static ForgeTypeId RebarCrankAtStartType { get ; }` |
+| Property | RebarCrankLengthMultiplier | — | `public static ForgeTypeId RebarCrankLengthMultiplier { get ; }` |
+| Property | RebarCrankLengthOverride | — | `public static ForgeTypeId RebarCrankLengthOverride { get ; }` |
+| Property | RebarCrankOffsetMultiplier | — | `public static ForgeTypeId RebarCrankOffsetMultiplier { get ; }` |
+| Property | RebarCrankRatio | — | `public static ForgeTypeId RebarCrankRatio { get ; }` |
 | Property | RebarDistributionType | — | `public static ForgeTypeId RebarDistributionType { get ; }` |
 | Property | RebarElemBarSpacing | — | `public static ForgeTypeId RebarElemBarSpacing { get ; }` |
 | Property | RebarElemEndtreatmentEnd | — | `public static ForgeTypeId RebarElemEndtreatmentEnd { get ; }` |
 | Property | RebarElemEndtreatmentStart | — | `public static ForgeTypeId RebarElemEndtreatmentStart { get ; }` |
-| Property | RebarElemHookEndOrient | — | `public static ForgeTypeId RebarElemHookEndOrient { get ; }` |
 | Property | RebarElemHookEndType | — | `public static ForgeTypeId RebarElemHookEndType { get ; }` |
-| Property | RebarElemHookStartOrient | — | `public static ForgeTypeId RebarElemHookStartOrient { get ; }` |
 | Property | RebarElemHookStartType | — | `public static ForgeTypeId RebarElemHookStartType { get ; }` |
 | Property | RebarElemHookStyle | — | `public static ForgeTypeId RebarElemHookStyle { get ; }` |
 | Property | RebarElemHostMark | — | `public static ForgeTypeId RebarElemHostMark { get ; }` |
@@ -2106,19 +2197,15 @@ tags: [revit-api, class]
 | Property | RebarElemLength | — | `public static ForgeTypeId RebarElemLength { get ; }` |
 | Property | RebarElemQuantityOfBars | — | `public static ForgeTypeId RebarElemQuantityOfBars { get ; }` |
 | Property | RebarElemScheduleMark | — | `public static ForgeTypeId RebarElemScheduleMark { get ; }` |
+| Property | RebarElemTerminationEndOrient | — | `public static ForgeTypeId RebarElemTerminationEndOrient { get ; }` |
+| Property | RebarElemTerminationStartOrient | — | `public static ForgeTypeId RebarElemTerminationStartOrient { get ; }` |
 | Property | RebarElemTotalLength | — | `public static ForgeTypeId RebarElemTotalLength { get ; }` |
 | Property | RebarElementRounding | — | `public static ForgeTypeId RebarElementRounding { get ; }` |
 | Property | RebarElementVisibility | — | `public static ForgeTypeId RebarElementVisibility { get ; }` |
-| Property | RebarFreeFormHookEndPlaneAngle | — | `public static ForgeTypeId RebarFreeFormHookEndPlaneAngle { get ; }` |
-| Property | RebarFreeFormHookStartPlaneAngle | — | `public static ForgeTypeId RebarFreeFormHookStartPlaneAngle { get ; }` |
 | Property | RebarGeometryType | — | `public static ForgeTypeId RebarGeometryType { get ; }` |
 | Property | RebarHookAngle | — | `public static ForgeTypeId RebarHookAngle { get ; }` |
 | Property | RebarHookLengthOverride | — | `public static ForgeTypeId RebarHookLengthOverride { get ; }` |
 | Property | RebarHookLineLenFactor | — | `public static ForgeTypeId RebarHookLineLenFactor { get ; }` |
-| Property | RebarHookRotationAtEnd | — | `public static ForgeTypeId RebarHookRotationAtEnd { get ; }` |
-| Property | RebarHookRotationAtEndSchedulesTagsFilters | — | `public static ForgeTypeId RebarHookRotationAtEndSchedulesTagsFilters { get ; }` |
-| Property | RebarHookRotationAtStart | — | `public static ForgeTypeId RebarHookRotationAtStart { get ; }` |
-| Property | RebarHookRotationAtStartSchedulesTagsFilters | — | `public static ForgeTypeId RebarHookRotationAtStartSchedulesTagsFilters { get ; }` |
 | Property | RebarHookStyle | — | `public static ForgeTypeId RebarHookStyle { get ; }` |
 | Property | RebarHostCategory | — | `public static ForgeTypeId RebarHostCategory { get ; }` |
 | Property | RebarIncludeFirstBar | — | `public static ForgeTypeId RebarIncludeFirstBar { get ; }` |
@@ -2134,8 +2221,10 @@ tags: [revit-api, class]
 | Property | RebarInternalMultiplanarStartConnector | — | `public static ForgeTypeId RebarInternalMultiplanarStartConnector { get ; }` |
 | Property | RebarMaxLength | — | `public static ForgeTypeId RebarMaxLength { get ; }` |
 | Property | RebarMaximSuffix | — | `public static ForgeTypeId RebarMaximSuffix { get ; }` |
+| Property | RebarMaximumNumber | — | `public static ForgeTypeId RebarMaximumNumber { get ; }` |
 | Property | RebarMinLength | — | `public static ForgeTypeId RebarMinLength { get ; }` |
 | Property | RebarMinimSuffix | — | `public static ForgeTypeId RebarMinimSuffix { get ; }` |
+| Property | RebarMinimumNumber | — | `public static ForgeTypeId RebarMinimumNumber { get ; }` |
 | Property | RebarModelBarDiameter | — | `public static ForgeTypeId RebarModelBarDiameter { get ; }` |
 | Property | RebarModifiedSet | — | `public static ForgeTypeId RebarModifiedSet { get ; }` |
 | Property | RebarNumber | — | `public static ForgeTypeId RebarNumber { get ; }` |
@@ -2143,16 +2232,21 @@ tags: [revit-api, class]
 | Property | RebarQuanityByDistrib | — | `public static ForgeTypeId RebarQuanityByDistrib { get ; }` |
 | Property | RebarShape | — | `public static ForgeTypeId RebarShape { get ; }` |
 | Property | RebarShapeAllowedBarTypes | — | `public static ForgeTypeId RebarShapeAllowedBarTypes { get ; }` |
+| Property | RebarShapeCrankEndAngledLength | — | `public static ForgeTypeId RebarShapeCrankEndAngledLength { get ; }` |
+| Property | RebarShapeCrankEndLength | — | `public static ForgeTypeId RebarShapeCrankEndLength { get ; }` |
+| Property | RebarShapeCrankEndOffset | — | `public static ForgeTypeId RebarShapeCrankEndOffset { get ; }` |
+| Property | RebarShapeCrankEndRatio | — | `public static ForgeTypeId RebarShapeCrankEndRatio { get ; }` |
+| Property | RebarShapeCrankEndStraightLength | — | `public static ForgeTypeId RebarShapeCrankEndStraightLength { get ; }` |
+| Property | RebarShapeCrankStartAngledLength | — | `public static ForgeTypeId RebarShapeCrankStartAngledLength { get ; }` |
+| Property | RebarShapeCrankStartLength | — | `public static ForgeTypeId RebarShapeCrankStartLength { get ; }` |
+| Property | RebarShapeCrankStartOffset | — | `public static ForgeTypeId RebarShapeCrankStartOffset { get ; }` |
+| Property | RebarShapeCrankStartRatio | — | `public static ForgeTypeId RebarShapeCrankStartRatio { get ; }` |
+| Property | RebarShapeCrankStartStraightLength | — | `public static ForgeTypeId RebarShapeCrankStartStraightLength { get ; }` |
 | Property | RebarShapeEndHookLength | — | `public static ForgeTypeId RebarShapeEndHookLength { get ; }` |
 | Property | RebarShapeEndHookOffset | — | `public static ForgeTypeId RebarShapeEndHookOffset { get ; }` |
-| Property | RebarShapeEndtreatmentEndType | — | `public static ForgeTypeId RebarShapeEndtreatmentEndType { get ; }` |
-| Property | RebarShapeEndtreatmentStartType | — | `public static ForgeTypeId RebarShapeEndtreatmentStartType { get ; }` |
-| Property | RebarShapeHookEndType | — | `public static ForgeTypeId RebarShapeHookEndType { get ; }` |
-| Property | RebarShapeHookRotationAtEnd | — | `public static ForgeTypeId RebarShapeHookRotationAtEnd { get ; }` |
-| Property | RebarShapeHookRotationAtStart | — | `public static ForgeTypeId RebarShapeHookRotationAtStart { get ; }` |
-| Property | RebarShapeHookStartType | — | `public static ForgeTypeId RebarShapeHookStartType { get ; }` |
 | Property | RebarShapeHookStyle | — | `public static ForgeTypeId RebarShapeHookStyle { get ; }` |
 | Property | RebarShapeImage | — | `public static ForgeTypeId RebarShapeImage { get ; }` |
+| Property | RebarShapeName | — | `public static ForgeTypeId RebarShapeName { get ; }` |
 | Property | RebarShapeOutOfPlaneBendDiameter | — | `public static ForgeTypeId RebarShapeOutOfPlaneBendDiameter { get ; }` |
 | Property | RebarShapeParamEndHookTanLen | — | `public static ForgeTypeId RebarShapeParamEndHookTanLen { get ; }` |
 | Property | RebarShapeParamStartHookTanLen | — | `public static ForgeTypeId RebarShapeParamStartHookTanLen { get ; }` |
@@ -2163,6 +2257,17 @@ tags: [revit-api, class]
 | Property | RebarShapeStartHookLength | — | `public static ForgeTypeId RebarShapeStartHookLength { get ; }` |
 | Property | RebarShapeStartHookOffset | — | `public static ForgeTypeId RebarShapeStartHookOffset { get ; }` |
 | Property | RebarShapeStirrupTieAttachment | — | `public static ForgeTypeId RebarShapeStirrupTieAttachment { get ; }` |
+| Property | RebarShapeTerminationRotationAtEnd | — | `public static ForgeTypeId RebarShapeTerminationRotationAtEnd { get ; }` |
+| Property | RebarShapeTerminationRotationAtStart | — | `public static ForgeTypeId RebarShapeTerminationRotationAtStart { get ; }` |
+| Property | RebarShapeTypeAtEnd | — | `public static ForgeTypeId RebarShapeTypeAtEnd { get ; }` |
+| Property | RebarShapeTypeAtStart | — | `public static ForgeTypeId RebarShapeTypeAtStart { get ; }` |
+| Property | RebarSpliceLapLengthMultiplier | — | `public static ForgeTypeId RebarSpliceLapLengthMultiplier { get ; }` |
+| Property | RebarSpliceShiftBars | — | `public static ForgeTypeId RebarSpliceShiftBars { get ; }` |
+| Property | RebarSpliceSpliceLinePosition | — | `public static ForgeTypeId RebarSpliceSpliceLinePosition { get ; }` |
+| Property | RebarSpliceStaggerLengthMultiplier | — | `public static ForgeTypeId RebarSpliceStaggerLengthMultiplier { get ; }` |
+| Property | RebarStaggerOffsetAtEnd | — | `public static ForgeTypeId RebarStaggerOffsetAtEnd { get ; }` |
+| Property | RebarStaggerOffsetAtStart | — | `public static ForgeTypeId RebarStaggerOffsetAtStart { get ; }` |
+| Property | RebarStaggeredSet | — | `public static ForgeTypeId RebarStaggeredSet { get ; }` |
 | Property | RebarStandardBendDiameter | — | `public static ForgeTypeId RebarStandardBendDiameter { get ; }` |
 | Property | RebarStandardHookBendDiameter | — | `public static ForgeTypeId RebarStandardHookBendDiameter { get ; }` |
 | Property | RebarSystemActiveBackDirn1 | — | `public static ForgeTypeId RebarSystemActiveBackDirn1 { get ; }` |
@@ -2262,6 +2367,12 @@ tags: [revit-api, class]
 | Property | RebarSystemTopMajorMatchesBottomMajor | — | `public static ForgeTypeId RebarSystemTopMajorMatchesBottomMajor { get ; }` |
 | Property | RebarSystemTopMajorMatchesTopMinor | — | `public static ForgeTypeId RebarSystemTopMajorMatchesTopMinor { get ; }` |
 | Property | RebarSystemTopMinorMatchesBottomMinor | — | `public static ForgeTypeId RebarSystemTopMinorMatchesBottomMinor { get ; }` |
+| Property | RebarTerminationRotationAtEnd | — | `public static ForgeTypeId RebarTerminationRotationAtEnd { get ; }` |
+| Property | RebarTerminationRotationAtEndSchedulesTagsFilters | — | `public static ForgeTypeId RebarTerminationRotationAtEndSchedulesTagsFilters { get ; }` |
+| Property | RebarTerminationRotationAtStart | — | `public static ForgeTypeId RebarTerminationRotationAtStart { get ; }` |
+| Property | RebarTerminationRotationAtStartSchedulesTagsFilters | — | `public static ForgeTypeId RebarTerminationRotationAtStartSchedulesTagsFilters { get ; }` |
+| Property | RebarTypeAtEnd | — | `public static ForgeTypeId RebarTypeAtEnd { get ; }` |
+| Property | RebarTypeAtStart | — | `public static ForgeTypeId RebarTypeAtStart { get ; }` |
 | Property | RebarWorkshopInstructions | — | `public static ForgeTypeId RebarWorkshopInstructions { get ; }` |
 | Property | RectMullionThick | — | `public static ForgeTypeId RectMullionThick { get ; }` |
 | Property | RectMullionWidth1 | — | `public static ForgeTypeId RectMullionWidth1 { get ; }` |
@@ -2392,6 +2503,9 @@ tags: [revit-api, class]
 | Property | RoomUpperLevel | — | `public static ForgeTypeId RoomUpperLevel { get ; }` |
 | Property | RoomUpperOffset | — | `public static ForgeTypeId RoomUpperOffset { get ; }` |
 | Property | RoomVolume | — | `public static ForgeTypeId RoomVolume { get ; }` |
+| Property | RotateAngle | — | `public static ForgeTypeId RotateAngle { get ; }` |
+| Property | RotateCopy | — | `public static ForgeTypeId RotateCopy { get ; }` |
+| Property | RotateDisjoin | — | `public static ForgeTypeId RotateDisjoin { get ; }` |
 | Property | RouteAnalysisSettingsParam | — | `public static ForgeTypeId RouteAnalysisSettingsParam { get ; }` |
 | Property | RoutingPreferenceParam | — | `public static ForgeTypeId RoutingPreferenceParam { get ; }` |
 | Property | RvtHostLevel | — | `public static ForgeTypeId RvtHostLevel { get ; }` |
@@ -2402,6 +2516,7 @@ tags: [revit-api, class]
 | Property | RvtLinkPhaseMap | — | `public static ForgeTypeId RvtLinkPhaseMap { get ; }` |
 | Property | RvtLinkReferenceType | — | `public static ForgeTypeId RvtLinkReferenceType { get ; }` |
 | Property | RvtSourceLevel | — | `public static ForgeTypeId RvtSourceLevel { get ; }` |
+| Property | ScaleFactorParam | — | `public static ForgeTypeId ScaleFactorParam { get ; }` |
 | Property | ScheduleBaseLevelOffsetParam | — | `public static ForgeTypeId ScheduleBaseLevelOffsetParam { get ; }` |
 | Property | ScheduleBaseLevelParam | — | `public static ForgeTypeId ScheduleBaseLevelParam { get ; }` |
 | Property | ScheduleCategory | — | `public static ForgeTypeId ScheduleCategory { get ; }` |
@@ -2443,6 +2558,8 @@ tags: [revit-api, class]
 | Property | SheetAssemblyTypeMark | — | `public static ForgeTypeId SheetAssemblyTypeMark { get ; }` |
 | Property | SheetAssemblyUrl | — | `public static ForgeTypeId SheetAssemblyUrl { get ; }` |
 | Property | SheetCheckedBy | — | `public static ForgeTypeId SheetCheckedBy { get ; }` |
+| Property | SheetCollection | — | `public static ForgeTypeId SheetCollection { get ; }` |
+| Property | SheetCollectionName | — | `public static ForgeTypeId SheetCollectionName { get ; }` |
 | Property | SheetCurrentRevision | — | `public static ForgeTypeId SheetCurrentRevision { get ; }` |
 | Property | SheetCurrentRevisionDate | — | `public static ForgeTypeId SheetCurrentRevisionDate { get ; }` |
 | Property | SheetCurrentRevisionDescription | — | `public static ForgeTypeId SheetCurrentRevisionDescription { get ; }` |
@@ -2459,8 +2576,10 @@ tags: [revit-api, class]
 | Property | SheetKeyNumber | — | `public static ForgeTypeId SheetKeyNumber { get ; }` |
 | Property | SheetName | — | `public static ForgeTypeId SheetName { get ; }` |
 | Property | SheetNumber | — | `public static ForgeTypeId SheetNumber { get ; }` |
+| Property | SheetPrimaryTitleBlock | — | `public static ForgeTypeId SheetPrimaryTitleBlock { get ; }` |
 | Property | SheetRevisionsOnSheet | — | `public static ForgeTypeId SheetRevisionsOnSheet { get ; }` |
 | Property | SheetScale | — | `public static ForgeTypeId SheetScale { get ; }` |
+| Property | SheetScaleOverride | — | `public static ForgeTypeId SheetScaleOverride { get ; }` |
 | Property | SheetScheduled | — | `public static ForgeTypeId SheetScheduled { get ; }` |
 | Property | SheetWidth | — | `public static ForgeTypeId SheetWidth { get ; }` |
 | Property | ShowArrowheadToCutMark | — | `public static ForgeTypeId ShowArrowheadToCutMark { get ; }` |
@@ -2567,6 +2686,13 @@ tags: [revit-api, class]
 | Property | SpatialFieldMgrRange | — | `public static ForgeTypeId SpatialFieldMgrRange { get ; }` |
 | Property | SpatialFieldMgrResultsVisibility | — | `public static ForgeTypeId SpatialFieldMgrResultsVisibility { get ; }` |
 | Property | SpecifySlopeOrOffset | — | `public static ForgeTypeId SpecifySlopeOrOffset { get ; }` |
+| Property | SpliceByRulesMaxLength | — | `public static ForgeTypeId SpliceByRulesMaxLength { get ; }` |
+| Property | SpliceByRulesMinLength | — | `public static ForgeTypeId SpliceByRulesMinLength { get ; }` |
+| Property | SpliceByRulesRunout | — | `public static ForgeTypeId SpliceByRulesRunout { get ; }` |
+| Property | SpliceLapLengthAtEnd | — | `public static ForgeTypeId SpliceLapLengthAtEnd { get ; }` |
+| Property | SpliceLapLengthAtStart | — | `public static ForgeTypeId SpliceLapLengthAtStart { get ; }` |
+| Property | SpliceTypeAtEnd | — | `public static ForgeTypeId SpliceTypeAtEnd { get ; }` |
+| Property | SpliceTypeAtStart | — | `public static ForgeTypeId SpliceTypeAtStart { get ; }` |
 | Property | SpotCoordinateBase | — | `public static ForgeTypeId SpotCoordinateBase { get ; }` |
 | Property | SpotCoordinateBottomPrefix | — | `public static ForgeTypeId SpotCoordinateBottomPrefix { get ; }` |
 | Property | SpotCoordinateBottomSuffix | — | `public static ForgeTypeId SpotCoordinateBottomSuffix { get ; }` |
@@ -2619,6 +2745,7 @@ tags: [revit-api, class]
 | Property | SsePointBasetypeEnum | — | `public static ForgeTypeId SsePointBasetypeEnum { get ; }` |
 | Property | SsePointElevation | — | `public static ForgeTypeId SsePointElevation { get ; }` |
 | Property | SsePointElevationBaseType | — | `public static ForgeTypeId SsePointElevationBaseType { get ; }` |
+| Property | SsePointOffsetFromSnaps | — | `public static ForgeTypeId SsePointOffsetFromSnaps { get ; }` |
 | Property | SsePointOffsetFromSurface | — | `public static ForgeTypeId SsePointOffsetFromSurface { get ; }` |
 | Property | StairsActualNumRisers | — | `public static ForgeTypeId StairsActualNumRisers { get ; }` |
 | Property | StairsActualNumberOfRisers | — | `public static ForgeTypeId StairsActualNumberOfRisers { get ; }` |
@@ -2925,6 +3052,7 @@ tags: [revit-api, class]
 | Property | SteelElemHoleTapping | — | `public static ForgeTypeId SteelElemHoleTapping { get ; }` |
 | Property | SteelElemHoleTappingHole | — | `public static ForgeTypeId SteelElemHoleTappingHole { get ; }` |
 | Property | SteelElemHoleType | — | `public static ForgeTypeId SteelElemHoleType { get ; }` |
+| Property | SteelElemMark | — | `public static ForgeTypeId SteelElemMark { get ; }` |
 | Property | SteelElemPaintArea | — | `public static ForgeTypeId SteelElemPaintArea { get ; }` |
 | Property | SteelElemParamBoringout | — | `public static ForgeTypeId SteelElemParamBoringout { get ; }` |
 | Property | SteelElemParamRadius | — | `public static ForgeTypeId SteelElemParamRadius { get ; }` |
@@ -2962,6 +3090,7 @@ tags: [revit-api, class]
 | Property | SteelElemShortenAngley | — | `public static ForgeTypeId SteelElemShortenAngley { get ; }` |
 | Property | SteelElemShortenAnglez | — | `public static ForgeTypeId SteelElemShortenAnglez { get ; }` |
 | Property | SteelElemShortenReflength | — | `public static ForgeTypeId SteelElemShortenReflength { get ; }` |
+| Property | SteelElemSinglePartMark | — | `public static ForgeTypeId SteelElemSinglePartMark { get ; }` |
 | Property | SteelElemWeight | — | `public static ForgeTypeId SteelElemWeight { get ; }` |
 | Property | SteelElemWeldContinuous | — | `public static ForgeTypeId SteelElemWeldContinuous { get ; }` |
 | Property | SteelElemWeldDoubleEffectivethroat | — | `public static ForgeTypeId SteelElemWeldDoubleEffectivethroat { get ; }` |
@@ -3192,15 +3321,20 @@ tags: [revit-api, class]
 | Property | SymbolIdParam | — | `public static ForgeTypeId SymbolIdParam { get ; }` |
 | Property | SymbolNameParam | — | `public static ForgeTypeId SymbolNameParam { get ; }` |
 | Property | SystemEquipmentSets | — | `public static ForgeTypeId SystemEquipmentSets { get ; }` |
+| Property | SystemZoneArea | — | `public static ForgeTypeId SystemZoneArea { get ; }` |
 | Property | SystemZoneLevelId | — | `public static ForgeTypeId SystemZoneLevelId { get ; }` |
+| Property | SystemZoneVolume | — | `public static ForgeTypeId SystemZoneVolume { get ; }` |
 | Property | SystemsAnalysisReportFolder | — | `public static ForgeTypeId SystemsAnalysisReportFolder { get ; }` |
 | Property | SystemsAnalysisReportStyle | — | `public static ForgeTypeId SystemsAnalysisReportStyle { get ; }` |
 | Property | TagAngleParam | — | `public static ForgeTypeId TagAngleParam { get ; }` |
 | Property | TagElementCount | — | `public static ForgeTypeId TagElementCount { get ; }` |
 | Property | TagElevationBase | — | `public static ForgeTypeId TagElevationBase { get ; }` |
+| Property | TagHeadAlignment | — | `public static ForgeTypeId TagHeadAlignment { get ; }` |
+| Property | TagHeadPosition | — | `public static ForgeTypeId TagHeadPosition { get ; }` |
 | Property | TagLeaderType | — | `public static ForgeTypeId TagLeaderType { get ; }` |
 | Property | TagNoBreakParamStrings | — | `public static ForgeTypeId TagNoBreakParamStrings { get ; }` |
 | Property | TagOnPlacementUi | — | `public static ForgeTypeId TagOnPlacementUi { get ; }` |
+| Property | TagOrientationBehavior | — | `public static ForgeTypeId TagOrientationBehavior { get ; }` |
 | Property | TagOrientationParam | — | `public static ForgeTypeId TagOrientationParam { get ; }` |
 | Property | TagSampleText | — | `public static ForgeTypeId TagSampleText { get ; }` |
 | Property | TagTag | — | `public static ForgeTypeId TagTag { get ; }` |
@@ -3224,6 +3358,10 @@ tags: [revit-api, class]
 | Property | TextTabSize | — | `public static ForgeTypeId TextTabSize { get ; }` |
 | Property | TextText | — | `public static ForgeTypeId TextText { get ; }` |
 | Property | TextWidthScale | — | `public static ForgeTypeId TextWidthScale { get ; }` |
+| Property | ThermalMaterialConductivity | — | `public static ForgeTypeId ThermalMaterialConductivity { get ; }` |
+| Property | ThermalMaterialDensity | — | `public static ForgeTypeId ThermalMaterialDensity { get ; }` |
+| Property | ThermalMaterialDescription | — | `public static ForgeTypeId ThermalMaterialDescription { get ; }` |
+| Property | ThermalMaterialName | — | `public static ForgeTypeId ThermalMaterialName { get ; }` |
 | Property | ThermalMaterialParamCompressibility | — | `public static ForgeTypeId ThermalMaterialParamCompressibility { get ; }` |
 | Property | ThermalMaterialParamElectricalResistivity | — | `public static ForgeTypeId ThermalMaterialParamElectricalResistivity { get ; }` |
 | Property | ThermalMaterialParamEmissivity | — | `public static ForgeTypeId ThermalMaterialParamEmissivity { get ; }` |
@@ -3235,6 +3373,8 @@ tags: [revit-api, class]
 | Property | ThermalMaterialParamSpecificHeatOfVaporization | — | `public static ForgeTypeId ThermalMaterialParamSpecificHeatOfVaporization { get ; }` |
 | Property | ThermalMaterialParamTransmitsLight | — | `public static ForgeTypeId ThermalMaterialParamTransmitsLight { get ; }` |
 | Property | ThermalMaterialParamVaporPressure | — | `public static ForgeTypeId ThermalMaterialParamVaporPressure { get ; }` |
+| Property | ThermalMaterialSpecificHeatCapacity | — | `public static ForgeTypeId ThermalMaterialSpecificHeatCapacity { get ; }` |
+| Property | ThermalMaterialThickness | — | `public static ForgeTypeId ThermalMaterialThickness { get ; }` |
 | Property | TickMarkPen | — | `public static ForgeTypeId TickMarkPen { get ; }` |
 | Property | TilePatternFamrefComponentExtents | — | `public static ForgeTypeId TilePatternFamrefComponentExtents { get ; }` |
 | Property | TilePatternGridCellsX | — | `public static ForgeTypeId TilePatternGridCellsX { get ; }` |
@@ -3254,14 +3394,16 @@ tags: [revit-api, class]
 | Property | ToposolidContourSubcategoryId | — | `public static ForgeTypeId ToposolidContourSubcategoryId { get ; }` |
 | Property | ToposolidElevationAtBottom | — | `public static ForgeTypeId ToposolidElevationAtBottom { get ; }` |
 | Property | ToposolidElevationAtTop | — | `public static ForgeTypeId ToposolidElevationAtTop { get ; }` |
+| Property | ToposolidFacesLocation | — | `public static ForgeTypeId ToposolidFacesLocation { get ; }` |
 | Property | ToposolidFunctionParam | — | `public static ForgeTypeId ToposolidFunctionParam { get ; }` |
 | Property | ToposolidHeightabovelevelParam | — | `public static ForgeTypeId ToposolidHeightabovelevelParam { get ; }` |
 | Property | ToposolidInheritContours | — | `public static ForgeTypeId ToposolidInheritContours { get ; }` |
 | Property | ToposolidStructureIdParam | — | `public static ForgeTypeId ToposolidStructureIdParam { get ; }` |
-| Property | ToposolidSubdivideHeignt | — | `public static ForgeTypeId ToposolidSubdivideHeignt { get ; }` |
+| Property | ToposolidSubdivideHeight | — | `public static ForgeTypeId ToposolidSubdivideHeight { get ; }` |
 | Property | ToposolidSubdivideMaterial | — | `public static ForgeTypeId ToposolidSubdivideMaterial { get ; }` |
 | Property | ToposolidTypeDefaultThicknessParam | — | `public static ForgeTypeId ToposolidTypeDefaultThicknessParam { get ; }` |
 | Property | ToposurfaceContourSubcategoryId | — | `public static ForgeTypeId ToposurfaceContourSubcategoryId { get ; }` |
+| Property | TotalExcavationVolume | — | `public static ForgeTypeId TotalExcavationVolume { get ; }` |
 | Property | TrapMullWidth | — | `public static ForgeTypeId TrapMullWidth { get ; }` |
 | Property | TrussBearingChordTopBottomParam | — | `public static ForgeTypeId TrussBearingChordTopBottomParam { get ; }` |
 | Property | TrussElementAngleParam | — | `public static ForgeTypeId TrussElementAngleParam { get ; }` |
@@ -3300,10 +3442,11 @@ tags: [revit-api, class]
 | Property | TrussLength | — | `public static ForgeTypeId TrussLength { get ; }` |
 | Property | TrussNonBearingOffsetParam | — | `public static ForgeTypeId TrussNonBearingOffsetParam { get ; }` |
 | Property | TypeWallClosure | — | `public static ForgeTypeId TypeWallClosure { get ; }` |
-| Property | UniformatCode | — | `public static ForgeTypeId UniformatCode { get ; }` |
-| Property | UniformatDescription | — | `public static ForgeTypeId UniformatDescription { get ; }` |
+| Property | Use3dSnapping | — | `public static ForgeTypeId Use3dSnapping { get ; }` |
+| Property | UsingMultiple | — | `public static ForgeTypeId UsingMultiple { get ; }` |
 | Property | ViewAnalysisDisplayStyle | — | `public static ForgeTypeId ViewAnalysisDisplayStyle { get ; }` |
 | Property | ViewAnalysisResultsVisibility | — | `public static ForgeTypeId ViewAnalysisResultsVisibility { get ; }` |
+| Property | ViewAnchor | — | `public static ForgeTypeId ViewAnchor { get ; }` |
 | Property | ViewAssociatedAssemblyInstanceId | — | `public static ForgeTypeId ViewAssociatedAssemblyInstanceId { get ; }` |
 | Property | ViewBackClipping | — | `public static ForgeTypeId ViewBackClipping { get ; }` |
 | Property | ViewCameraOrientation | — | `public static ForgeTypeId ViewCameraOrientation { get ; }` |
@@ -3312,7 +3455,6 @@ tags: [revit-api, class]
 | Property | ViewDependency | — | `public static ForgeTypeId ViewDependency { get ; }` |
 | Property | ViewDepth | — | `public static ForgeTypeId ViewDepth { get ; }` |
 | Property | ViewDescription | — | `public static ForgeTypeId ViewDescription { get ; }` |
-| Property | ViewDesignOptionsConfig | — | `public static ForgeTypeId ViewDesignOptionsConfig { get ; }` |
 | Property | ViewDetailLevel | — | `public static ForgeTypeId ViewDetailLevel { get ; }` |
 | Property | ViewDiscipline | — | `public static ForgeTypeId ViewDiscipline { get ; }` |
 | Property | ViewFamily | — | `public static ForgeTypeId ViewFamily { get ; }` |
@@ -3344,8 +3486,13 @@ tags: [revit-api, class]
 | Property | ViewPartsVisibility | — | `public static ForgeTypeId ViewPartsVisibility { get ; }` |
 | Property | ViewPhase | — | `public static ForgeTypeId ViewPhase { get ; }` |
 | Property | ViewPhaseFilter | — | `public static ForgeTypeId ViewPhaseFilter { get ; }` |
+| Property | ViewPosition | — | `public static ForgeTypeId ViewPosition { get ; }` |
+| Property | ViewPositionName | — | `public static ForgeTypeId ViewPositionName { get ; }` |
+| Property | ViewPositionX | — | `public static ForgeTypeId ViewPositionX { get ; }` |
+| Property | ViewPositionY | — | `public static ForgeTypeId ViewPositionY { get ; }` |
 | Property | ViewReferencingDetail | — | `public static ForgeTypeId ViewReferencingDetail { get ; }` |
 | Property | ViewReferencingSheet | — | `public static ForgeTypeId ViewReferencingSheet { get ; }` |
+| Property | ViewReferencingSheetCollection | — | `public static ForgeTypeId ViewReferencingSheetCollection { get ; }` |
 | Property | ViewScale | — | `public static ForgeTypeId ViewScale { get ; }` |
 | Property | ViewScaleCustomname | — | `public static ForgeTypeId ViewScaleCustomname { get ; }` |
 | Property | ViewScaleHavename | — | `public static ForgeTypeId ViewScaleHavename { get ; }` |
@@ -3422,6 +3569,8 @@ tags: [revit-api, class]
 | Property | ViewerPerspective | — | `public static ForgeTypeId ViewerPerspective { get ; }` |
 | Property | ViewerReferenceLabel | — | `public static ForgeTypeId ViewerReferenceLabel { get ; }` |
 | Property | ViewerReferenceLabelText | — | `public static ForgeTypeId ViewerReferenceLabelText { get ; }` |
+| Property | ViewerSheetCollection | — | `public static ForgeTypeId ViewerSheetCollection { get ; }` |
+| Property | ViewerSheetName | — | `public static ForgeTypeId ViewerSheetName { get ; }` |
 | Property | ViewerSheetNumber | — | `public static ForgeTypeId ViewerSheetNumber { get ; }` |
 | Property | ViewerShowUncropped | — | `public static ForgeTypeId ViewerShowUncropped { get ; }` |
 | Property | ViewerTargetElevation | — | `public static ForgeTypeId ViewerTargetElevation { get ; }` |
@@ -3435,6 +3584,7 @@ tags: [revit-api, class]
 | Property | ViewportDetailNumber | — | `public static ForgeTypeId ViewportDetailNumber { get ; }` |
 | Property | ViewportPositioning | — | `public static ForgeTypeId ViewportPositioning { get ; }` |
 | Property | ViewportScale | — | `public static ForgeTypeId ViewportScale { get ; }` |
+| Property | ViewportSheetCollection | — | `public static ForgeTypeId ViewportSheetCollection { get ; }` |
 | Property | ViewportSheetName | — | `public static ForgeTypeId ViewportSheetName { get ; }` |
 | Property | ViewportSheetNumber | — | `public static ForgeTypeId ViewportSheetNumber { get ; }` |
 | Property | ViewportView | — | `public static ForgeTypeId ViewportView { get ; }` |
@@ -3469,6 +3619,7 @@ tags: [revit-api, class]
 | Property | WallBottomIsAttached | — | `public static ForgeTypeId WallBottomIsAttached { get ; }` |
 | Property | WallCrossSection | — | `public static ForgeTypeId WallCrossSection { get ; }` |
 | Property | WallHeightType | — | `public static ForgeTypeId WallHeightType { get ; }` |
+| Property | WallJoinVis | — | `public static ForgeTypeId WallJoinVis { get ; }` |
 | Property | WallKeyRefParam | — | `public static ForgeTypeId WallKeyRefParam { get ; }` |
 | Property | WallLocationLineOffsetParam | — | `public static ForgeTypeId WallLocationLineOffsetParam { get ; }` |
 | Property | WallSingleSlantAngleFromVertical | — | `public static ForgeTypeId WallSingleSlantAngleFromVertical { get ; }` |
@@ -3481,7 +3632,10 @@ tags: [revit-api, class]
 | Property | WallSweepLevelParam | — | `public static ForgeTypeId WallSweepLevelParam { get ; }` |
 | Property | WallSweepOffsetParam | — | `public static ForgeTypeId WallSweepOffsetParam { get ; }` |
 | Property | WallSweepOrientation | — | `public static ForgeTypeId WallSweepOrientation { get ; }` |
+| Property | WallSweepPlacementHorizontal | — | `public static ForgeTypeId WallSweepPlacementHorizontal { get ; }` |
+| Property | WallSweepPlacementVertical | — | `public static ForgeTypeId WallSweepPlacementVertical { get ; }` |
 | Property | WallSweepProfileParam | — | `public static ForgeTypeId WallSweepProfileParam { get ; }` |
+| Property | WallSweepReturnAngle | — | `public static ForgeTypeId WallSweepReturnAngle { get ; }` |
 | Property | WallSweepWallOffsetParam | — | `public static ForgeTypeId WallSweepWallOffsetParam { get ; }` |
 | Property | WallSweepWallSubcategoryId | — | `public static ForgeTypeId WallSweepWallSubcategoryId { get ; }` |
 | Property | WallTaperedExteriorInwardAngle | — | `public static ForgeTypeId WallTaperedExteriorInwardAngle { get ; }` |
@@ -3498,9 +3652,11 @@ tags: [revit-api, class]
 | Property | WallUserHeightParam | — | `public static ForgeTypeId WallUserHeightParam { get ; }` |
 | Property | WindowTypeId | — | `public static ForgeTypeId WindowTypeId { get ; }` |
 | Property | WindowTypeName | — | `public static ForgeTypeId WindowTypeName { get ; }` |
+| Property | WindowtypeIsSchematic | — | `public static ForgeTypeId WindowtypeIsSchematic { get ; }` |
 | Property | WitnsLineExtension | — | `public static ForgeTypeId WitnsLineExtension { get ; }` |
 | Property | WitnsLineGapToElt | — | `public static ForgeTypeId WitnsLineGapToElt { get ; }` |
 | Property | WitnsLineTickMark | — | `public static ForgeTypeId WitnsLineTickMark { get ; }` |
+| Property | WorkPlaneParam | — | `public static ForgeTypeId WorkPlaneParam { get ; }` |
 | Property | WrappingAtEndsParam | — | `public static ForgeTypeId WrappingAtEndsParam { get ; }` |
 | Property | WrappingAtInsertsParam | — | `public static ForgeTypeId WrappingAtInsertsParam { get ; }` |
 | Property | YJustification | — | `public static ForgeTypeId YJustification { get ; }` |

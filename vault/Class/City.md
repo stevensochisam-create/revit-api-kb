@@ -1,14 +1,14 @@
 ---
 type: City
 namespace: Autodesk.Revit.DB
-version: 2024
+version: 2026
 members: 5
 tags: [revit-api, class]
 ---
 
 # City
 
-`Autodesk.Revit.DB.City` · Revit 2024 · 5 members
+`Autodesk.Revit.DB.City` · Revit 2026 · 5 members
 
 | Kind | Member | Since | Signature |
 | --- | --- | --- | --- |
@@ -16,4 +16,4 @@ tags: [revit-api, class]
 | Property | Longitude | — | `public double Longitude { get ; }` |
 | Property | Name | — | `public string Name { get ; }` |
 | Property | TimeZone | — | `public double TimeZone { get ; }` |
-| Property | WeatherStation | 2011 | `public string WeatherStation { get ; }` |
+| Property | WeatherStation | — | `public string WeatherStation { get ; }` |
