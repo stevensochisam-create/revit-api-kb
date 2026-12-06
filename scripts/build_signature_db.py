@@ -15,7 +15,7 @@ Local usage against an already-downloaded tree:
 
 Outputs:
     data/api_<version>.json      signature database for one version
-    data/version_diff.json       added / removed / changed between versions
+    data/diff_<old>_<new>.json    added / removed / changed between versions
 
 Exit codes: 0 success, 1 fatal error, 2 validation failed.
 """
@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as _dt
+import hashlib
 import json
 import logging
 import os
@@ -33,6 +34,7 @@ import subprocess
 import sys
 import tempfile
 from typing import Dict, List, Optional, Tuple
+from urllib.request import urlopen
 
 try:
     from lib_parse import (
@@ -55,6 +57,11 @@ except ImportError:  # pragma: no cover - allows `python scripts/x.py` from repo
 LOG = logging.getLogger("build_signature_db")
 
 CHMS_REPO = "https://github.com/ADN-DevTech/revit-api-chms.git"
+CHM_2026_REV = "e5347c6f0c2258b99e303548f3d12ea1e3a1ad15"
+CHM_2026_SHA256 = "441dcbf9ce3554566b6189dcc0ff48590b61f682b63e0f92b9b5162c192b135a"
+CHM_2026_URL = (
+    f"https://raw.githubusercontent.com/ADN-DevTech/revit-api-chms/{CHM_2026_REV}/2026.chm"
+)
 
 # Validation thresholds — a real Revit API has well over 10k members.
 MIN_TYPES = 800
@@ -82,12 +89,43 @@ def _run(cmd: List[str], cwd: Optional[str] = None, timeout: int = 1800) -> Tupl
 
 
 def fetch_chms(dest: str, versions: List[str], shallow_filter: bool = True) -> str:
-    """Sparse-clone only `html/<version>/` subtrees into `dest`.
+    """Sparse-clone the available HTML; unpack the pinned 2026 SDK CHM when requested.
 
-    Uses a blobless partial clone so the 1 GB CHM binaries are never fetched.
+    Sparse-clone only `html/<version>/` subtrees into `dest`.
+
+    Uses a sparse clone for pre-extracted HTML, and downloads only the 2026
+    CHM when needed instead of downloading the full set of binaries.
     Returns the path containing `html/`.
     """
     os.makedirs(dest, exist_ok=True)
+    html_versions = [version for version in versions if version != "2026"]
+    repo = os.path.join(dest, "chms")
+    if html_versions:
+        _fetch_html(dest, html_versions, shallow_filter)
+    if "2026" in versions:
+        _fetch_2026_chm(dest, repo)
+    return repo
+
+
+def _fetch_2026_chm(dest: str, repo: str) -> None:
+    extractor = shutil.which("extract_chmLib")
+    if not extractor:
+        raise RuntimeError("Revit 2026 requires extract_chmLib (Ubuntu package: libchm-bin)")
+    path = os.path.join(dest, "2026.chm")
+    with urlopen(CHM_2026_URL, timeout=60) as response, open(path, "wb") as fh:
+        shutil.copyfileobj(response, fh)
+    with open(path, "rb") as fh:
+        checksum = hashlib.sha256(fh.read()).hexdigest()
+    if checksum != CHM_2026_SHA256:
+        raise RuntimeError(f"Revit 2026 CHM checksum mismatch: {checksum}")
+    version_dir = os.path.join(repo, "html", "2026")
+    os.makedirs(version_dir, exist_ok=True)
+    code, out = _run([extractor, path, version_dir])
+    if code or not os.path.isfile(os.path.join(version_dir, "RevitAPI.hhc")):
+        raise RuntimeError(f"Revit 2026 CHM extraction failed ({code}): {out[-2000:]}")
+
+
+def _fetch_html(dest: str, versions: List[str], shallow_filter: bool) -> None:
     cmd = ["git", "clone", "--depth", "1"]
     if shallow_filter:
         cmd += ["--filter=blob:none", "--sparse"]
@@ -104,7 +142,6 @@ def fetch_chms(dest: str, versions: List[str], shallow_filter: bool = True) -> s
         code, out = _run(["git", "sparse-checkout", "set"] + patterns, cwd=repo)
         if code != 0:
             raise RuntimeError(f"sparse-checkout failed ({code}): {out[-2000:]}")
-    return repo
 
 
 # --------------------------------------------------------------------------
@@ -190,6 +227,10 @@ def validate(db: dict) -> List[str]:
     ratio = with_sig / max(1, counts.get("members", 1))
     if ratio < 0.5:
         problems.append(f"signature coverage {ratio:.0%} < 50%")
+    if db.get("version") == "2026":
+        for name in ("Autodesk.Revit.DB.ElementId", "Autodesk.Revit.DB.Toposolid", "Autodesk.Revit.DB.ViewSheet"):
+            if name not in db.get("types", {}):
+                problems.append(f"missing qualified Revit 2026 type: {name}")
     return problems
 
 
@@ -262,6 +303,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--source-root", default="", help="existing checkout containing html/")
     parser.add_argument("--versions", nargs="+", default=["2023", "2024"])
     parser.add_argument("--out-dir", default="data")
+    parser.add_argument("--baseline", help="compare the first built version with an existing version in --out-dir")
     parser.add_argument("--limit", type=int, default=0, help="debug: cap members per version")
     parser.add_argument("--keep-source", action="store_true", help="do not delete fetched source")
     parser.add_argument("-v", "--verbose", action="store_true")
@@ -285,21 +327,40 @@ def main(argv: Optional[List[str]] = None) -> int:
             parser.error("need --source-root or --fetch")
 
         databases: Dict[str, dict] = {}
+        if args.baseline:
+            if args.baseline in args.versions or not re.fullmatch(r"[0-9]{4}", args.baseline):
+                parser.error("--baseline must be an existing Revit year not listed in --versions")
+            if int(args.baseline) >= int(args.versions[0]):
+                parser.error("--baseline must be older than the first version to build")
+            with open(os.path.join(args.out_dir, f"api_{args.baseline}.json"), encoding="utf-8") as fh:
+                baseline_db = json.load(fh)
+            if baseline_db.get("version") != args.baseline:
+                raise ValueError("baseline database version does not match --baseline")
+            databases[args.baseline] = baseline_db
+
         for version in args.versions:
             db = build_for_version(
                 source_root, version, limit=args.limit or None
             )
             problems = validate(db)
             if problems:
-                LOG.warning("[%s] validation: %s", version, "; ".join(problems))
+                if not args.limit:
+                    LOG.error("[%s] validation: %s", version, "; ".join(problems))
+                    return 2
+                LOG.warning("[%s] partial build: %s", version, "; ".join(problems))
+            if args.fetch and version == "2026":
+                db["source_revision"] = CHM_2026_REV
+                db["source_sha256"] = CHM_2026_SHA256
+            databases[version] = db
+
+        for version in args.versions:
+            db = databases[version]
             out_path = os.path.join(args.out_dir, f"api_{version}.json")
             with open(out_path, "w", encoding="utf-8") as fh:
                 json.dump(db, fh, ensure_ascii=False, separators=(",", ":"))
             size_mb = os.path.getsize(out_path) / 1_048_576
             LOG.info("[%s] wrote %s (%.1f MB)", version, out_path, size_mb)
-            databases[version] = db
-
-        ordered = [v for v in args.versions if v in databases]
+        ordered = list(databases)
         for older_v, newer_v in zip(ordered, ordered[1:]):
             diff = diff_versions(databases[older_v], databases[newer_v])
             out_path = os.path.join(args.out_dir, f"diff_{older_v}_{newer_v}.json")

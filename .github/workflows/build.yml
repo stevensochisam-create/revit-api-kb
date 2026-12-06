@@ -9,11 +9,18 @@
 name: build
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build.yml'
+      - 'scripts/build_signature_db.py'
+      - 'scripts/lib_parse.py'
+      - 'scripts/build_vault.py'
   workflow_dispatch:
     inputs:
       versions:
         description: "Revit versions to extract (space separated)"
-        default: "2023 2024"
+        default: "2023 2024 2026"
       max_posts:
         description: "Cap TBC posts fetched (0 = all matched)"
         default: "0"
@@ -42,18 +49,36 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Extract Revit API signatures
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Install CHM extractor
         run: |
-          python scripts/build_signature_db.py \
-            --fetch \
-            --versions ${{ github.event.inputs.versions || '2023 2024' }} \
-            --out-dir data
+          sudo apt-get update
+          sudo apt-get install -y libchm-bin
+
+      - name: Extract Revit API signatures
+        env:
+          REQUESTED_VERSIONS: ${{ inputs.versions || '2023 2024 2026' }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            # Refresh only Revit 2026 after pipeline changes; keep older data intact.
+            python scripts/build_signature_db.py --fetch --versions 2026 --baseline 2024 --out-dir data
+          else
+            if [[ ! "$REQUESTED_VERSIONS" =~ ^[0-9]{4}([[:space:]][0-9]{4})*$ ]]; then
+              echo "Versions must be space-separated four-digit Revit years" >&2
+              exit 1
+            fi
+            read -r -a versions <<< "$REQUESTED_VERSIONS"
+            python scripts/build_signature_db.py --fetch --versions "${versions[@]}" --out-dir data
+          fi
 
       - name: Harvest The Building Coder notes
+        if: github.event_name != 'push'
+        env:
+          MAX_POSTS: ${{ inputs.max_posts || '0' }}
         run: |
-          python scripts/build_tbc_notes.py \
-            --out-dir data \
-            --max-posts ${{ github.event.inputs.max_posts || '0' }}
+          python scripts/build_tbc_notes.py --out-dir data --max-posts "$MAX_POSTS"
 
       - name: Build vault + static site
         run: |

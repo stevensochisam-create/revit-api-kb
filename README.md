@@ -48,8 +48,10 @@ Member record keys: `t` type · `n` name · `k` kind · `sig` C# signature ·
 
 ## Known limitations
 
-- CHM tree has no `html/2026` — 2026 API coverage must come from the
-  `Revit_Platform_API_Changes_and_Additions_2026.pdf` in `tbc/a/doc/`.
+- Revit 2026 uses the pinned ADN SDK CHM (RevitAPI 26.0.4.0), not a
+  release-notes-only index. When building locally with `--fetch`, install
+  `extract_chmLib` (Ubuntu package `libchm-bin`). The 2026 help does not
+  supply member introduction dates; use version-specific lookups instead.
 - TBC's own topic taxonomy (`toc-data.json`, 58 topics) is legacy 2013-era and
   contains no modern themes; filtering is title-keyword + body-grep instead.
 - Title-keyword filtering misses posts that only mention a term in the body —

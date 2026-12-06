@@ -26,6 +26,7 @@ import json
 import logging
 import os
 import re
+import shutil
 from collections import Counter, defaultdict
 from typing import Dict, List, Optional
 
@@ -405,6 +406,9 @@ def main(argv: Optional[List[str]] = None) -> int:
     )
 
     os.makedirs(args.site, exist_ok=True)
+    for name in sorted(os.listdir(args.data_dir)):
+        if re.fullmatch(r"(?:api_[0-9]{4}|diff_[0-9]{4}_[0-9]{4})\.json", name):
+            shutil.copyfile(os.path.join(args.data_dir, name), os.path.join(args.site, name))
     meta = "Revit {versions} · {types} types · {members} members · {notes} TBC notes · built {date}".format(
         versions="/".join(sorted(databases)),
         types=newest.get("counts", {}).get("types", 0),

@@ -164,9 +164,24 @@ def iter_toc_types(entries: List[TocEntry]) -> Iterator[Tuple[str, str, str, str
     and also the flatter depth-1/2 layouts seen in some SDK versions.
     """
     ns_by_depth: dict = {}
+    namespace_section_depth: Optional[int] = None
     for entry in entries:
+        for depth in tuple(ns_by_depth):
+            if depth >= entry.depth:
+                del ns_by_depth[depth]
+        if namespace_section_depth is not None and entry.depth <= namespace_section_depth:
+            namespace_section_depth = None
+        if entry.name == "Namespaces":
+            namespace_section_depth = entry.depth
+            continue
         if entry.name.endswith(" Namespace"):
             ns_by_depth[entry.depth] = entry.bare_name
+            continue
+        # The 2026 TOC omits the " Namespace" suffix under Namespaces.
+        if (namespace_section_depth is not None
+                and entry.depth == namespace_section_depth + 1
+                and re.fullmatch(r"Autodesk(?:\.[A-Za-z_]\w*)+", entry.name)):
+            ns_by_depth[entry.depth] = entry.name
             continue
         kind = entry.kind
         if kind in ("Class", "Enumeration", "Interface", "Structure", "Delegate"):
@@ -206,13 +221,19 @@ def iter_toc_members(entries: List[TocEntry]) -> Iterator[Tuple[str, str, str, s
 # --------------------------------------------------------------------------
 
 _SUMMARY_RE = re.compile(r'<div\s+class="summary"\s*>(.*?)</div>', re.S | re.I)
-_NS_RE = re.compile(r"<b>\s*Namespace:\s*</b>\s*<a[^>]*>(.*?)</a>", re.S | re.I)
+_NS_RE = re.compile(r"<(?:b|strong)>\s*Namespace:\s*</(?:b|strong)>\s*(?:&nbsp;|&#160;|\u00a0)?\s*<a[^>]*>(.*?)</a>", re.S | re.I)
 _ASM_RE = re.compile(
-    r"<b>\s*Assembly:\s*</b>.*?Version:\s*([0-9][0-9.]*)", re.S | re.I
+    r"<(?:b|strong)>\s*Assembly:\s*</(?:b|strong)>[^<]*?Version:\s*([0-9][0-9.]*)", re.S | re.I
 )
-_SINCE_RE = re.compile(r"<b>\s*Since:\s*</b>\s*([^<]*)", re.S | re.I)
+_SINCE_RE = re.compile(r"<(?:b|strong)>\s*Since:\s*</(?:b|strong)>\s*([^<]*)", re.S | re.I)
 _CS_RE = re.compile(
     r'<span\s+codeLanguage="CSharp".*?<pre[^>]*>(.*?)</pre>', re.S | re.I
+)
+# The 2026 SDK uses language tabs: resolve the C# tab to its own <pre>
+# instead of assuming the first code block is C#.
+_CS_TAB_RE = re.compile(
+    r"""\bChangeTab\(\s*'([\w-]+)'\s*,\s*'cs'\s*,\s*'(\d+)'\s*,""",
+    re.I,
 )
 _PARAM_SEC_RE = re.compile(
     r'<div[^>]*id="[^"]*parameterSection[^"]*"[^>]*>(.*?)<h1', re.S | re.I
@@ -281,6 +302,15 @@ def parse_page(html_text: str) -> dict:
         result["since"] = collapse_ws(strip_tags(match.group(1)))
 
     match = _CS_RE.search(html_text)
+    if not match:
+        tab = _CS_TAB_RE.search(html_text)
+        if tab:
+            code_id = re.escape(f"{tab[1]}_code_Div{tab[2]}")
+            match = re.search(
+                rf'<div\b[^>]*\bid="{code_id}"[^>]*>\s*<pre[^>]*>(.*?)</pre>',
+                html_text[tab.end():],
+                re.S | re.I,
+            )
     if match:
         signature = strip_tags(match.group(1))
         # Sandcastle hard-wraps signatures; normalise newlines but keep the
