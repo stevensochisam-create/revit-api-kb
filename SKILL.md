@@ -39,13 +39,17 @@ cd <skill>/scripts
 python query.py member CopyModel                # exact signature + since
 python query.py member "GetAnalytical" --kind Method
 python query.py member "Wall" --since 2021      # only members added >= 2021
-python query.py type Wall                       # all members of a type
+python query.py type Wall --version 2024        # members from Revit 2024 only
 python query.py diff 2023 2024 --only added     # version delta
 python query.py stats 2023 2024                 # coverage sanity check
 ```
 
 `--source auto` (default) uses the local `data/` cache when present, else the
 remote site. Force with `--source remote --base https://<owner>.github.io/revit-api-kb`.
+
+`member` and `type` with `--version` require matching data, report the Revit
+version in successful results, and exit with code 1 if that version is unavailable.
+Only omit `--version` for a version-agnostic lookup.
 
 ## Schema
 
@@ -59,8 +63,10 @@ Each member record: `t` type, `n` name, `k` kind, `sig` C# signature,
 
 ## Rules when generating code
 
-1. **Confirm the member exists in the target Revit version** — `query.py member <name>`,
-   then check `since`. If `since` > target version, say so and offer an alternative.
+1. **Confirm the member exists in the target Revit version** — run
+   `query.py member <name> --version <target>`. If the target database is missing,
+   say the member could not be verified for that version. Do not use another
+   version's result as proof of compatibility.
 2. **Prefer stable identifiers**: `BuiltInParameter`, `BuiltInCategory`, `ElementId`.
    Never match on element names.
 3. **CPython3 (Dynamo 3.x) is the default.** f-strings OK, `UnitTypeId` /

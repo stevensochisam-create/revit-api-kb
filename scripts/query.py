@@ -11,8 +11,8 @@ Usage
     python scripts/query.py member CopyModel
     python scripts/query.py member "GetAnalytical" --kind Method --since 2021
 
-    # describe a type and list its members
-    python scripts/query.py type Wall
+    # describe a type using only the specified Revit version
+    python scripts/query.py type Wall --version 2024
 
     # what changed between two versions
     python scripts/query.py diff 2023 2024 --only added
@@ -78,12 +78,35 @@ def load(name: str, source: str, base: str) -> Optional[dict]:
     return None
 
 
-def resolve_version(source: str, base: str, preferred: str = "") -> Optional[dict]:
-    for candidate in ([preferred] if preferred else []) + ["2024", "2023", "2025"]:
+def resolve_version(source: str, base: str, requested: Optional[str] = None) -> Optional[dict]:
+    if requested is not None:
+        # In auto mode a stale/mislabeled cache must not hide a valid remote copy.
+        sources = ("local", "remote") if source == "auto" else (source,)
+        for selected_source in sources:
+            data = load(f"api_{requested}.json", selected_source, base)
+            if data and str(data.get("version")) == requested:
+                return data
+        return None
+
+    for candidate in ("2024", "2023", "2025"):
         data = load(f"api_{candidate}.json", source, base)
         if data:
             return data
     return None
+
+
+def query_database(args: argparse.Namespace) -> Optional[dict]:
+    db = resolve_version(args.source, args.base, args.version)
+    if not db:
+        if args.version is None:
+            message = "no signature database available (try --source remote --base <url>)"
+        else:
+            message = (
+                f"no matching signature database for Revit {args.version} "
+                f"(--source {args.source}); no other version was used"
+            )
+        print(f"FATAL: {message}", file=sys.stderr)
+    return db
 
 
 # --------------------------------------------------------------------------
@@ -92,9 +115,8 @@ def resolve_version(source: str, base: str, preferred: str = "") -> Optional[dic
 
 
 def cmd_member(args: argparse.Namespace) -> int:
-    db = resolve_version(args.source, args.base, args.version)
+    db = query_database(args)
     if not db:
-        print("FATAL: no signature database available (try --source remote --base <url>)")
         return 1
 
     needle = args.pattern.lower()
@@ -133,9 +155,8 @@ def cmd_member(args: argparse.Namespace) -> int:
 
 
 def cmd_type(args: argparse.Namespace) -> int:
-    db = resolve_version(args.source, args.base, args.version)
+    db = query_database(args)
     if not db:
-        print("FATAL: no signature database available")
         return 1
 
     needle = args.pattern.lower()
@@ -144,6 +165,7 @@ def cmd_type(args: argparse.Namespace) -> int:
         print(f"No type matching {args.pattern!r}")
         return 2
 
+    print(f"Revit {db.get('version')} — {len(fq[:args.limit])} type match(es)\n")
     for name in fq[: args.limit]:
         members = [
             m
@@ -218,6 +240,12 @@ def cmd_stats(args: argparse.Namespace) -> int:
 # --------------------------------------------------------------------------
 
 
+def revit_version(value: str) -> str:
+    if len(value) != 4 or not value.isascii() or not value.isdigit():
+        raise argparse.ArgumentTypeError("expected a four-digit Revit version, e.g. 2024")
+    return value
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     # `common` uses SUPPRESS so the global flags work BOTH before and after the
     # subcommand (`query.py --source local member X` and `query.py member X --source local`).
@@ -225,7 +253,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     common.add_argument("--source", choices=["auto", "local", "remote"], default=argparse.SUPPRESS)
     common.add_argument("--base", default=argparse.SUPPRESS,
                         help="remote base URL serving api_*.json / diff_*.json")
-    common.add_argument("--version", default=argparse.SUPPRESS, help="preferred Revit version")
+    common.add_argument("--version", type=revit_version, default=argparse.SUPPRESS,
+                        help="require this Revit version for member/type lookups")
     common.add_argument("--limit", type=int, default=argparse.SUPPRESS)
 
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -236,7 +265,8 @@ def main(argv: Optional[List[str]] = None) -> int:
         default=os.environ.get("REVIT_API_KB_BASE", DEFAULT_BASE),
         help="remote base URL serving api_*.json / diff_*.json",
     )
-    parser.add_argument("--version", default="", help="preferred Revit version")
+    parser.add_argument("--version", type=revit_version,
+                        help="require this Revit version for member/type lookups")
     parser.add_argument("--limit", type=int, default=40)
     sub = parser.add_subparsers(dest="cmd", required=True)
 
