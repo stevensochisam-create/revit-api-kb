@@ -17,6 +17,11 @@ Usage
     # what changed between two versions
     python scripts/query.py diff 2023 2024 --only added
 
+    # official "API Changes <year>" migration notes (deprecated -> replacement)
+    python scripts/query.py changes 2026
+    python scripts/query.py changes 2026 Rebar
+    python scripts/query.py changes 2026 --section "Obsolete API removal"
+
     # force remote / local, override the remote base URL
     python scripts/query.py member ForgeTypeId --source remote
     python scripts/query.py member ForgeTypeId --base https://<user>.github.io/revit-api-kb
@@ -148,6 +153,8 @@ def cmd_member(args: argparse.Namespace) -> int:
         print(header)
         if member.get("sig"):
             print(textwrap.fill(member["sig"], 96, initial_indent="    ", subsequent_indent="        "))
+        if member.get("om"):
+            print(textwrap.fill("[obsolete] " + member["om"], 96, initial_indent="    ", subsequent_indent="        "))
         if member.get("d") and args.desc:
             print(textwrap.fill(member["d"], 96, initial_indent="    ", subsequent_indent="    "))
         print()
@@ -235,6 +242,81 @@ def cmd_stats(args: argparse.Namespace) -> int:
     return 0
 
 
+def _topic_lines(topic: dict) -> List[str]:
+    lines: List[str] = []
+    title = topic.get("title") or "(intro)"
+    parent = topic.get("parent") or ""
+    header = f"[{parent}] {title}" if parent and parent != title else title
+    lines.append(header)
+    for para in topic.get("paragraphs", [])[:12]:
+        lines.append(textwrap.fill(para, 96, initial_indent="    ", subsequent_indent="    "))
+    for bullet in topic.get("bullets", [])[:40]:
+        lines.append(textwrap.fill("- " + bullet, 96, initial_indent="    ", subsequent_indent="      "))
+    for table in topic.get("tables", []):
+        headers = table.get("headers", [])
+        if headers:
+            lines.append("    " + " | ".join(headers))
+        for row in table.get("rows", [])[:40]:
+            lines.append("    " + " | ".join(cell.replace("\n", " / ") for cell in row))
+    return lines
+
+
+def cmd_changes(args: argparse.Namespace) -> int:
+    name = f"changes_{args.change_version}.json"
+    data = load(name, args.source, args.base)
+    if not data:
+        print(f"FATAL: {name} not found locally or remotely", file=sys.stderr)
+        return 1
+
+    counts = data.get("counts", {})
+    print(f"Revit {data.get('version')} — {data.get('title', 'API changes')}")
+    if data.get("source"):
+        print(f"  source: {data['source']}  scraped: {data.get('scraped', '')}")
+    print(
+        "  sections={sections} topics={topics} tables={tables} bullets={bullets}".format(
+            **{k: counts.get(k, 0) for k in ("sections", "topics", "tables", "bullets")}
+        )
+    )
+
+    needle = (args.pattern or "").lower()
+    section_filter = (args.section or "").lower()
+    hits = 0
+    for section in data.get("sections", []):
+        sec_title = section.get("title", "")
+        if section_filter and section_filter not in sec_title.lower():
+            continue
+        topics = section.get("topics", [])
+        if needle:
+            topics = [
+                t for t in topics
+                if needle in json.dumps(t, ensure_ascii=False).lower()
+            ]
+            if not topics:
+                continue
+        print(f"\n## {sec_title or '(untitled)'}")
+        for intro in section.get("intro", [])[:6]:
+            print(textwrap.fill(intro, 96, initial_indent="  ", subsequent_indent="  "))
+        for topic in topics:
+            if hits >= args.limit:
+                print(f"  ... (limit {args.limit} reached)")
+                return 0
+            if needle:
+                print()
+                for line in _topic_lines(topic):
+                    print(line if line.startswith((" ", "[")) else "  " + line)
+                hits += 1
+            else:
+                parent = topic.get("parent") or ""
+                indent = "    " if topic.get("level") == 3 and parent else "  "
+                suffix = f"  ({parent})" if parent else ""
+                print(f"{indent}- {topic.get('title') or '(intro)'}{suffix}")
+                hits += 1
+    if needle and not hits:
+        print(f"\nNo API-change topic matching {args.pattern!r}")
+        return 2
+    return 0
+
+
 # --------------------------------------------------------------------------
 # CLI
 # --------------------------------------------------------------------------
@@ -292,6 +374,16 @@ def main(argv: Optional[List[str]] = None) -> int:
     p_stats = sub.add_parser("stats", help="database sizes", parents=[common])
     p_stats.add_argument("versions", nargs="*", default=["2023", "2024"])
     p_stats.set_defaults(func=cmd_stats)
+
+    p_changes = sub.add_parser(
+        "changes", help="official API Changes <year> migration notes", parents=[common]
+    )
+    p_changes.add_argument("change_version", metavar="VERSION", type=revit_version)
+    p_changes.add_argument("pattern", nargs="?", default="",
+                           help="filter topics / tables by keyword")
+    p_changes.add_argument("--section", default="",
+                           help='restrict to a section, e.g. "Obsolete API removal"')
+    p_changes.set_defaults(func=cmd_changes)
 
     args = parser.parse_args(argv)
     return args.func(args)

@@ -196,6 +196,8 @@ def build_for_version(source_root: str, version: str, limit: Optional[int] = Non
         record["p"] = page.get("parameters", [])[:12]
         record["d"] = (page.get("summary", "") or "")[:280]
         record["o"] = bool(page.get("obsolete"))
+        if page.get("obsolete_message"):
+            record["om"] = page["obsolete_message"][:400]
         members.append(record)
 
     LOG.info(

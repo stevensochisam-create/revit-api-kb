@@ -11,6 +11,7 @@ SKILL.md                  query routing + code-generation rules
 scripts/
   lib_parse.py            CHM hhc + member-page parser
   build_signature_db.py   sparse-clone → extract → api_<ver>.json + diff
+  build_changes.py        scraped revitapidocs news markdown → changes_<ver>.json
   build_tbc_notes.py      The Building Coder → tbc_notes.json
   build_vault.py          → vault/ (Obsidian) + site/ (static search UI)
   query.py                local/remote CLI lookup
@@ -26,14 +27,22 @@ references/               generate-dynamo + revit-api-code (upstream: Utopia5327
 ```
 Class --has_member--> Method/Property --added_in/changed_in--> Revit version
 Note (TBC snippet)      Pitfall (migration trap)
+Migration guide (changes_2026.json): section → topic → paragraphs / bullets / tables
 ```
 
 Member record keys: `t` type · `n` name · `k` kind · `sig` C# signature ·
-`s` since-version · `p` parameters · `d` summary · `o` obsolete.
+`s` since-version · `p` parameters · `d` summary · `o` obsolete · `om` official obsolete message
+(from `[ObsoleteAttribute("...")]`, includes the suggested replacement).
+
+`changes_<ver>.json` is the structured "API Changes <ver>" page from revitapidocs.com
+(deprecated → replacement tables, obsolete API removals, API additions). The raw scrape
+lives next to it as `changes_<ver>.md`; regenerate the JSON with
+`python scripts/build_changes.py --year 2026 --data-dir data`.
 
 ## Sources
 
 - `ADN-DevTech/revit-api-chms` (MIT) — Revit SDK API docs, decompiled HTML
+- `revitapidocs.com/<ver>/news` — "API Changes <ver>" migration notes (scraped via Firecrawl)
 - `jeremytammik/tbc` (MIT) — The Building Coder, 2081 posts (2008–2026)
 - `Utopia5327/claude-plugin-for-revit-bim` (MIT) — 2 reference skills,
   re-pointed from IronPython 2.7 to CPython 3

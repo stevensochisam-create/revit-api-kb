@@ -26,6 +26,7 @@ Extraction runs in GitHub Actions and publishes:
 | Site (search UI) | `https://<owner>.github.io/revit-api-kb/` |
 | `api_<version>.json` | repo `data/` + Pages root |
 | `diff_<a>_<b>.json` | repo `data/` + Pages root |
+| `changes_<version>.json` | repo `data/` + Pages root (`changes_<version>.md` = raw scrape) |
 | `tbc_notes.json` | repo `data/` |
 | Obsidian vault | repo `vault/` (`Class/`, `Version/`, `Pitfall/`, `Note/`, `graph.canvas`) |
 
@@ -41,6 +42,8 @@ python query.py member "GetAnalytical" --kind Method
 python query.py member "Wall" --since 2021      # only members added >= 2021
 python query.py type Wall --version 2024        # members from Revit 2024 only
 python query.py diff 2023 2024 --only added     # version delta
+python query.py changes 2026 Rebar              # API Changes 2026: deprecated -> replacement
+python query.py changes 2026 --section "Obsolete API removal"
 python query.py stats 2023 2024                 # coverage sanity check
 ```
 
@@ -59,7 +62,13 @@ Note    (TBC real-world snippet)      Pitfall (migration trap)
 ```
 
 Each member record: `t` type, `n` name, `k` kind, `sig` C# signature,
-`s` since-version, `p` parameters, `d` summary, `o` obsolete flag.
+`s` since-version, `p` parameters, `d` summary, `o` obsolete flag,
+`om` official obsolete message (deprecation + suggested replacement).
+
+`changes_<version>.json` holds the official "API Changes <version>" page:
+sections → topics (`title`, `parent`, `level`) → `paragraphs`, `bullets`,
+`tables` (`headers`, `rows`). Use it for deprecated → replacement mappings,
+removed members and new API lists.
 
 ## Rules when generating code
 

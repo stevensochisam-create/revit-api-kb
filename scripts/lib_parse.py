@@ -248,14 +248,16 @@ _RETURNS_RE = re.compile(
     re.S | re.I,
 )
 _OBSOLETE_RE = re.compile(r"[Oo]bsolete", re.I)
+_OBSOLETE_ATTR_RE = re.compile(r'ObsoleteAttribute\s*\(\s*"((?:[^"\\]|\\.)*)"\s*\)')
 
 
 def parse_page(html_text: str) -> dict:
     """Extract structured data from one decompiled CHM page.
 
     Returns a dict with keys: title, summary, namespace, api_version,
-    since, signature_cs, parameters, returns, obsolete. Missing fields
-    fall back to "" / [] — callers must treat all values as optional.
+    since, signature_cs, parameters, returns, obsolete, obsolete_message.
+    Missing fields fall back to "" / [] — callers must treat all values as
+    optional.
     """
     result = {
         "title": "",
@@ -267,6 +269,7 @@ def parse_page(html_text: str) -> dict:
         "parameters": [],
         "returns": "",
         "obsolete": False,
+        "obsolete_message": "",
     }
     if not html_text:
         return result
@@ -327,6 +330,13 @@ def parse_page(html_text: str) -> dict:
 
     if _OBSOLETE_RE.search(html_text[:20000]):
         result["obsolete"] = True
+
+    # The C# signature carries `[ObsoleteAttribute("...")]` with the official
+    # deprecation / replacement message (Revit 2026 style pages).
+    attr = _OBSOLETE_ATTR_RE.search(result["signature_cs"])
+    if attr:
+        result["obsolete"] = True
+        result["obsolete_message"] = attr.group(1).replace('\\"', '"').replace("\\\\", "\\")
 
     return result
 
