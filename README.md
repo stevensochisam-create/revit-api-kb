@@ -35,9 +35,10 @@ Member record keys: `t` type · `n` name · `k` kind · `sig` C# signature ·
 (from `[ObsoleteAttribute("...")]`, includes the suggested replacement).
 
 `changes_<ver>.json` is the structured "API Changes <ver>" page from revitapidocs.com
-(deprecated → replacement tables, obsolete API removals, API additions). The raw scrape
-lives next to it as `changes_<ver>.md`; regenerate the JSON with
-`python scripts/build_changes.py --year 2026 --data-dir data`.
+(deprecated → replacement tables, obsolete API removals, API additions), available for
+2023 and 2026. The raw scrape lives next to it as `changes_<ver>.md`; regenerate the JSON
+with `python scripts/build_changes.py --year 2026 --data-dir data` (the parser handles both
+the 2026 bold/italic layout and the 2023 `#`/`##`/`###` heading layout).
 
 ## Sources
 

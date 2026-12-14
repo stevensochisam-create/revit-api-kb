@@ -1,4 +1,5 @@
 ---
+title: API Changes 2026
 source: https://www.revitapidocs.com/2026/news
 scraped: 2026-12-14
 scrape_id: 01a27542-b4c0-7428-908e-04d58ef5dbd7

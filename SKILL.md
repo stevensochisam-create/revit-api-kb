@@ -44,6 +44,7 @@ python query.py type Wall --version 2024        # members from Revit 2024 only
 python query.py diff 2023 2024 --only added     # version delta
 python query.py changes 2026 Rebar              # API Changes 2026: deprecated -> replacement
 python query.py changes 2026 --section "Obsolete API removal"
+python query.py changes 2023 "AnalyticalModel"  # API Changes 2023 (Analytical Model rewrite)
 python query.py stats 2023 2024                 # coverage sanity check
 ```
 
